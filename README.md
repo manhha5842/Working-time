@@ -2,18 +2,18 @@
 
 Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
-> Last updated: **2026-11-28 08:53 ICT**
+> Last updated: **2026-11-29 07:27 ICT**
 
 ## Overview
 
 | Metric | Coding time |
 |---|---:|
-| Today | **1h 50m** |
-| This week | **22h 13m** |
-| This month | **139h 22m** |
-| This year | **512h 37m** |
-| All archived time | **512h 37m** |
-| Daily average (active days) | **4h 56m** |
+| Today | **0m** |
+| This week | **24h 5m** |
+| This month | **141h 14m** |
+| This year | **514h 28m** |
+| All archived time | **514h 28m** |
+| Daily average (active days) | **4h 57m** |
 | Active days | **104** |
 | Best day | **2026-11-13 (10h 2m)** |
 
@@ -21,22 +21,22 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Day | Date | Coding time |
 |---|---|---:|
-| Sun | 2026-11-22 | 0m |
 | Mon | 2026-11-23 | 0m |
 | Tue | 2026-11-24 | 1m |
 | Wed | 2026-11-25 | 5h 3m |
 | Thu | 2026-11-26 | 8h 40m |
 | Fri | 2026-11-27 | 6h 39m |
-| Sat | 2026-11-28 | 1h 50m |
+| Sat | 2026-11-28 | 3h 42m |
+| Sun | 2026-11-29 | 0m |
 
 ## Top Languages
 
 | Language | Time | Share |
 |---|---:|---:|
-| Markdown | 141h 15m | 27.6% |
-| Other | 80h 21m | 15.7% |
-| TypeScript | 68h 13m | 13.3% |
-| Dart | 65h 53m | 12.9% |
+| Markdown | 141h 42m | 27.5% |
+| Other | 80h 36m | 15.7% |
+| TypeScript | 68h 17m | 13.3% |
+| Dart | 66h 11m | 12.9% |
 | Java | 53h 27m | 10.4% |
 | SQL | 18h 59m | 3.7% |
 | Python | 18h 2m | 3.5% |
@@ -46,27 +46,27 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 96h 43m | 18.9% |
-| gems-service-tsms | 95h 40m | 18.7% |
+| pm-mobile | 97h 28m | 18.9% |
+| gems-service-tsms | 95h 40m | 18.6% |
 | purchase-portal-be | 68h 50m | 13.4% |
 | purchase-portal-fe | 52h 50m | 10.3% |
 | hsafe-mobile | 44h 14m | 8.6% |
-| timesheet-claim | 33h 21m | 6.5% |
+| timesheet-claim | 33h 26m | 6.5% |
 | Lotte | 24h 43m | 4.8% |
-| Muahangre | 17h 28m | 3.4% |
+| Muahangre | 18h 27m | 3.6% |
 
 ## All Projects
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 96h 43m | 18.9% |
-| gems-service-tsms | 95h 40m | 18.7% |
+| pm-mobile | 97h 28m | 18.9% |
+| gems-service-tsms | 95h 40m | 18.6% |
 | purchase-portal-be | 68h 50m | 13.4% |
 | purchase-portal-fe | 52h 50m | 10.3% |
 | hsafe-mobile | 44h 14m | 8.6% |
-| timesheet-claim | 33h 21m | 6.5% |
+| timesheet-claim | 33h 26m | 6.5% |
 | Lotte | 24h 43m | 4.8% |
-| Muahangre | 17h 28m | 3.4% |
+| Muahangre | 18h 27m | 3.6% |
 | ria-fe-tsms | 15h 49m | 3.1% |
 | system-service-tsms-v2 | 13h 27m | 2.6% |
 | Zerun-pro-max | 11h 16m | 2.2% |
@@ -100,6 +100,7 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 | pm-ocpp-simulator | 3m | 0.0% |
 | out | 3m | 0.0% |
 | context | 3m | 0.0% |
+| logo2 | 2m | 0.0% |
 | cho | 2m | 0.0% |
 | memories | 2m | 0.0% |
 | photos | 2m | 0.0% |
@@ -124,9 +125,9 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Editor | Time | Share |
 |---|---:|---:|
-| Codex Vscode | 261h 40m | 51.0% |
-| VS Code | 150h 47m | 29.4% |
-| Claude Code | 85h 6m | 16.6% |
+| Codex Vscode | 262h 7m | 50.9% |
+| VS Code | 151h 26m | 29.4% |
+| Claude Code | 85h 52m | 16.7% |
 | Opencode Cli | 9h 22m | 1.8% |
 | Antigravity CLI | 2h 45m | 0.5% |
 | OpenCode | 56m | 0.2% |
@@ -137,7 +138,7 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | OS | Time | Share |
 |---|---:|---:|
-| Windows | 512h 37m | 100.0% |
+| Windows | 514h 28m | 100.0% |
 
 ## How it works
 
