@@ -487,26 +487,102 @@
     {
       "time": 1795969240.737,
       "project": "Muahangre",
-      "ai_input_tokens": 385048,
-      "ai_cached_input_tokens": 17832637,
-      "ai_output_tokens": 60847,
-      "duration": 2358.263,
+      "ai_input_tokens": 237758,
+      "ai_cached_input_tokens": 1212438,
+      "ai_output_tokens": 6341,
+      "duration": 538.743,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.608787,
+          "input_tokens": 236930,
+          "output_tokens": 3693,
+          "cached_input_tokens": 979968
+        },
+        {
+          "name": "Opus",
+          "lines": 0,
+          "cost": 0.102766,
+          "input_tokens": 828,
+          "output_tokens": 2648,
+          "cached_input_tokens": 232470
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.102766,
+        "GPT": 0.608787
+      },
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 360,
+      "ai_prompt_events_total": 2,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 538.743,
+      "manual_coding_seconds": 0.0,
+      "os": "Windows",
+      "ai_prompt_length_avg": 180,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 180,
+      "ai_prompt_length_median_per_session": 180
+    },
+    {
+      "time": 1795969779.48,
+      "project": "pm-mobile",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "duration": 3.085,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": false,
+      "_is_manual_coding": true,
+      "ai_coding_seconds": 0.0,
+      "manual_coding_seconds": 3.085,
+      "os": "Windows",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1795969782.565,
+      "project": "pm-mobile",
+      "ai_input_tokens": 147290,
+      "ai_cached_input_tokens": 16620199,
+      "ai_output_tokens": 54506,
+      "duration": 1816.435,
       "ai_model_breakdown": [
         {
           "name": "Opus",
           "lines": 250,
-          "cost": 4.331119,
-          "input_tokens": 116362,
-          "output_tokens": 52341,
-          "cached_input_tokens": 14094269
+          "cost": 4.228353,
+          "input_tokens": 115534,
+          "output_tokens": 49693,
+          "cached_input_tokens": 13861799
         },
         {
           "name": "GPT",
           "lines": 10,
-          "cost": 0.996269,
-          "input_tokens": 268686,
-          "output_tokens": 8506,
-          "cached_input_tokens": 3738368
+          "cost": 0.387482,
+          "input_tokens": 31756,
+          "output_tokens": 4813,
+          "cached_input_tokens": 2758400
         }
       ],
       "ai_additions": 260,
@@ -518,22 +594,22 @@
       "human_additions": 0,
       "human_deletions": 0,
       "ai_model_costs": {
-        "Opus": 4.331119,
-        "GPT": 0.996269
+        "GPT": 0.387482,
+        "Opus": 4.228353
       },
       "ai_sessions": 2,
-      "ai_prompt_length_sum": 973,
-      "ai_prompt_events_total": 4,
+      "ai_prompt_length_sum": 613,
+      "ai_prompt_events_total": 2,
       "_is_ai_coding": true,
       "_is_manual_coding": false,
-      "ai_coding_seconds": 2358.263,
+      "ai_coding_seconds": 1816.435,
       "manual_coding_seconds": 0.0,
       "os": "Windows",
-      "ai_prompt_length_avg": 243,
-      "ai_prompt_events_avg_per_session": 2,
-      "ai_prompt_events_median_per_session": 2,
-      "ai_prompt_length_avg_per_session": 243,
-      "ai_prompt_length_median_per_session": 243
+      "ai_prompt_length_avg": 306,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 306,
+      "ai_prompt_length_median_per_session": 306
     }
   ],
   "start": "2026-11-28T17:00:00Z",
