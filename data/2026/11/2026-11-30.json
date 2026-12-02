@@ -817,7 +817,7 @@
           "percent": 3.45
         },
         {
-          "name": "PIL",
+          "name": "io",
           "total_seconds": 400.68,
           "digital": "0:06:40",
           "decimal": "0.10",
@@ -828,7 +828,7 @@
           "percent": 3.13
         },
         {
-          "name": "io",
+          "name": "PIL",
           "total_seconds": 400.68,
           "digital": "0:06:40",
           "decimal": "0.10",
@@ -850,29 +850,7 @@
           "percent": 2.79
         },
         {
-          "name": "http",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
           "name": "ipaddress",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
-          "name": "ssl",
           "total_seconds": 356.165,
           "digital": "0:05:56",
           "decimal": "0.08",
@@ -894,6 +872,28 @@
           "percent": 2.79
         },
         {
+          "name": "http",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
+          "name": "ssl",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
           "name": "feedparser",
           "total_seconds": 356.165,
           "digital": "0:05:56",
@@ -905,18 +905,7 @@
           "percent": 2.79
         },
         {
-          "name": "zaxxer.hikari",
-          "total_seconds": 255.155,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 2.0
-        },
-        {
-          "name": "springframework.context",
+          "name": "springframework.boot",
           "total_seconds": 255.155,
           "digital": "0:04:15",
           "decimal": "0.07",
@@ -928,6 +917,17 @@
         },
         {
           "name": "springframework.transaction",
+          "total_seconds": 255.155,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 2.0
+        },
+        {
+          "name": "springframework.context",
           "total_seconds": 255.155,
           "digital": "0:04:15",
           "decimal": "0.07",
@@ -960,7 +960,7 @@
           "percent": 2.0
         },
         {
-          "name": "springframework.boot",
+          "name": "zaxxer.hikari",
           "total_seconds": 255.155,
           "digital": "0:04:15",
           "decimal": "0.07",
@@ -1103,7 +1103,7 @@
           "percent": 0.12
         },
         {
-          "name": "mockito.ArgumentMatchers",
+          "name": "mockito.Mockito",
           "total_seconds": 1.292,
           "digital": "0:00:01",
           "decimal": "0.00",
@@ -1125,7 +1125,7 @@
           "percent": 0.01
         },
         {
-          "name": "mockito.ArgumentCaptor",
+          "name": "mockito.ArgumentMatchers",
           "total_seconds": 1.292,
           "digital": "0:00:01",
           "decimal": "0.00",
@@ -1136,7 +1136,7 @@
           "percent": 0.01
         },
         {
-          "name": "mockito.Mockito",
+          "name": "mockito.ArgumentCaptor",
           "total_seconds": 1.292,
           "digital": "0:00:01",
           "decimal": "0.00",
