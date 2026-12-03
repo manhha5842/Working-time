@@ -62,19 +62,19 @@
     {
       "time": 1796145005.511,
       "project": "pm-mobile",
-      "ai_input_tokens": 2161976,
-      "ai_cached_input_tokens": 196902866,
-      "ai_output_tokens": 375060,
+      "ai_input_tokens": 600328,
+      "ai_cached_input_tokens": 34047442,
+      "ai_output_tokens": 62482,
       "category": "AI Coding",
-      "duration": 7204.851,
+      "duration": 2009.529,
       "ai_model_breakdown": [
         {
           "name": "GPT",
-          "lines": 1115,
-          "cost": 25.905513,
-          "input_tokens": 2158333,
-          "output_tokens": 372388,
-          "cached_input_tokens": 195023232
+          "lines": 58,
+          "cost": 5.008246,
+          "input_tokens": 596685,
+          "output_tokens": 59810,
+          "cached_input_tokens": 32167808
         },
         {
           "name": "Opus",
@@ -85,25 +85,86 @@
           "cached_input_tokens": 1879634
         }
       ],
-      "ai_additions": 1057,
+      "ai_additions": 58,
       "ai_model_line_changes": {
-        "GPT": 1115
+        "GPT": 58
+      },
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.443939,
+        "GPT": 5.008246
+      },
+      "ai_sessions": 3,
+      "ai_prompt_length_sum": 416,
+      "ai_prompt_events_total": 8,
+      "ai_prompt_length_avg": 52,
+      "ai_prompt_events_avg_per_session": 3,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 45,
+      "ai_prompt_length_median_per_session": 41
+    },
+    {
+      "time": 1796147015.04,
+      "project": "pm-mobile",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "category": "Coding",
+      "duration": 8.22,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796147023.26,
+      "project": "pm-mobile",
+      "ai_input_tokens": 1561648,
+      "ai_cached_input_tokens": 162855424,
+      "ai_output_tokens": 312578,
+      "category": "AI Coding",
+      "duration": 5187.102,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 1057,
+          "cost": 20.897267,
+          "input_tokens": 1561648,
+          "output_tokens": 312578,
+          "cached_input_tokens": 162855424
+        }
+      ],
+      "ai_additions": 999,
+      "ai_model_line_changes": {
+        "GPT": 1057
       },
       "ai_deletions": 58,
       "human_additions": 0,
       "human_deletions": 0,
       "ai_model_costs": {
-        "Opus": 0.443939,
-        "GPT": 25.905513
+        "GPT": 20.897267
       },
-      "ai_sessions": 5,
-      "ai_prompt_length_sum": 3537,
-      "ai_prompt_events_total": 25,
-      "ai_prompt_length_avg": 141,
-      "ai_prompt_events_avg_per_session": 5,
-      "ai_prompt_events_median_per_session": 2,
-      "ai_prompt_length_avg_per_session": 107,
-      "ai_prompt_length_median_per_session": 79
+      "ai_sessions": 4,
+      "ai_prompt_length_sum": 3121,
+      "ai_prompt_events_total": 17,
+      "ai_prompt_length_avg": 184,
+      "ai_prompt_events_avg_per_session": 4,
+      "ai_prompt_events_median_per_session": 4,
+      "ai_prompt_length_avg_per_session": 142,
+      "ai_prompt_length_median_per_session": 153
     },
     {
       "time": 1796176358.957,
@@ -313,19 +374,19 @@
     {
       "time": 1796222624.589,
       "project": "pm-mobile",
-      "ai_input_tokens": 470022,
-      "ai_cached_input_tokens": 36975616,
-      "ai_output_tokens": 111432,
+      "ai_input_tokens": 449302,
+      "ai_cached_input_tokens": 33171456,
+      "ai_output_tokens": 102061,
       "category": "AI Coding",
-      "duration": 2967.164,
+      "duration": 2791.596,
       "ai_model_breakdown": [
         {
           "name": "GPT",
-          "lines": 453,
-          "cost": 5.712983,
-          "input_tokens": 467254,
-          "output_tokens": 110088,
-          "cached_input_tokens": 36775936
+          "lines": 408,
+          "cost": 5.21474,
+          "input_tokens": 447650,
+          "output_tokens": 101220,
+          "cached_input_tokens": 33072384
         },
         {
           "name": "Vscode",
@@ -338,32 +399,260 @@
         {
           "name": "Codex-Vscode",
           "lines": 0,
+          "cost": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 289,
+      "ai_model_line_changes": {
+        "GPT": 408
+      },
+      "ai_deletions": 119,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 5.21474,
+        "Vscode": 0.314787
+      },
+      "ai_sessions": 4,
+      "ai_prompt_length_sum": 3521,
+      "ai_prompt_events_total": 16,
+      "ai_prompt_length_avg": 220,
+      "ai_prompt_events_avg_per_session": 4,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 333,
+      "ai_prompt_length_median_per_session": 90
+    },
+    {
+      "time": 1796225416.185,
+      "project": "watering-automation-system",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "category": "Coding",
+      "duration": 2.813,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 1,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796225418.998,
+      "project": "watering-automation-system",
+      "ai_input_tokens": 1116,
+      "ai_cached_input_tokens": 100608,
+      "ai_output_tokens": 503,
+      "category": "AI Coding",
+      "duration": 4.545,
+      "ai_model_breakdown": [
+        {
+          "name": "Codex-Vscode",
+          "lines": 0,
           "cost": 0.312717,
           "input_tokens": 1116,
           "output_tokens": 503,
           "cached_input_tokens": 100608
         }
       ],
-      "ai_additions": 328,
-      "ai_model_line_changes": {
-        "GPT": 453
-      },
-      "ai_deletions": 125,
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
       "human_additions": 0,
       "human_deletions": 0,
       "ai_model_costs": {
-        "GPT": 5.712983,
-        "Vscode": 0.314787,
         "Codex-Vscode": 0.312717
       },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796225423.543,
+      "project": "watering-automation-system",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "category": "Coding",
+      "duration": 26.169,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 7,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796225449.712,
+      "project": "pm-mobile",
+      "ai_input_tokens": 207227,
+      "ai_cached_input_tokens": 28332032,
+      "ai_output_tokens": 46161,
+      "category": "AI Coding",
+      "duration": 1346.907,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 102,
+          "cost": 3.709273,
+          "input_tokens": 207227,
+          "output_tokens": 46161,
+          "cached_input_tokens": 28332032
+        }
+      ],
+      "ai_additions": 87,
+      "ai_model_line_changes": {
+        "GPT": 102
+      },
+      "ai_deletions": 15,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 3.709273
+      },
       "ai_sessions": 4,
-      "ai_prompt_length_sum": 3915,
-      "ai_prompt_events_total": 18,
-      "ai_prompt_length_avg": 218,
-      "ai_prompt_events_avg_per_session": 4,
+      "ai_prompt_length_sum": 832,
+      "ai_prompt_events_total": 11,
+      "ai_prompt_length_avg": 76,
+      "ai_prompt_events_avg_per_session": 3,
       "ai_prompt_events_median_per_session": 2,
-      "ai_prompt_length_avg_per_session": 342,
-      "ai_prompt_length_median_per_session": 102
+      "ai_prompt_length_avg_per_session": 73,
+      "ai_prompt_length_median_per_session": 41
+    },
+    {
+      "time": 1796226796.619,
+      "project": "pm-mobile",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "category": "Writing Tests",
+      "duration": 2.355,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 1,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796226798.974,
+      "project": "pm-mobile",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "category": "Coding",
+      "duration": 57.596,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796226856.57,
+      "project": "pm-mobile",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "category": "Writing Docs",
+      "duration": 109.434,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796226966.004,
+      "project": "watering-automation-system",
+      "ai_input_tokens": 76076,
+      "ai_cached_input_tokens": 7590912,
+      "ai_output_tokens": 25052,
+      "category": "AI Coding",
+      "duration": 3832.996,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 22,
+          "cost": 1.161765,
+          "input_tokens": 76076,
+          "output_tokens": 25052,
+          "cached_input_tokens": 7590912
+        }
+      ],
+      "ai_additions": 14,
+      "ai_model_line_changes": {
+        "GPT": 22
+      },
+      "ai_deletions": 8,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 1.161765
+      },
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 2932,
+      "ai_prompt_events_total": 24,
+      "ai_prompt_length_avg": 122,
+      "ai_prompt_events_avg_per_session": 12,
+      "ai_prompt_events_median_per_session": 12,
+      "ai_prompt_length_avg_per_session": 125,
+      "ai_prompt_length_median_per_session": 125
     }
   ],
   "start": "2026-12-01T17:00:00Z",

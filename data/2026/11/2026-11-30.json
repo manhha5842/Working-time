@@ -1,6 +1,140 @@
 {
   "data": [
     {
+      "languages": [
+        {
+          "name": "Markdown",
+          "total_seconds": 7387.604,
+          "digital": "2:03:07",
+          "decimal": "2.05",
+          "text": "2 hrs 3 mins",
+          "hours": 2,
+          "minutes": 3,
+          "seconds": 7,
+          "percent": 42.57
+        },
+        {
+          "name": "Other",
+          "total_seconds": 4260.561,
+          "digital": "1:11:00",
+          "decimal": "1.18",
+          "text": "1 hr 11 mins",
+          "hours": 1,
+          "minutes": 11,
+          "seconds": 0,
+          "percent": 24.55
+        },
+        {
+          "name": "Dart",
+          "total_seconds": 2216.024,
+          "digital": "0:36:56",
+          "decimal": "0.60",
+          "text": "36 mins",
+          "hours": 0,
+          "minutes": 36,
+          "seconds": 56,
+          "percent": 12.77
+        },
+        {
+          "name": "Python",
+          "total_seconds": 1308.372,
+          "digital": "0:21:48",
+          "decimal": "0.35",
+          "text": "21 mins",
+          "hours": 0,
+          "minutes": 21,
+          "seconds": 48,
+          "percent": 7.54
+        },
+        {
+          "name": "Text",
+          "total_seconds": 525.816,
+          "digital": "0:08:45",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 45,
+          "percent": 3.03
+        },
+        {
+          "name": "Java Properties",
+          "total_seconds": 503.754,
+          "digital": "0:08:23",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 23,
+          "percent": 2.9
+        },
+        {
+          "name": "Java",
+          "total_seconds": 495.149,
+          "digital": "0:08:15",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 15,
+          "percent": 2.85
+        },
+        {
+          "name": "SQL",
+          "total_seconds": 326.741,
+          "digital": "0:05:26",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 26,
+          "percent": 1.88
+        },
+        {
+          "name": "JSON",
+          "total_seconds": 255.863,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 1.47
+        },
+        {
+          "name": "TypeScript",
+          "total_seconds": 73.503,
+          "digital": "0:01:13",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 13,
+          "percent": 0.42
+        },
+        {
+          "name": "Git Config",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "XML",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        }
+      ],
       "grand_total": {
         "hours": 4,
         "minutes": 49,
@@ -59,13 +193,682 @@
         "ai_prompt_length_avg_per_session": 1137,
         "ai_prompt_length_median_per_session": 94
       },
-      "range": {
-        "start": "2026-11-29T17:00:00Z",
-        "end": "2026-11-30T16:59:59Z",
-        "date": "2026-11-30",
-        "text": "Mon Nov 30th 2026",
-        "timezone": "Asia/Ho_Chi_Minh"
-      },
+      "editors": [
+        {
+          "name": "Claude Code",
+          "total_seconds": 10607.063,
+          "ai_additions": 1284,
+          "ai_deletions": 26,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "Opus": 1310
+          },
+          "ai_input_tokens": 2497391,
+          "ai_cached_input_tokens": 147478471,
+          "ai_output_tokens": 239172,
+          "ai_prompt_length_sum": 56151,
+          "ai_prompt_events_total": 59,
+          "ai_model_costs": {
+            "Opus": 44.2687
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 1310,
+              "cost": 44.2687,
+              "input_tokens": 2497391,
+              "output_tokens": 239172,
+              "cached_input_tokens": 147478471
+            }
+          ],
+          "ai_model_total_cost": 44.2687,
+          "ai_prompt_length_avg": 952,
+          "ai_prompt_length_avg_per_session": 1718,
+          "ai_prompt_length_median_per_session": 731,
+          "ai_prompt_events_avg_per_session": 8,
+          "ai_prompt_events_median_per_session": 4,
+          "ai_sessions": 7,
+          "digital": "2:56:47",
+          "decimal": "2.93",
+          "text": "2 hrs 56 mins",
+          "hours": 2,
+          "minutes": 56,
+          "seconds": 47,
+          "percent": 61.12
+        },
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 4019.025,
+          "ai_additions": 134,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "GPT": 134
+          },
+          "ai_input_tokens": 1552813,
+          "ai_cached_input_tokens": 20362880,
+          "ai_output_tokens": 77034,
+          "ai_prompt_length_sum": 476,
+          "ai_prompt_events_total": 10,
+          "ai_model_costs": {
+            "GPT": 4.393622
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 134,
+              "cost": 4.393622,
+              "input_tokens": 1552813,
+              "output_tokens": 77034,
+              "cached_input_tokens": 20362880
+            }
+          ],
+          "ai_model_total_cost": 4.393622,
+          "ai_prompt_length_avg": 48,
+          "ai_prompt_length_avg_per_session": 44,
+          "ai_prompt_length_median_per_session": 39,
+          "ai_prompt_events_avg_per_session": 2,
+          "ai_prompt_events_median_per_session": 2,
+          "ai_sessions": 4,
+          "digital": "1:06:59",
+          "decimal": "1.10",
+          "text": "1 hr 6 mins",
+          "hours": 1,
+          "minutes": 6,
+          "seconds": 59,
+          "percent": 23.16
+        },
+        {
+          "name": "VS Code",
+          "total_seconds": 2727.299,
+          "ai_additions": 42,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "GPT": 42
+          },
+          "ai_input_tokens": 66605,
+          "ai_cached_input_tokens": 9772416,
+          "ai_output_tokens": 23409,
+          "ai_prompt_length_sum": 1731,
+          "ai_prompt_events_total": 2,
+          "ai_model_costs": {
+            "GPT": 1.301701
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 42,
+              "cost": 1.301701,
+              "input_tokens": 66605,
+              "output_tokens": 23409,
+              "cached_input_tokens": 9772416
+            },
+            {
+              "name": "Codex-Vscode",
+              "lines": 0,
+              "cost": 0.0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cached_input_tokens": 0
+            }
+          ],
+          "ai_model_total_cost": 1.301701,
+          "ai_prompt_length_avg": 866,
+          "ai_prompt_length_avg_per_session": 866,
+          "ai_prompt_length_median_per_session": 866,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 4,
+          "digital": "0:45:27",
+          "decimal": "0.75",
+          "text": "45 mins",
+          "hours": 0,
+          "minutes": 45,
+          "seconds": 27,
+          "percent": 15.72
+        }
+      ],
+      "operating_systems": [
+        {
+          "name": "Windows",
+          "total_seconds": 17353.387,
+          "digital": "4:49:13",
+          "decimal": "4.82",
+          "text": "4 hrs 49 mins",
+          "hours": 4,
+          "minutes": 49,
+          "seconds": 13,
+          "percent": 100.0
+        }
+      ],
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 16476.912,
+          "digital": "4:34:36",
+          "decimal": "4.57",
+          "text": "4 hrs 34 mins",
+          "hours": 4,
+          "minutes": 34,
+          "seconds": 36,
+          "percent": 94.95
+        },
+        {
+          "name": "Coding",
+          "total_seconds": 876.475,
+          "digital": "0:14:36",
+          "decimal": "0.23",
+          "text": "14 mins",
+          "hours": 0,
+          "minutes": 14,
+          "seconds": 36,
+          "percent": 5.05
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "time",
+          "total_seconds": 1279.912,
+          "digital": "0:21:19",
+          "decimal": "0.35",
+          "text": "21 mins",
+          "hours": 0,
+          "minutes": 21,
+          "seconds": 19,
+          "percent": 10.01
+        },
+        {
+          "name": "bs4",
+          "total_seconds": 1164.307,
+          "digital": "0:19:24",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 24,
+          "percent": 9.11
+        },
+        {
+          "name": "json",
+          "total_seconds": 945.285,
+          "digital": "0:15:45",
+          "decimal": "0.25",
+          "text": "15 mins",
+          "hours": 0,
+          "minutes": 15,
+          "seconds": 45,
+          "percent": 7.39
+        },
+        {
+          "name": "hashlib",
+          "total_seconds": 771.623,
+          "digital": "0:12:51",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 51,
+          "percent": 6.04
+        },
+        {
+          "name": "re",
+          "total_seconds": 692.126,
+          "digital": "0:11:32",
+          "decimal": "0.18",
+          "text": "11 mins",
+          "hours": 0,
+          "minutes": 11,
+          "seconds": 32,
+          "percent": 5.41
+        },
+        {
+          "name": "threading",
+          "total_seconds": 663.666,
+          "digital": "0:11:03",
+          "decimal": "0.18",
+          "text": "11 mins",
+          "hours": 0,
+          "minutes": 11,
+          "seconds": 3,
+          "percent": 5.19
+        },
+        {
+          "name": "vn.grs",
+          "total_seconds": 483.138,
+          "digital": "0:08:03",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 3,
+          "percent": 3.78
+        },
+        {
+          "name": "apache.ibatis",
+          "total_seconds": 477.683,
+          "digital": "0:07:57",
+          "decimal": "0.12",
+          "text": "7 mins",
+          "hours": 0,
+          "minutes": 7,
+          "seconds": 57,
+          "percent": 3.74
+        },
+        {
+          "name": "junit.jupiter",
+          "total_seconds": 466.964,
+          "digital": "0:07:46",
+          "decimal": "0.12",
+          "text": "7 mins",
+          "hours": 0,
+          "minutes": 7,
+          "seconds": 46,
+          "percent": 3.65
+        },
+        {
+          "name": "urllib",
+          "total_seconds": 441.51,
+          "digital": "0:07:21",
+          "decimal": "0.12",
+          "text": "7 mins",
+          "hours": 0,
+          "minutes": 7,
+          "seconds": 21,
+          "percent": 3.45
+        },
+        {
+          "name": "io",
+          "total_seconds": 400.68,
+          "digital": "0:06:40",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 40,
+          "percent": 3.13
+        },
+        {
+          "name": "PIL",
+          "total_seconds": 400.68,
+          "digital": "0:06:40",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 40,
+          "percent": 3.13
+        },
+        {
+          "name": "socket",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
+          "name": "ipaddress",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
+          "name": "trafilatura",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
+          "name": "http",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
+          "name": "ssl",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
+          "name": "feedparser",
+          "total_seconds": 356.165,
+          "digital": "0:05:56",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 56,
+          "percent": 2.79
+        },
+        {
+          "name": "springframework.boot",
+          "total_seconds": 255.155,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 2.0
+        },
+        {
+          "name": "springframework.transaction",
+          "total_seconds": 255.155,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 2.0
+        },
+        {
+          "name": "springframework.context",
+          "total_seconds": 255.155,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 2.0
+        },
+        {
+          "name": "springframework.jdbc",
+          "total_seconds": 255.155,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 2.0
+        },
+        {
+          "name": "mybatis.spring",
+          "total_seconds": 255.155,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 2.0
+        },
+        {
+          "name": "zaxxer.hikari",
+          "total_seconds": 255.155,
+          "digital": "0:04:15",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 15,
+          "percent": 2.0
+        },
+        {
+          "name": "datetime",
+          "total_seconds": 138.811,
+          "digital": "0:02:18",
+          "decimal": "0.03",
+          "text": "2 mins",
+          "hours": 0,
+          "minutes": 2,
+          "seconds": 18,
+          "percent": 1.09
+        },
+        {
+          "name": "backend",
+          "total_seconds": 137.143,
+          "digital": "0:02:17",
+          "decimal": "0.03",
+          "text": "2 mins",
+          "hours": 0,
+          "minutes": 2,
+          "seconds": 17,
+          "percent": 1.07
+        },
+        {
+          "name": "heapq",
+          "total_seconds": 107.186,
+          "digital": "0:01:47",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 47,
+          "percent": 0.84
+        },
+        {
+          "name": "sqlite3",
+          "total_seconds": 98.293,
+          "digital": "0:01:38",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 38,
+          "percent": 0.77
+        },
+        {
+          "name": "pydantic",
+          "total_seconds": 78.423,
+          "digital": "0:01:18",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 18,
+          "percent": 0.61
+        },
+        {
+          "name": "pathlib",
+          "total_seconds": 76.755,
+          "digital": "0:01:16",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 16,
+          "percent": 0.6
+        },
+        {
+          "name": "server",
+          "total_seconds": 73.503,
+          "digital": "0:01:13",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 13,
+          "percent": 0.57
+        },
+        {
+          "name": "argparse",
+          "total_seconds": 61.977,
+          "digital": "0:01:01",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 1,
+          "percent": 0.48
+        },
+        {
+          "name": "fastapi",
+          "total_seconds": 60.388,
+          "digital": "0:01:00",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 0,
+          "percent": 0.47
+        },
+        {
+          "name": "pytest",
+          "total_seconds": 60.388,
+          "digital": "0:01:00",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 0,
+          "percent": 0.47
+        },
+        {
+          "name": "springframework.stereotype",
+          "total_seconds": 16.174,
+          "digital": "0:00:16",
+          "decimal": "0.00",
+          "text": "16 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 16,
+          "percent": 0.13
+        },
+        {
+          "name": "shutil",
+          "total_seconds": 14.778,
+          "digital": "0:00:14",
+          "decimal": "0.00",
+          "text": "14 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 14,
+          "percent": 0.12
+        },
+        {
+          "name": "mockito.Mockito",
+          "total_seconds": 1.292,
+          "digital": "0:00:01",
+          "decimal": "0.00",
+          "text": "1 sec",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 1,
+          "percent": 0.01
+        },
+        {
+          "name": "fasterxml.jackson",
+          "total_seconds": 1.292,
+          "digital": "0:00:01",
+          "decimal": "0.00",
+          "text": "1 sec",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 1,
+          "percent": 0.01
+        },
+        {
+          "name": "mockito.ArgumentMatchers",
+          "total_seconds": 1.292,
+          "digital": "0:00:01",
+          "decimal": "0.00",
+          "text": "1 sec",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 1,
+          "percent": 0.01
+        },
+        {
+          "name": "mockito.ArgumentCaptor",
+          "total_seconds": 1.292,
+          "digital": "0:00:01",
+          "decimal": "0.00",
+          "text": "1 sec",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 1,
+          "percent": 0.01
+        },
+        {
+          "name": "lombok.Setter",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "lombok.Getter",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "lombok.extern",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "lombok.Builder",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        }
+      ],
+      "machines": [
+        {
+          "name": "ALEXANDER-II",
+          "total_seconds": 17353.387,
+          "machine_name_id": "6d69c55a-7487-4dee-b59f-1b6cedd37a20",
+          "digital": "4:49:13",
+          "decimal": "4.82",
+          "text": "4 hrs 49 mins",
+          "hours": 4,
+          "minutes": 49,
+          "seconds": 13,
+          "percent": 100.0
+        }
+      ],
       "projects": [
         {
           "name": "pm-mobile",
@@ -571,816 +1374,13 @@
           "percent": 0.42
         }
       ],
-      "languages": [
-        {
-          "name": "Markdown",
-          "total_seconds": 7387.604,
-          "digital": "2:03:07",
-          "decimal": "2.05",
-          "text": "2 hrs 3 mins",
-          "hours": 2,
-          "minutes": 3,
-          "seconds": 7,
-          "percent": 42.57
-        },
-        {
-          "name": "Other",
-          "total_seconds": 4260.561,
-          "digital": "1:11:00",
-          "decimal": "1.18",
-          "text": "1 hr 11 mins",
-          "hours": 1,
-          "minutes": 11,
-          "seconds": 0,
-          "percent": 24.55
-        },
-        {
-          "name": "Dart",
-          "total_seconds": 2216.024,
-          "digital": "0:36:56",
-          "decimal": "0.60",
-          "text": "36 mins",
-          "hours": 0,
-          "minutes": 36,
-          "seconds": 56,
-          "percent": 12.77
-        },
-        {
-          "name": "Python",
-          "total_seconds": 1308.372,
-          "digital": "0:21:48",
-          "decimal": "0.35",
-          "text": "21 mins",
-          "hours": 0,
-          "minutes": 21,
-          "seconds": 48,
-          "percent": 7.54
-        },
-        {
-          "name": "Text",
-          "total_seconds": 525.816,
-          "digital": "0:08:45",
-          "decimal": "0.13",
-          "text": "8 mins",
-          "hours": 0,
-          "minutes": 8,
-          "seconds": 45,
-          "percent": 3.03
-        },
-        {
-          "name": "Java Properties",
-          "total_seconds": 503.754,
-          "digital": "0:08:23",
-          "decimal": "0.13",
-          "text": "8 mins",
-          "hours": 0,
-          "minutes": 8,
-          "seconds": 23,
-          "percent": 2.9
-        },
-        {
-          "name": "Java",
-          "total_seconds": 495.149,
-          "digital": "0:08:15",
-          "decimal": "0.13",
-          "text": "8 mins",
-          "hours": 0,
-          "minutes": 8,
-          "seconds": 15,
-          "percent": 2.85
-        },
-        {
-          "name": "SQL",
-          "total_seconds": 326.741,
-          "digital": "0:05:26",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 26,
-          "percent": 1.88
-        },
-        {
-          "name": "JSON",
-          "total_seconds": 255.863,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 1.47
-        },
-        {
-          "name": "TypeScript",
-          "total_seconds": 73.503,
-          "digital": "0:01:13",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 13,
-          "percent": 0.42
-        },
-        {
-          "name": "Git Config",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        },
-        {
-          "name": "XML",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        }
-      ],
-      "dependencies": [
-        {
-          "name": "time",
-          "total_seconds": 1279.912,
-          "digital": "0:21:19",
-          "decimal": "0.35",
-          "text": "21 mins",
-          "hours": 0,
-          "minutes": 21,
-          "seconds": 19,
-          "percent": 10.01
-        },
-        {
-          "name": "bs4",
-          "total_seconds": 1164.307,
-          "digital": "0:19:24",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 24,
-          "percent": 9.11
-        },
-        {
-          "name": "json",
-          "total_seconds": 945.285,
-          "digital": "0:15:45",
-          "decimal": "0.25",
-          "text": "15 mins",
-          "hours": 0,
-          "minutes": 15,
-          "seconds": 45,
-          "percent": 7.39
-        },
-        {
-          "name": "hashlib",
-          "total_seconds": 771.623,
-          "digital": "0:12:51",
-          "decimal": "0.20",
-          "text": "12 mins",
-          "hours": 0,
-          "minutes": 12,
-          "seconds": 51,
-          "percent": 6.04
-        },
-        {
-          "name": "re",
-          "total_seconds": 692.126,
-          "digital": "0:11:32",
-          "decimal": "0.18",
-          "text": "11 mins",
-          "hours": 0,
-          "minutes": 11,
-          "seconds": 32,
-          "percent": 5.41
-        },
-        {
-          "name": "threading",
-          "total_seconds": 663.666,
-          "digital": "0:11:03",
-          "decimal": "0.18",
-          "text": "11 mins",
-          "hours": 0,
-          "minutes": 11,
-          "seconds": 3,
-          "percent": 5.19
-        },
-        {
-          "name": "vn.grs",
-          "total_seconds": 483.138,
-          "digital": "0:08:03",
-          "decimal": "0.13",
-          "text": "8 mins",
-          "hours": 0,
-          "minutes": 8,
-          "seconds": 3,
-          "percent": 3.78
-        },
-        {
-          "name": "apache.ibatis",
-          "total_seconds": 477.683,
-          "digital": "0:07:57",
-          "decimal": "0.12",
-          "text": "7 mins",
-          "hours": 0,
-          "minutes": 7,
-          "seconds": 57,
-          "percent": 3.74
-        },
-        {
-          "name": "junit.jupiter",
-          "total_seconds": 466.964,
-          "digital": "0:07:46",
-          "decimal": "0.12",
-          "text": "7 mins",
-          "hours": 0,
-          "minutes": 7,
-          "seconds": 46,
-          "percent": 3.65
-        },
-        {
-          "name": "urllib",
-          "total_seconds": 441.51,
-          "digital": "0:07:21",
-          "decimal": "0.12",
-          "text": "7 mins",
-          "hours": 0,
-          "minutes": 7,
-          "seconds": 21,
-          "percent": 3.45
-        },
-        {
-          "name": "io",
-          "total_seconds": 400.68,
-          "digital": "0:06:40",
-          "decimal": "0.10",
-          "text": "6 mins",
-          "hours": 0,
-          "minutes": 6,
-          "seconds": 40,
-          "percent": 3.13
-        },
-        {
-          "name": "PIL",
-          "total_seconds": 400.68,
-          "digital": "0:06:40",
-          "decimal": "0.10",
-          "text": "6 mins",
-          "hours": 0,
-          "minutes": 6,
-          "seconds": 40,
-          "percent": 3.13
-        },
-        {
-          "name": "socket",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
-          "name": "ipaddress",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
-          "name": "trafilatura",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
-          "name": "http",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
-          "name": "ssl",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
-          "name": "feedparser",
-          "total_seconds": 356.165,
-          "digital": "0:05:56",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 56,
-          "percent": 2.79
-        },
-        {
-          "name": "springframework.boot",
-          "total_seconds": 255.155,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 2.0
-        },
-        {
-          "name": "springframework.transaction",
-          "total_seconds": 255.155,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 2.0
-        },
-        {
-          "name": "springframework.context",
-          "total_seconds": 255.155,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 2.0
-        },
-        {
-          "name": "springframework.jdbc",
-          "total_seconds": 255.155,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 2.0
-        },
-        {
-          "name": "mybatis.spring",
-          "total_seconds": 255.155,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 2.0
-        },
-        {
-          "name": "zaxxer.hikari",
-          "total_seconds": 255.155,
-          "digital": "0:04:15",
-          "decimal": "0.07",
-          "text": "4 mins",
-          "hours": 0,
-          "minutes": 4,
-          "seconds": 15,
-          "percent": 2.0
-        },
-        {
-          "name": "datetime",
-          "total_seconds": 138.811,
-          "digital": "0:02:18",
-          "decimal": "0.03",
-          "text": "2 mins",
-          "hours": 0,
-          "minutes": 2,
-          "seconds": 18,
-          "percent": 1.09
-        },
-        {
-          "name": "backend",
-          "total_seconds": 137.143,
-          "digital": "0:02:17",
-          "decimal": "0.03",
-          "text": "2 mins",
-          "hours": 0,
-          "minutes": 2,
-          "seconds": 17,
-          "percent": 1.07
-        },
-        {
-          "name": "heapq",
-          "total_seconds": 107.186,
-          "digital": "0:01:47",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 47,
-          "percent": 0.84
-        },
-        {
-          "name": "sqlite3",
-          "total_seconds": 98.293,
-          "digital": "0:01:38",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 38,
-          "percent": 0.77
-        },
-        {
-          "name": "pydantic",
-          "total_seconds": 78.423,
-          "digital": "0:01:18",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 18,
-          "percent": 0.61
-        },
-        {
-          "name": "pathlib",
-          "total_seconds": 76.755,
-          "digital": "0:01:16",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 16,
-          "percent": 0.6
-        },
-        {
-          "name": "server",
-          "total_seconds": 73.503,
-          "digital": "0:01:13",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 13,
-          "percent": 0.57
-        },
-        {
-          "name": "argparse",
-          "total_seconds": 61.977,
-          "digital": "0:01:01",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 1,
-          "percent": 0.48
-        },
-        {
-          "name": "fastapi",
-          "total_seconds": 60.388,
-          "digital": "0:01:00",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 0,
-          "percent": 0.47
-        },
-        {
-          "name": "pytest",
-          "total_seconds": 60.388,
-          "digital": "0:01:00",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 0,
-          "percent": 0.47
-        },
-        {
-          "name": "springframework.stereotype",
-          "total_seconds": 16.174,
-          "digital": "0:00:16",
-          "decimal": "0.00",
-          "text": "16 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 16,
-          "percent": 0.13
-        },
-        {
-          "name": "shutil",
-          "total_seconds": 14.778,
-          "digital": "0:00:14",
-          "decimal": "0.00",
-          "text": "14 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 14,
-          "percent": 0.12
-        },
-        {
-          "name": "mockito.Mockito",
-          "total_seconds": 1.292,
-          "digital": "0:00:01",
-          "decimal": "0.00",
-          "text": "1 sec",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 1,
-          "percent": 0.01
-        },
-        {
-          "name": "fasterxml.jackson",
-          "total_seconds": 1.292,
-          "digital": "0:00:01",
-          "decimal": "0.00",
-          "text": "1 sec",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 1,
-          "percent": 0.01
-        },
-        {
-          "name": "mockito.ArgumentMatchers",
-          "total_seconds": 1.292,
-          "digital": "0:00:01",
-          "decimal": "0.00",
-          "text": "1 sec",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 1,
-          "percent": 0.01
-        },
-        {
-          "name": "mockito.ArgumentCaptor",
-          "total_seconds": 1.292,
-          "digital": "0:00:01",
-          "decimal": "0.00",
-          "text": "1 sec",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 1,
-          "percent": 0.01
-        },
-        {
-          "name": "lombok.Setter",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        },
-        {
-          "name": "lombok.Getter",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        },
-        {
-          "name": "lombok.extern",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        },
-        {
-          "name": "lombok.Builder",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        }
-      ],
-      "machines": [
-        {
-          "name": "ALEXANDER-II",
-          "total_seconds": 17353.387,
-          "machine_name_id": "6d69c55a-7487-4dee-b59f-1b6cedd37a20",
-          "digital": "4:49:13",
-          "decimal": "4.82",
-          "text": "4 hrs 49 mins",
-          "hours": 4,
-          "minutes": 49,
-          "seconds": 13,
-          "percent": 100.0
-        }
-      ],
-      "editors": [
-        {
-          "name": "Claude Code",
-          "total_seconds": 10607.063,
-          "ai_additions": 1284,
-          "ai_deletions": 26,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {
-            "Opus": 1310
-          },
-          "ai_input_tokens": 2497391,
-          "ai_cached_input_tokens": 147478471,
-          "ai_output_tokens": 239172,
-          "ai_prompt_length_sum": 56151,
-          "ai_prompt_events_total": 59,
-          "ai_model_costs": {
-            "Opus": 44.2687
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "Opus",
-              "lines": 1310,
-              "cost": 44.2687,
-              "input_tokens": 2497391,
-              "output_tokens": 239172,
-              "cached_input_tokens": 147478471
-            }
-          ],
-          "ai_model_total_cost": 44.2687,
-          "ai_prompt_length_avg": 952,
-          "ai_prompt_length_avg_per_session": 1718,
-          "ai_prompt_length_median_per_session": 731,
-          "ai_prompt_events_avg_per_session": 8,
-          "ai_prompt_events_median_per_session": 4,
-          "ai_sessions": 7,
-          "digital": "2:56:47",
-          "decimal": "2.93",
-          "text": "2 hrs 56 mins",
-          "hours": 2,
-          "minutes": 56,
-          "seconds": 47,
-          "percent": 61.12
-        },
-        {
-          "name": "Codex Vscode",
-          "total_seconds": 4019.025,
-          "ai_additions": 134,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {
-            "GPT": 134
-          },
-          "ai_input_tokens": 1552813,
-          "ai_cached_input_tokens": 20362880,
-          "ai_output_tokens": 77034,
-          "ai_prompt_length_sum": 476,
-          "ai_prompt_events_total": 10,
-          "ai_model_costs": {
-            "GPT": 4.393622
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "GPT",
-              "lines": 134,
-              "cost": 4.393622,
-              "input_tokens": 1552813,
-              "output_tokens": 77034,
-              "cached_input_tokens": 20362880
-            }
-          ],
-          "ai_model_total_cost": 4.393622,
-          "ai_prompt_length_avg": 48,
-          "ai_prompt_length_avg_per_session": 44,
-          "ai_prompt_length_median_per_session": 39,
-          "ai_prompt_events_avg_per_session": 2,
-          "ai_prompt_events_median_per_session": 2,
-          "ai_sessions": 4,
-          "digital": "1:06:59",
-          "decimal": "1.10",
-          "text": "1 hr 6 mins",
-          "hours": 1,
-          "minutes": 6,
-          "seconds": 59,
-          "percent": 23.16
-        },
-        {
-          "name": "VS Code",
-          "total_seconds": 2727.299,
-          "ai_additions": 42,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {
-            "GPT": 42
-          },
-          "ai_input_tokens": 66605,
-          "ai_cached_input_tokens": 9772416,
-          "ai_output_tokens": 23409,
-          "ai_prompt_length_sum": 1731,
-          "ai_prompt_events_total": 2,
-          "ai_model_costs": {
-            "GPT": 1.301701
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "GPT",
-              "lines": 42,
-              "cost": 1.301701,
-              "input_tokens": 66605,
-              "output_tokens": 23409,
-              "cached_input_tokens": 9772416
-            },
-            {
-              "name": "Codex-Vscode",
-              "lines": 0,
-              "cost": 0.0,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "cached_input_tokens": 0
-            }
-          ],
-          "ai_model_total_cost": 1.301701,
-          "ai_prompt_length_avg": 866,
-          "ai_prompt_length_avg_per_session": 866,
-          "ai_prompt_length_median_per_session": 866,
-          "ai_prompt_events_avg_per_session": 0,
-          "ai_prompt_events_median_per_session": 0,
-          "ai_sessions": 4,
-          "digital": "0:45:27",
-          "decimal": "0.75",
-          "text": "45 mins",
-          "hours": 0,
-          "minutes": 45,
-          "seconds": 27,
-          "percent": 15.72
-        }
-      ],
-      "operating_systems": [
-        {
-          "name": "Windows",
-          "total_seconds": 17353.387,
-          "digital": "4:49:13",
-          "decimal": "4.82",
-          "text": "4 hrs 49 mins",
-          "hours": 4,
-          "minutes": 49,
-          "seconds": 13,
-          "percent": 100.0
-        }
-      ],
-      "categories": [
-        {
-          "name": "AI Coding",
-          "total_seconds": 16476.912,
-          "digital": "4:34:36",
-          "decimal": "4.57",
-          "text": "4 hrs 34 mins",
-          "hours": 4,
-          "minutes": 34,
-          "seconds": 36,
-          "percent": 94.95
-        },
-        {
-          "name": "Coding",
-          "total_seconds": 876.475,
-          "digital": "0:14:36",
-          "decimal": "0.23",
-          "text": "14 mins",
-          "hours": 0,
-          "minutes": 14,
-          "seconds": 36,
-          "percent": 5.05
-        }
-      ]
+      "range": {
+        "start": "2026-11-29T17:00:00Z",
+        "end": "2026-11-30T16:59:59Z",
+        "date": "2026-11-30",
+        "text": "Mon Nov 30th 2026",
+        "timezone": "Asia/Ho_Chi_Minh"
+      }
     }
   ],
   "start": "2026-11-29T17:00:00Z",
