@@ -2,18 +2,18 @@
 
 Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
-> Last updated: **2026-12-05 08:43 ICT**
+> Last updated: **2026-12-06 07:53 ICT**
 
 ## Overview
 
 | Metric | Coding time |
 |---|---:|
-| Today | **25m** |
-| This week | **25h 52m** |
-| This month | **21h 3m** |
-| This year | **542h 50m** |
-| All archived time | **542h 50m** |
-| Daily average (active days) | **4h 53m** |
+| Today | **0m** |
+| This week | **26h 45m** |
+| This month | **21h 56m** |
+| This year | **543h 43m** |
+| All archived time | **543h 43m** |
+| Daily average (active days) | **4h 54m** |
 | Active days | **111** |
 | Best day | **2026-11-13 (10h 2m)** |
 
@@ -21,22 +21,22 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Day | Date | Coding time |
 |---|---|---:|
-| Sun | 2026-11-29 | 2h 30m |
 | Mon | 2026-11-30 | 4h 49m |
 | Tue | 2026-12-01 | 6h 3m |
 | Wed | 2026-12-02 | 5h 14m |
 | Thu | 2026-12-03 | 5h 7m |
 | Fri | 2026-12-04 | 4h 14m |
-| Sat | 2026-12-05 | 25m |
+| Sat | 2026-12-05 | 1h 18m |
+| Sun | 2026-12-06 | 0m |
 
 ## Top Languages
 
 | Language | Time | Share |
 |---|---:|---:|
-| Markdown | 156h 9m | 28.8% |
-| Other | 85h 15m | 15.7% |
+| Markdown | 156h 12m | 28.7% |
+| Other | 85h 26m | 15.7% |
 | Dart | 70h 13m | 12.9% |
-| TypeScript | 69h 49m | 12.9% |
+| TypeScript | 69h 49m | 12.8% |
 | Java | 53h 37m | 9.9% |
 | SQL | 19h 4m | 3.5% |
 | Python | 19h 3m | 3.5% |
@@ -46,27 +46,27 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 113h 19m | 20.9% |
-| gems-service-tsms | 97h 33m | 18.0% |
+| pm-mobile | 113h 58m | 21.0% |
+| gems-service-tsms | 97h 33m | 17.9% |
 | purchase-portal-be | 69h 9m | 12.7% |
 | purchase-portal-fe | 52h 50m | 9.7% |
 | hsafe-mobile | 44h 14m | 8.1% |
 | timesheet-claim | 35h 5m | 6.5% |
 | Lotte | 25h 56m | 4.8% |
-| Muahangre | 21h 7m | 3.9% |
+| Muahangre | 21h 15m | 3.9% |
 
 ## All Projects
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 113h 19m | 20.9% |
-| gems-service-tsms | 97h 33m | 18.0% |
+| pm-mobile | 113h 58m | 21.0% |
+| gems-service-tsms | 97h 33m | 17.9% |
 | purchase-portal-be | 69h 9m | 12.7% |
 | purchase-portal-fe | 52h 50m | 9.7% |
 | hsafe-mobile | 44h 14m | 8.1% |
 | timesheet-claim | 35h 5m | 6.5% |
 | Lotte | 25h 56m | 4.8% |
-| Muahangre | 21h 7m | 3.9% |
+| Muahangre | 21h 15m | 3.9% |
 | ria-fe-tsms | 16h 32m | 3.0% |
 | system-service-tsms-v2 | 13h 38m | 2.5% |
 | Zerun-pro-max | 11h 16m | 2.1% |
@@ -97,6 +97,7 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 | service | 8m | 0.0% |
 | system-service-tsms | 6m | 0.0% |
 | scratchpad | 6m | 0.0% |
+| agy | 5m | 0.0% |
 | public | 5m | 0.0% |
 | Default Project | 4m | 0.0% |
 | Downloads | 4m | 0.0% |
@@ -109,18 +110,24 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 | photos | 2m | 0.0% |
 | memories_v2 | 2m | 0.0% |
 | tsms-db | 2m | 0.0% |
+| agy2 | 1m | 0.0% |
 | purchase-portal-be-delivery-result | 1m | 0.0% |
 | logo | 1m | 0.0% |
 | repositories | 1m | 0.0% |
 | notifications | 1m | 0.0% |
 | preview | 1m | 0.0% |
-| Unknown Project | 1m | 0.0% |
 | owner-directives | 1m | 0.0% |
 | opencode | 1m | 0.0% |
 | flutter | 0m | 0.0% |
 | hi-res-music-mobile | 0m | 0.0% |
 | org.springframework.web.bind.annotation | 0m | 0.0% |
+| agy1 | 0m | 0.0% |
+| agyperm | 0m | 0.0% |
+| probe | 0m | 0.0% |
 | call_3laNqny9PAa4V1HhuZsTDlfz__vscode-1788538586664 | 0m | 0.0% |
+| Unknown Project | 0m | 0.0% |
+| r | 0m | 0.0% |
+| w | 0m | 0.0% |
 | lib | 0m | 0.0% |
 | layout | 0m | 0.0% |
 
@@ -128,11 +135,11 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Editor | Time | Share |
 |---|---:|---:|
-| Codex Vscode | 274h 18m | 50.5% |
+| Codex Vscode | 274h 26m | 50.5% |
 | VS Code | 156h 4m | 28.7% |
-| Claude Code | 97h 25m | 17.9% |
+| Claude Code | 97h 48m | 18.0% |
 | Opencode Cli | 9h 22m | 1.7% |
-| Antigravity CLI | 2h 46m | 0.5% |
+| Antigravity CLI | 3h 7m | 0.6% |
 | OpenCode | 56m | 0.2% |
 | Copilot CLI | 36m | 0.1% |
 | Antigravity Desktop | 27m | 0.1% |
@@ -141,7 +148,7 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | OS | Time | Share |
 |---|---:|---:|
-| Windows | 542h 50m | 100.0% |
+| Windows | 543h 43m | 100.0% |
 
 ## How it works
 
