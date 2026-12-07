@@ -1244,6 +1244,87 @@
       "ai_prompt_events_median_per_session": 0,
       "ai_prompt_length_avg_per_session": 0,
       "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1796488568.893,
+      "project": "Video",
+      "ai_input_tokens": 47721,
+      "ai_cached_input_tokens": 1033765,
+      "ai_output_tokens": 4095,
+      "duration": 133.727,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 0,
+          "cost": 0.479537,
+          "input_tokens": 47721,
+          "output_tokens": 4095,
+          "cached_input_tokens": 1033765
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.479537
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 307,
+      "ai_prompt_events_total": 3,
+      "color": null,
+      "ai_prompt_length_avg": 102,
+      "ai_prompt_events_avg_per_session": 3,
+      "ai_prompt_events_median_per_session": 3,
+      "ai_prompt_length_avg_per_session": 102,
+      "ai_prompt_length_median_per_session": 102
+    },
+    {
+      "time": 1796488702.62,
+      "project": "asm1",
+      "ai_input_tokens": 49329,
+      "ai_cached_input_tokens": 3668475,
+      "ai_output_tokens": 17315,
+      "duration": 1296.38,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 102,
+          "cost": 1.209329,
+          "input_tokens": 42044,
+          "output_tokens": 15373,
+          "cached_input_tokens": 3668475
+        },
+        {
+          "name": "Gemini",
+          "lines": 0,
+          "cost": 0.025492,
+          "input_tokens": 7285,
+          "output_tokens": 1942,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 102,
+      "ai_model_line_changes": {
+        "Opus": 102
+      },
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 1.209329,
+        "Gemini": 0.025492
+      },
+      "ai_sessions": 3,
+      "ai_prompt_length_sum": 19481,
+      "ai_prompt_events_total": 5,
+      "color": null,
+      "ai_prompt_length_avg": 3896,
+      "ai_prompt_events_avg_per_session": 2,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 2255,
+      "ai_prompt_length_median_per_session": 204
     }
   ],
   "start": "2026-12-04T17:00:00Z",

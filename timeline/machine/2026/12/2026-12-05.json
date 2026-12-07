@@ -438,6 +438,53 @@
       "ai_prompt_events_median_per_session": 1,
       "ai_prompt_length_avg_per_session": 154,
       "ai_prompt_length_median_per_session": 205
+    },
+    {
+      "time": 1796488568.893,
+      "project": "Video",
+      "ai_input_tokens": 97050,
+      "ai_cached_input_tokens": 4702240,
+      "ai_output_tokens": 21410,
+      "machine_name_id": "8136e195-3d49-43a8-954d-dd527bb4bfa0",
+      "duration": 1430.107,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 102,
+          "cost": 1.688866,
+          "input_tokens": 89765,
+          "output_tokens": 19468,
+          "cached_input_tokens": 4702240
+        },
+        {
+          "name": "Gemini",
+          "lines": 0,
+          "cost": 0.025492,
+          "input_tokens": 7285,
+          "output_tokens": 1942,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 102,
+      "ai_model_line_changes": {
+        "Opus": 102
+      },
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 1.688866,
+        "Gemini": 0.025492
+      },
+      "ai_sessions": 3,
+      "ai_prompt_length_sum": 19788,
+      "ai_prompt_events_total": 8,
+      "machine": "ALEXANDER-II",
+      "ai_prompt_length_avg": 2474,
+      "ai_prompt_events_avg_per_session": 3,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 1213,
+      "ai_prompt_length_median_per_session": 204
     }
   ],
   "start": "2026-12-04T17:00:00Z",
