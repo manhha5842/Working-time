@@ -99,6 +99,100 @@
       "ai_prompt_events_median_per_session": 1,
       "ai_prompt_length_avg_per_session": 931,
       "ai_prompt_length_median_per_session": 204
+    },
+    {
+      "time": 1796497944.34,
+      "project": "scratch-2026-12-05-668746",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "duration": 0.0,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 11795,
+      "ai_prompt_events_total": 1,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 0.0,
+      "manual_coding_seconds": 0.0,
+      "os": "Windows",
+      "ai_prompt_length_avg": 11795,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 11795,
+      "ai_prompt_length_median_per_session": 11795
+    },
+    {
+      "time": 1796572431.52,
+      "project": "Muahangre",
+      "ai_input_tokens": 372540,
+      "ai_cached_input_tokens": 9009797,
+      "ai_output_tokens": 24669,
+      "duration": 669.83,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 102,
+          "cost": 2.030006,
+          "input_tokens": 133557,
+          "output_tokens": 20065,
+          "cached_input_tokens": 5472389
+        },
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.86376,
+          "input_tokens": 235539,
+          "output_tokens": 3894,
+          "cached_input_tokens": 3537408
+        },
+        {
+          "name": "Gemini",
+          "lines": 0,
+          "cost": 0.010491,
+          "input_tokens": 3444,
+          "output_tokens": 710,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 93,
+      "ai_model_line_changes": {
+        "Opus": 102
+      },
+      "ai_deletions": 9,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.86376,
+        "Opus": 2.030006,
+        "Gemini": 0.010491
+      },
+      "ai_sessions": 3,
+      "ai_prompt_length_sum": 217,
+      "ai_prompt_events_total": 2,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 669.83,
+      "manual_coding_seconds": 0.0,
+      "os": "Windows",
+      "ai_prompt_length_avg": 108,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 108,
+      "ai_prompt_length_median_per_session": 108
     }
   ],
   "start": "2026-12-05T17:00:00Z",
