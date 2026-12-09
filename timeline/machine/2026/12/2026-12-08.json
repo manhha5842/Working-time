@@ -92,49 +92,259 @@
     {
       "time": 1796695100.42,
       "project": "purchase-portal-be",
-      "ai_input_tokens": 1092591,
-      "ai_cached_input_tokens": 23397509,
-      "ai_output_tokens": 56341,
+      "ai_input_tokens": 2594245,
+      "ai_cached_input_tokens": 71019046,
+      "ai_output_tokens": 170320,
       "machine_name_id": "923e80fb-bf9f-4c7f-b8c3-dce350a313d7",
-      "duration": 5630.037,
+      "duration": 11748.874,
       "ai_model_breakdown": [
         {
           "name": "Opus",
-          "lines": 118,
-          "cost": 5.86247,
-          "input_tokens": 462710,
-          "output_tokens": 50312,
-          "cached_input_tokens": 15026949
+          "lines": 208,
+          "cost": 13.339494,
+          "input_tokens": 1121871,
+          "output_tokens": 105293,
+          "cached_input_tokens": 33730757
+        },
+        {
+          "name": "GPT",
+          "lines": 20,
+          "cost": 5.257273,
+          "input_tokens": 1388196,
+          "output_tokens": 60391,
+          "cached_input_tokens": 36589440
+        },
+        {
+          "name": "Sonnet",
+          "lines": 0,
+          "cost": 0.354485,
+          "input_tokens": 84178,
+          "output_tokens": 4636,
+          "cached_input_tokens": 698849
+        },
+        {
+          "name": "Codex-Vscode",
+          "lines": 0,
+          "cost": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 228,
+      "ai_model_line_changes": {
+        "Opus": 208,
+        "GPT": 20
+      },
+      "ai_deletions": 0,
+      "human_additions": 6,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 13.339494,
+        "GPT": 5.257273,
+        "Sonnet": 0.354485
+      },
+      "ai_sessions": 9,
+      "ai_prompt_length_sum": 28210,
+      "ai_prompt_events_total": 29,
+      "machine": "ALEXANDER-II",
+      "ai_prompt_length_avg": 973,
+      "ai_prompt_events_avg_per_session": 3,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 2013,
+      "ai_prompt_length_median_per_session": 140
+    },
+    {
+      "time": 1796708938.225,
+      "project": "Lotte",
+      "ai_input_tokens": 7377,
+      "ai_cached_input_tokens": 2147481,
+      "ai_output_tokens": 8579,
+      "machine_name_id": "923e80fb-bf9f-4c7f-b8c3-dce350a313d7",
+      "duration": 698.348,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 0,
+          "cost": 0.630585,
+          "input_tokens": 7377,
+          "output_tokens": 8579,
+          "cached_input_tokens": 2147481
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.630585
+      },
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 17264,
+      "ai_prompt_events_total": 4,
+      "machine": "ALEXANDER-II",
+      "ai_prompt_length_avg": 4316,
+      "ai_prompt_events_avg_per_session": 2,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 8544,
+      "ai_prompt_length_median_per_session": 8544
+    },
+    {
+      "time": 1796710719.885,
+      "project": "ria-fe-tsms",
+      "ai_input_tokens": 360759,
+      "ai_cached_input_tokens": 44926006,
+      "ai_output_tokens": 140557,
+      "machine_name_id": "923e80fb-bf9f-4c7f-b8c3-dce350a313d7",
+      "duration": 5490.341,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 232,
+          "cost": 13.239376,
+          "input_tokens": 360759,
+          "output_tokens": 140557,
+          "cached_input_tokens": 44926006
+        }
+      ],
+      "ai_additions": 160,
+      "ai_model_line_changes": {
+        "Opus": 232
+      },
+      "ai_deletions": 72,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 13.239376
+      },
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 3935,
+      "ai_prompt_events_total": 30,
+      "machine": "ALEXANDER-II",
+      "ai_prompt_length_avg": 131,
+      "ai_prompt_events_avg_per_session": 15,
+      "ai_prompt_events_median_per_session": 15,
+      "ai_prompt_length_avg_per_session": 184,
+      "ai_prompt_length_median_per_session": 184
+    },
+    {
+      "time": 1796717235.785,
+      "project": "purchase-portal-fe",
+      "ai_input_tokens": 1090440,
+      "ai_cached_input_tokens": 150809980,
+      "ai_output_tokens": 130068,
+      "machine_name_id": "923e80fb-bf9f-4c7f-b8c3-dce350a313d7",
+      "duration": 10796.283,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 88,
+          "cost": 29.288032,
+          "input_tokens": 245296,
+          "output_tokens": 110374,
+          "cached_input_tokens": 130496858
+        },
+        {
+          "name": "GPT",
+          "lines": 5,
+          "cost": 2.339003,
+          "input_tokens": 765578,
+          "output_tokens": 16698,
+          "cached_input_tokens": 19860224
+        },
+        {
+          "name": "Sonnet",
+          "lines": 0,
+          "cost": 0.279672,
+          "input_tokens": 79566,
+          "output_tokens": 2996,
+          "cached_input_tokens": 452898
+        },
+        {
+          "name": "Codex-Vscode",
+          "lines": 0,
+          "cost": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 88,
+      "ai_model_line_changes": {
+        "Opus": 88,
+        "GPT": 5
+      },
+      "ai_deletions": 5,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 29.288032,
+        "GPT": 2.339003,
+        "Sonnet": 0.279672
+      },
+      "ai_sessions": 6,
+      "ai_prompt_length_sum": 7278,
+      "ai_prompt_events_total": 30,
+      "machine": "ALEXANDER-II",
+      "ai_prompt_length_avg": 243,
+      "ai_prompt_events_avg_per_session": 5,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 1222,
+      "ai_prompt_length_median_per_session": 53
+    },
+    {
+      "time": 1796734846.693,
+      "project": "udon",
+      "ai_input_tokens": 110868,
+      "ai_cached_input_tokens": 582764,
+      "ai_output_tokens": 4395,
+      "machine_name_id": "c3797d87-2999-44ab-943e-91a42d295d13",
+      "duration": 73.515,
+      "ai_model_breakdown": [
+        {
+          "name": "Sonnet",
+          "lines": 0,
+          "cost": 0.254932,
+          "input_tokens": 77487,
+          "output_tokens": 2562,
+          "cached_input_tokens": 371692
         },
         {
           "name": "GPT",
           "lines": 0,
-          "cost": 2.157111,
-          "input_tokens": 629881,
-          "output_tokens": 6029,
-          "cached_input_tokens": 8370560
+          "cost": 0.106199,
+          "input_tokens": 33381,
+          "output_tokens": 1833,
+          "cached_input_tokens": 211072
+        },
+        {
+          "name": "Codex-Vscode",
+          "lines": 0,
+          "cost": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
         }
       ],
-      "ai_additions": 118,
-      "ai_model_line_changes": {
-        "Opus": 118
-      },
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
       "ai_deletions": 0,
-      "human_additions": 5,
+      "human_additions": 0,
       "human_deletions": 0,
       "ai_model_costs": {
-        "Opus": 5.86247,
-        "GPT": 2.157111
+        "GPT": 0.106199,
+        "Sonnet": 0.254932
       },
-      "ai_sessions": 4,
-      "ai_prompt_length_sum": 20272,
-      "ai_prompt_events_total": 13,
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 6002,
+      "ai_prompt_events_total": 2,
       "machine": "ALEXANDER-II",
-      "ai_prompt_length_avg": 1559,
-      "ai_prompt_events_avg_per_session": 3,
-      "ai_prompt_events_median_per_session": 3,
-      "ai_prompt_length_avg_per_session": 3251,
-      "ai_prompt_length_median_per_session": 120
+      "ai_prompt_length_avg": 3001,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 3001,
+      "ai_prompt_length_median_per_session": 3001
     }
   ],
   "start": "2026-12-07T17:00:00Z",
