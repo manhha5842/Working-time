@@ -2,43 +2,43 @@
 
 Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
-> Last updated: **2026-12-09 11:04 ICT**
+> Last updated: **2026-12-10 15:11 ICT**
 
 ## Overview
 
 | Metric | Coding time |
 |---|---:|
-| Today | **3h 28m** |
-| This week | **17h 46m** |
-| This month | **41h 11m** |
-| This year | **562h 59m** |
-| All archived time | **562h 59m** |
-| Daily average (active days) | **4h 54m** |
-| Active days | **115** |
+| Today | **4h 50m** |
+| This week | **27h 30m** |
+| This month | **50h 55m** |
+| This year | **572h 42m** |
+| All archived time | **572h 42m** |
+| Daily average (active days) | **4h 56m** |
+| Active days | **116** |
 | Best day | **2026-11-13 (10h 2m)** |
 
 ## Last 7 Days
 
 | Day | Date | Coding time |
 |---|---|---:|
-| Thu | 2026-12-03 | 5h 7m |
 | Fri | 2026-12-04 | 4h 14m |
 | Sat | 2026-12-05 | 1h 41m |
 | Sun | 2026-12-06 | 1h 6m |
 | Mon | 2026-12-07 | 6h 14m |
 | Tue | 2026-12-08 | 8h 4m |
-| Wed | 2026-12-09 | 3h 28m |
+| Wed | 2026-12-09 | 8h 22m |
+| Thu | 2026-12-10 | 4h 50m |
 
 ## Top Languages
 
 | Language | Time | Share |
 |---|---:|---:|
-| Markdown | 164h 24m | 29.2% |
-| Other | 92h 1m | 16.3% |
-| TypeScript | 70h 22m | 12.5% |
-| Dart | 70h 19m | 12.5% |
-| Java | 55h | 9.8% |
-| Python | 19h 36m | 3.5% |
+| Markdown | 168h 33m | 29.4% |
+| Other | 95h | 16.6% |
+| Dart | 71h 4m | 12.4% |
+| TypeScript | 70h 26m | 12.3% |
+| Java | 55h | 9.6% |
+| Python | 19h 36m | 3.4% |
 | SQL | 19h 15m | 3.4% |
 | Java Properties | 13h 2m | 2.3% |
 
@@ -46,29 +46,29 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 118h 19m | 21.0% |
-| gems-service-tsms | 97h 45m | 17.4% |
-| purchase-portal-be | 72h 2m | 12.8% |
-| purchase-portal-fe | 55h 41m | 9.9% |
-| hsafe-mobile | 44h 36m | 7.9% |
-| timesheet-claim | 35h 5m | 6.2% |
-| Lotte | 26h 54m | 4.8% |
-| Muahangre | 21h 51m | 3.9% |
+| pm-mobile | 125h 26m | 21.9% |
+| gems-service-tsms | 99h 4m | 17.3% |
+| purchase-portal-be | 72h 7m | 12.6% |
+| purchase-portal-fe | 56h 14m | 9.8% |
+| hsafe-mobile | 44h 36m | 7.8% |
+| timesheet-claim | 35h 5m | 6.1% |
+| Lotte | 26h 59m | 4.7% |
+| Muahangre | 22h 2m | 3.8% |
 
 ## All Projects
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 118h 19m | 21.0% |
-| gems-service-tsms | 97h 45m | 17.4% |
-| purchase-portal-be | 72h 2m | 12.8% |
-| purchase-portal-fe | 55h 41m | 9.9% |
-| hsafe-mobile | 44h 36m | 7.9% |
-| timesheet-claim | 35h 5m | 6.2% |
-| Lotte | 26h 54m | 4.8% |
-| Muahangre | 21h 51m | 3.9% |
+| pm-mobile | 125h 26m | 21.9% |
+| gems-service-tsms | 99h 4m | 17.3% |
+| purchase-portal-be | 72h 7m | 12.6% |
+| purchase-portal-fe | 56h 14m | 9.8% |
+| hsafe-mobile | 44h 36m | 7.8% |
+| timesheet-claim | 35h 5m | 6.1% |
+| Lotte | 26h 59m | 4.7% |
+| Muahangre | 22h 2m | 3.8% |
 | ria-fe-tsms | 16h 35m | 2.9% |
-| system-service-tsms-v2 | 14h 34m | 2.6% |
+| system-service-tsms-v2 | 14h 34m | 2.5% |
 | Zerun-pro-max | 11h 16m | 2.0% |
 | shopee-seeding-bot-develop | 8h 7m | 1.4% |
 | schedule-service-tsms | 7h 31m | 1.3% |
@@ -90,10 +90,11 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 | cleanup-test-orders-20261106 | 33m | 0.1% |
 | acc-enhancement-handoff | 29m | 0.1% |
 | AllShip | 24m | 0.1% |
+| pm-frontend | 21m | 0.1% |
+| pm-backend | 19m | 0.1% |
 | Projects | 18m | 0.1% |
 | payment-service-tsms | 17m | 0.1% |
 | cleanup-local-pur-20261111 | 16m | 0.0% |
-| pm-frontend | 15m | 0.0% |
 | gems142-20261109 | 14m | 0.0% |
 | procedures | 12m | 0.0% |
 | store-order-testability | 11m | 0.0% |
@@ -152,10 +153,10 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Editor | Time | Share |
 |---|---:|---:|
-| Codex Vscode | 278h 23m | 49.4% |
-| VS Code | 156h 34m | 27.8% |
-| Claude Code | 111h 46m | 19.9% |
-| Opencode Cli | 9h 22m | 1.7% |
+| Codex Vscode | 285h 20m | 49.8% |
+| VS Code | 157h 3m | 27.4% |
+| Claude Code | 114h 4m | 19.9% |
+| Opencode Cli | 9h 22m | 1.6% |
 | Antigravity CLI | 3h 18m | 0.6% |
 | Android Studio | 58m | 0.2% |
 | OpenCode | 56m | 0.2% |
@@ -165,7 +166,7 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | OS | Time | Share |
 |---|---:|---:|
-| Windows | 562h 59m | 100.0% |
+| Windows | 572h 42m | 100.0% |
 
 ## How it works
 
