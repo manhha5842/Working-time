@@ -1,21 +1,21 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-10T15:11:52.712659+07:00",
+  "generated_at": "2026-12-11T16:40:23.296633+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "archive": {
     "first_date": "2026-07-30",
-    "last_date": "2026-12-10",
-    "archived_days": 134,
-    "active_days": 116
+    "last_date": "2026-12-11",
+    "archived_days": 135,
+    "active_days": 117
   },
   "overview": {
-    "today_seconds": 17390.343,
-    "week_seconds": 98990.184,
-    "month_seconds": 183295.555,
-    "year_seconds": 2061733.681,
-    "all_archived_seconds": 2061733.681,
-    "daily_average_seconds": 17773.566,
-    "active_days": 116,
+    "today_seconds": 22083.061,
+    "week_seconds": 125448.03,
+    "month_seconds": 209753.401,
+    "year_seconds": 2088191.527,
+    "all_archived_seconds": 2088191.527,
+    "daily_average_seconds": 17847.791,
+    "active_days": 117,
     "best_day": {
       "date": "2026-11-13",
       "seconds": 36109.652
@@ -387481,15 +387481,15 @@
       ],
       "dependencies": [
         {
+          "name": "UserNotifications",
+          "seconds": 4443.462
+        },
+        {
           "name": "powerme_live_progress",
           "seconds": 4443.462
         },
         {
           "name": "Flutter",
-          "seconds": 4443.462
-        },
-        {
-          "name": "UserNotifications",
           "seconds": 4443.462
         },
         {
@@ -387501,6 +387501,18 @@
           "seconds": 219.748
         },
         {
+          "name": "messageBoardModel",
+          "seconds": 186.447
+        },
+        {
+          "name": "types",
+          "seconds": 186.447
+        },
+        {
+          "name": "messageBoardApi",
+          "seconds": 186.447
+        },
+        {
           "name": "ui",
           "seconds": 186.447
         },
@@ -387509,27 +387521,15 @@
           "seconds": 186.447
         },
         {
-          "name": "messageBoardApi",
-          "seconds": 186.447
-        },
-        {
           "name": "react",
           "seconds": 186.447
         },
         {
-          "name": "types",
-          "seconds": 186.447
-        },
-        {
-          "name": "messageBoardModel",
-          "seconds": 186.447
-        },
-        {
-          "name": "RecipientSelector",
+          "name": "MessageBoardShared",
           "seconds": 104.906
         },
         {
-          "name": "MessageBoardShared",
+          "name": "RecipientSelector",
           "seconds": 104.906
         },
         {
@@ -387537,15 +387537,15 @@
           "seconds": 104.906
         },
         {
+          "name": "lucide-react",
+          "seconds": 81.541
+        },
+        {
           "name": "i18next",
           "seconds": 81.541
         },
         {
           "name": "dayjs",
-          "seconds": 81.541
-        },
-        {
-          "name": "lucide-react",
           "seconds": 81.541
         },
         {
@@ -387557,11 +387557,11 @@
           "seconds": 28.58
         },
         {
-          "name": "userStore",
+          "name": "purPermissions",
           "seconds": 28.58
         },
         {
-          "name": "purPermissions",
+          "name": "userStore",
           "seconds": 28.58
         },
         {
@@ -387593,11 +387593,11 @@
           "seconds": 3.248
         },
         {
-          "name": "springframework.http",
+          "name": "fasterxml.jackson",
           "seconds": 3.248
         },
         {
-          "name": "fasterxml.jackson",
+          "name": "springframework.http",
           "seconds": 3.248
         },
         {
@@ -392837,27 +392837,27 @@
     },
     {
       "date": "2026-12-10",
-      "seconds": 17390.343,
+      "seconds": 21765.128,
       "projects": [
         {
           "name": "pm-mobile",
-          "seconds": 16451.981,
-          "ai_additions": 160,
+          "seconds": 19093.222,
+          "ai_additions": 226,
           "ai_deletions": 1,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "input_tokens": 3073271,
-          "cached_input_tokens": 68823667,
-          "output_tokens": 717545,
-          "prompt_length_sum": 14908,
-          "prompt_length_avg": 311,
-          "prompt_length_avg_per_session": 143,
-          "prompt_length_median_per_session": 75,
-          "prompt_events": 48,
-          "prompts_avg_per_session": 10,
+          "human_additions": 1,
+          "human_deletions": 1,
+          "input_tokens": 3437357,
+          "cached_input_tokens": 88162709,
+          "output_tokens": 757938,
+          "prompt_length_sum": 33732,
+          "prompt_length_avg": 562,
+          "prompt_length_avg_per_session": 535,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 60,
+          "prompts_avg_per_session": 5,
           "prompts_median_per_session": 2,
-          "sessions": 5,
-          "cost": 3.983651,
+          "sessions": 11,
+          "cost": 10.073282,
           "models": [
             {
               "name": "GPT",
@@ -392866,8 +392866,13 @@
             },
             {
               "name": "Opus",
+              "lines": 66.0,
+              "cost": 7.16105
+            },
+            {
+              "name": "Gemini",
               "lines": 0.0,
-              "cost": 1.096847
+              "cost": 0.025428
             },
             {
               "name": "Codex-Vscode",
@@ -392875,7 +392880,40 @@
               "cost": 0.0
             }
           ],
-          "tokens": 72614483
+          "tokens": 92358004
+        },
+        {
+          "name": "Lotte",
+          "seconds": 1454.126,
+          "ai_additions": 15,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 1025982,
+          "cached_input_tokens": 3921651,
+          "output_tokens": 23590,
+          "prompt_length_sum": 19278,
+          "prompt_length_avg": 4820,
+          "prompt_length_avg_per_session": 3231,
+          "prompt_length_median_per_session": 3232,
+          "prompt_events": 4,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 9,
+          "cost": 5.081633,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 15.0,
+              "cost": 4.808547
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.273086
+            }
+          ],
+          "tokens": 4971223
         },
         {
           "name": "Muahangre",
@@ -392906,88 +392944,404 @@
           "tokens": 17599287
         },
         {
-          "name": "Lotte",
-          "seconds": 293.891,
-          "ai_additions": 15,
+          "name": "carbonF",
+          "seconds": 208.326,
+          "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
-          "input_tokens": 857622,
-          "cached_input_tokens": 1844264,
-          "output_tokens": 3790,
-          "prompt_length_sum": 55,
-          "prompt_length_avg": 55,
-          "prompt_length_avg_per_session": 55,
-          "prompt_length_median_per_session": 55,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 204,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
           "prompt_events": 1,
           "prompts_avg_per_session": 1,
           "prompts_median_per_session": 1,
           "sessions": 1,
-          "cost": 3.875141,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "system-service-tsms-v2",
+          "seconds": 154.204,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 2387,
+          "cached_input_tokens": 381954,
+          "output_tokens": 3601,
+          "prompt_length_sum": 19,
+          "prompt_length_avg": 19,
+          "prompt_length_avg_per_session": 19,
+          "prompt_length_median_per_session": 19,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.157959,
           "models": [
             {
               "name": "Opus",
-              "lines": 15.0,
-              "cost": 3.875141
+              "lines": 0.0,
+              "cost": 0.157959
             }
           ],
-          "tokens": 2705676
+          "tokens": 387942
+        },
+        {
+          "name": "gems-service-tsms",
+          "seconds": 99.295,
+          "ai_additions": 2,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 421079,
+          "cached_input_tokens": 2186240,
+          "output_tokens": 3526,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 1.096042,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 2.0,
+              "cost": 1.096042
+            }
+          ],
+          "tokens": 2610845
+        },
+        {
+          "name": "neonW",
+          "seconds": 28.94,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 204,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "w",
+          "seconds": 28.489,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 204,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "carbonW",
+          "seconds": 26.0,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 204,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "hydrogenF",
+          "seconds": 14.817,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 204,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "hydrogenW",
+          "seconds": 7.769,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 204,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "probe",
+          "seconds": 4.623,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 214,
+          "prompt_length_avg": 214,
+          "prompt_length_avg_per_session": 214,
+          "prompt_length_median_per_session": 214,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "product-service-tsms",
+          "seconds": 0.846,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 3216,
+          "cached_input_tokens": 122131,
+          "output_tokens": 401,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 0.04531,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.04531
+            }
+          ],
+          "tokens": 125748
+        },
+        {
+          "name": "neonF",
+          "seconds": 0.0,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 204,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
         }
       ],
       "languages": [
         {
           "name": "Markdown",
-          "seconds": 12777.773
-        },
-        {
-          "name": "Dart",
-          "seconds": 2676.229
+          "seconds": 13177.376
         },
         {
           "name": "Other",
-          "seconds": 1779.14
+          "seconds": 4176.845
+        },
+        {
+          "name": "Dart",
+          "seconds": 3273.165
         },
         {
           "name": "Swift",
-          "seconds": 157.201
+          "seconds": 757.344
+        },
+        {
+          "name": "XML",
+          "seconds": 155.05
+        },
+        {
+          "name": "YAML",
+          "seconds": 117.775
+        },
+        {
+          "name": "PowerShell",
+          "seconds": 99.839
+        },
+        {
+          "name": "HTML",
+          "seconds": 7.734
         }
       ],
       "editors": [
         {
           "name": "Codex Vscode",
-          "seconds": 16090.813
-        },
-        {
-          "name": "VS Code",
-          "seconds": 850.584
+          "seconds": 16190.108
         },
         {
           "name": "Claude Code",
-          "seconds": 448.946
+          "seconds": 3001.508
+        },
+        {
+          "name": "VS Code",
+          "seconds": 1525.88
+        },
+        {
+          "name": "Antigravity CLI",
+          "seconds": 1047.632
         }
       ],
       "operating_systems": [
         {
           "name": "Windows",
-          "seconds": 17390.343
+          "seconds": 21765.128
         }
       ],
       "machines": [
         {
           "name": "ALEXANDER-II",
-          "seconds": 17390.343
+          "seconds": 21765.128
         }
       ],
       "categories": [
         {
           "name": "AI Coding",
-          "seconds": 17390.343
+          "seconds": 21582.906
+        },
+        {
+          "name": "Coding",
+          "seconds": 180.752
+        },
+        {
+          "name": "Writing Docs",
+          "seconds": 1.47
         }
       ],
       "dependencies": [
         {
           "name": "ActivityKit",
-          "seconds": 157.201
+          "seconds": 757.344
+        },
+        {
+          "name": "powerme_live_progress",
+          "seconds": 604.455
+        },
+        {
+          "name": "Flutter",
+          "seconds": 604.455
         },
         {
           "name": "WidgetKit",
@@ -392996,43 +393350,40 @@
         {
           "name": "SwiftUI",
           "seconds": 152.889
-        },
-        {
-          "name": "powerme_live_progress",
-          "seconds": 4.312
-        },
-        {
-          "name": "Flutter",
-          "seconds": 4.312
         }
       ],
       "ai": {
-        "ai_additions": 175,
+        "ai_additions": 243,
         "ai_deletions": 1,
-        "human_additions": 0,
-        "human_deletions": 0,
-        "input_tokens": 4758519,
-        "cached_input_tokens": 87432859,
-        "output_tokens": 728068,
-        "prompt_length_sum": 14963,
-        "prompt_length_avg": 305,
-        "prompt_length_avg_per_session": 128,
-        "prompt_length_median_per_session": 65,
-        "prompt_events": 49,
-        "prompts_avg_per_session": 7,
-        "prompts_median_per_session": 2,
-        "sessions": 7,
-        "cost": 11.257866,
+        "human_additions": 1,
+        "human_deletions": 1,
+        "input_tokens": 5717647,
+        "cached_input_tokens": 111539613,
+        "output_tokens": 795789,
+        "prompt_length_sum": 54671,
+        "prompt_length_avg": 749,
+        "prompt_length_avg_per_session": 596,
+        "prompt_length_median_per_session": 204,
+        "prompt_events": 73,
+        "prompts_avg_per_session": 3,
+        "prompts_median_per_session": 1,
+        "sessions": 21,
+        "cost": 19.8533,
         "models": [
           {
             "name": "GPT",
-            "lines": 161.0,
-            "cost": 6.285878
+            "lines": 163.0,
+            "cost": 7.38192
           },
           {
             "name": "Opus",
-            "lines": 15.0,
-            "cost": 4.971988
+            "lines": 81.0,
+            "cost": 12.172866
+          },
+          {
+            "name": "Gemini",
+            "lines": 0.0,
+            "cost": 0.298514
           },
           {
             "name": "Codex-Vscode",
@@ -393257,12 +393608,318 @@
             "ai_additions": 9,
             "ai_deletions": 1,
             "human_additions": 0,
-            "human_deletions": 0
+            "human_deletions": 1
           },
           {
             "name": "pm-mobile",
             "start_minute": 858.967,
             "duration_seconds": 71.088,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 891.683,
+            "duration_seconds": 472.274,
+            "ai_additions": 4,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "w",
+            "start_minute": 899.567,
+            "duration_seconds": 28.489,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 900.033,
+            "duration_seconds": 97.285,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 917.1,
+            "duration_seconds": 220.259,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "probe",
+            "start_minute": 920.783,
+            "duration_seconds": 1.007,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "product-service-tsms",
+            "start_minute": 920.8,
+            "duration_seconds": 0.846,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "system-service-tsms-v2",
+            "start_minute": 920.8,
+            "duration_seconds": 4.147,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "probe",
+            "start_minute": 920.883,
+            "duration_seconds": 3.616,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 920.933,
+            "duration_seconds": 216.805,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "system-service-tsms-v2",
+            "start_minute": 924.55,
+            "duration_seconds": 150.057,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 927.05,
+            "duration_seconds": 42.522,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 927.767,
+            "duration_seconds": 44.314,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 928.5,
+            "duration_seconds": 82.686,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 929.883,
+            "duration_seconds": 401.542,
+            "ai_additions": 26,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 936.567,
+            "duration_seconds": 159.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 939.217,
+            "duration_seconds": 199.458,
+            "ai_additions": 6,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "carbonW",
+            "start_minute": 942.55,
+            "duration_seconds": 1.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "neonW",
+            "start_minute": 942.567,
+            "duration_seconds": 1.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "carbonF",
+            "start_minute": 942.583,
+            "duration_seconds": 25.649,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 943.0,
+            "duration_seconds": 77.351,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "hydrogenW",
+            "start_minute": 944.3,
+            "duration_seconds": 7.769,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 944.417,
+            "duration_seconds": 28.231,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "hydrogenF",
+            "start_minute": 944.9,
+            "duration_seconds": 14.817,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 945.133,
+            "duration_seconds": 65.183,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "neonW",
+            "start_minute": 946.233,
+            "duration_seconds": 27.94,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 946.683,
+            "duration_seconds": 42.06,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "carbonF",
+            "start_minute": 947.4,
+            "duration_seconds": 119.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "carbonW",
+            "start_minute": 949.383,
+            "duration_seconds": 25.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "carbonF",
+            "start_minute": 949.8,
+            "duration_seconds": 63.677,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 950.85,
+            "duration_seconds": 696.941,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 1015.5,
+            "duration_seconds": 99.486,
+            "ai_additions": 30,
+            "ai_deletions": 0,
+            "human_additions": 1,
+            "human_deletions": 0
+          },
+          {
+            "name": "gems-service-tsms",
+            "start_minute": 1017.167,
+            "duration_seconds": 99.295,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 1018.817,
+            "duration_seconds": 520.294,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 1027.5,
+            "duration_seconds": 335.785,
             "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
@@ -393480,7 +394137,25 @@
           {
             "name": "Dart",
             "start_minute": 673.183,
-            "duration_seconds": 2676.229,
+            "duration_seconds": 341.901,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "YAML",
+            "start_minute": 678.883,
+            "duration_seconds": 117.775,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 1
+          },
+          {
+            "name": "Dart",
+            "start_minute": 680.85,
+            "duration_seconds": 2216.553,
             "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
@@ -393490,6 +394165,276 @@
             "name": "Swift",
             "start_minute": 858.967,
             "duration_seconds": 71.088,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "PowerShell",
+            "start_minute": 891.683,
+            "duration_seconds": 99.839,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 893.35,
+            "duration_seconds": 372.435,
+            "ai_additions": 1,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 899.567,
+            "duration_seconds": 28.489,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 900.033,
+            "duration_seconds": 97.285,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "HTML",
+            "start_minute": 917.1,
+            "duration_seconds": 7.734,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 917.233,
+            "duration_seconds": 202.121,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 920.6,
+            "duration_seconds": 11.411,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "XML",
+            "start_minute": 920.8,
+            "duration_seconds": 4.993,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 920.883,
+            "duration_seconds": 3.616,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Swift",
+            "start_minute": 920.933,
+            "duration_seconds": 216.805,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "XML",
+            "start_minute": 924.55,
+            "duration_seconds": 150.057,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 927.05,
+            "duration_seconds": 42.522,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Swift",
+            "start_minute": 927.767,
+            "duration_seconds": 44.314,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 928.5,
+            "duration_seconds": 82.686,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Swift",
+            "start_minute": 929.883,
+            "duration_seconds": 302.988,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Swift",
+            "start_minute": 934.917,
+            "duration_seconds": 36.036,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 935.533,
+            "duration_seconds": 11.303,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 935.717,
+            "duration_seconds": 51.215,
+            "ai_additions": 26,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 936.567,
+            "duration_seconds": 159.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 939.217,
+            "duration_seconds": 181.174,
+            "ai_additions": 6,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 942.233,
+            "duration_seconds": 1213.902,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 1015.5,
+            "duration_seconds": 36.876,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1016.117,
+            "duration_seconds": 5.064,
+            "ai_additions": 30,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 1016.2,
+            "duration_seconds": 0.061,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 1,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1016.2,
+            "duration_seconds": 2.027,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 1016.233,
+            "duration_seconds": 3.48,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1016.3,
+            "duration_seconds": 1.47,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 1016.317,
+            "duration_seconds": 12.097,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1016.533,
+            "duration_seconds": 137.706,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 1018.817,
+            "duration_seconds": 856.079,
             "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
@@ -393509,9 +394454,27 @@
           {
             "name": "AI Coding",
             "start_minute": 513.55,
-            "duration_seconds": 12254.213,
+            "duration_seconds": 9919.885,
             "ai_additions": 75,
             "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Coding",
+            "start_minute": 678.883,
+            "duration_seconds": 117.775,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 1
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 680.85,
+            "duration_seconds": 2216.553,
+            "ai_additions": 0,
+            "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
           },
@@ -393520,6 +394483,105 @@
             "start_minute": 858.967,
             "duration_seconds": 71.088,
             "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 891.683,
+            "duration_seconds": 598.048,
+            "ai_additions": 4,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 917.1,
+            "duration_seconds": 1069.247,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Coding",
+            "start_minute": 934.917,
+            "duration_seconds": 47.339,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 935.717,
+            "duration_seconds": 1605.291,
+            "ai_additions": 32,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 1015.5,
+            "duration_seconds": 41.94,
+            "ai_additions": 30,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Coding",
+            "start_minute": 1016.2,
+            "duration_seconds": 0.061,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 1,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 1016.2,
+            "duration_seconds": 2.027,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Coding",
+            "start_minute": 1016.233,
+            "duration_seconds": 3.48,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Writing Docs",
+            "start_minute": 1016.3,
+            "duration_seconds": 1.47,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Coding",
+            "start_minute": 1016.317,
+            "duration_seconds": 12.097,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 1016.533,
+            "duration_seconds": 993.785,
+            "ai_additions": 2,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
@@ -393610,11 +394672,20 @@
           {
             "name": "VS Code",
             "start_minute": 666.733,
-            "duration_seconds": 847.106,
+            "duration_seconds": 729.331,
             "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 678.883,
+            "duration_seconds": 117.775,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 1
           },
           {
             "name": "Codex Vscode",
@@ -393629,6 +394700,249 @@
             "name": "Claude Code",
             "start_minute": 858.967,
             "duration_seconds": 71.088,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 891.683,
+            "duration_seconds": 472.274,
+            "ai_additions": 4,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 899.567,
+            "duration_seconds": 42.119,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 900.267,
+            "duration_seconds": 83.655,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 917.1,
+            "duration_seconds": 220.259,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 920.783,
+            "duration_seconds": 1.007,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 920.8,
+            "duration_seconds": 4.993,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 920.883,
+            "duration_seconds": 220.421,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 924.55,
+            "duration_seconds": 192.579,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 927.767,
+            "duration_seconds": 44.314,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 928.5,
+            "duration_seconds": 82.686,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 929.883,
+            "duration_seconds": 302.988,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 934.917,
+            "duration_seconds": 47.339,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 935.717,
+            "duration_seconds": 34.673,
+            "ai_additions": 26,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 936.3,
+            "duration_seconds": 49.491,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 937.117,
+            "duration_seconds": 325.509,
+            "ai_additions": 6,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 942.55,
+            "duration_seconds": 27.649,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 943.0,
+            "duration_seconds": 77.351,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 944.3,
+            "duration_seconds": 393.677,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 950.85,
+            "duration_seconds": 696.941,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1015.5,
+            "duration_seconds": 41.94,
+            "ai_additions": 30,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 1016.2,
+            "duration_seconds": 0.061,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 1,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1016.2,
+            "duration_seconds": 2.027,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 1016.233,
+            "duration_seconds": 17.047,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 1016.533,
+            "duration_seconds": 38.411,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 1017.167,
+            "duration_seconds": 99.295,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 1018.817,
+            "duration_seconds": 538.404,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1027.8,
+            "duration_seconds": 317.675,
             "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
@@ -393648,9 +394962,27 @@
           {
             "name": "Windows",
             "start_minute": 513.55,
-            "duration_seconds": 12254.213,
+            "duration_seconds": 9919.885,
             "ai_additions": 75,
             "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 678.883,
+            "duration_seconds": 117.775,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 1
+          },
+          {
+            "name": "Windows",
+            "start_minute": 680.85,
+            "duration_seconds": 2216.553,
+            "ai_additions": 0,
+            "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
           },
@@ -393659,6 +394991,87 @@
             "start_minute": 858.967,
             "duration_seconds": 71.088,
             "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 891.683,
+            "duration_seconds": 598.048,
+            "ai_additions": 4,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 917.1,
+            "duration_seconds": 1069.247,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 934.917,
+            "duration_seconds": 47.339,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 935.717,
+            "duration_seconds": 1605.291,
+            "ai_additions": 32,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1015.5,
+            "duration_seconds": 41.94,
+            "ai_additions": 30,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1016.2,
+            "duration_seconds": 0.061,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 1,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1016.2,
+            "duration_seconds": 2.027,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1016.233,
+            "duration_seconds": 17.047,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1016.533,
+            "duration_seconds": 993.785,
+            "ai_additions": 2,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
@@ -393681,13 +395094,2797 @@
             "ai_additions": 75,
             "ai_deletions": 1,
             "human_additions": 0,
-            "human_deletions": 0
+            "human_deletions": 1
           },
           {
             "name": "ALEXANDER-II",
             "start_minute": 858.967,
             "duration_seconds": 71.088,
             "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 891.683,
+            "duration_seconds": 598.048,
+            "ai_additions": 4,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 917.1,
+            "duration_seconds": 2721.877,
+            "ai_additions": 32,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 1015.5,
+            "duration_seconds": 1054.86,
+            "ai_additions": 32,
+            "ai_deletions": 0,
+            "human_additions": 1,
+            "human_deletions": 0
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "seconds": 22083.061,
+      "projects": [
+        {
+          "name": "pm-mobile",
+          "seconds": 12195.612,
+          "ai_additions": 259,
+          "ai_deletions": 1,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 3759070,
+          "cached_input_tokens": 156717062,
+          "output_tokens": 347299,
+          "prompt_length_sum": 3258,
+          "prompt_length_avg": 121,
+          "prompt_length_avg_per_session": 180,
+          "prompt_length_median_per_session": 176,
+          "prompt_events": 27,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 1,
+          "sessions": 17,
+          "cost": 23.854094,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 260.0,
+              "cost": 14.451526
+            },
+            {
+              "name": "GPT",
+              "lines": 0.0,
+              "cost": 9.313355
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.073439
+            },
+            {
+              "name": "Haiku",
+              "lines": 0.0,
+              "cost": 0.015774
+            }
+          ],
+          "tokens": 160823431
+        },
+        {
+          "name": "scratch-2026-12-05-668746",
+          "seconds": 2782.804,
+          "ai_additions": 63,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 308524,
+          "cached_input_tokens": 27210937,
+          "output_tokens": 106792,
+          "prompt_length_sum": 3117,
+          "prompt_length_avg": 260,
+          "prompt_length_avg_per_session": 221,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 12,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 9,
+          "cost": 8.370303,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 63.0,
+              "cost": 8.05866
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.311643
+            }
+          ],
+          "tokens": 27626253
+        },
+        {
+          "name": "pm-docs",
+          "seconds": 2055.469,
+          "ai_additions": 19,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 188474,
+          "cached_input_tokens": 4056015,
+          "output_tokens": 25628,
+          "prompt_length_sum": 288,
+          "prompt_length_avg": 41,
+          "prompt_length_avg_per_session": 58,
+          "prompt_length_median_per_session": 58,
+          "prompt_events": 7,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 1,
+          "sessions": 3,
+          "cost": 1.956115,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 19.0,
+              "cost": 1.891067
+            },
+            {
+              "name": "Sonnet",
+              "lines": 0.0,
+              "cost": 0.062786
+            },
+            {
+              "name": "Haiku",
+              "lines": 0.0,
+              "cost": 0.002262
+            }
+          ],
+          "tokens": 4270117
+        },
+        {
+          "name": "purchase-portal-be",
+          "seconds": 1296.526,
+          "ai_additions": 18,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 84124,
+          "cached_input_tokens": 28280321,
+          "output_tokens": 14074,
+          "prompt_length_sum": 15065,
+          "prompt_length_avg": 3766,
+          "prompt_length_avg_per_session": 3766,
+          "prompt_length_median_per_session": 3766,
+          "prompt_events": 4,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 2,
+          "sessions": 2,
+          "cost": 6.25047,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 18.0,
+              "cost": 6.236328
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.014142
+            }
+          ],
+          "tokens": 28378519
+        },
+        {
+          "name": "pm-frontend",
+          "seconds": 866.286,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 6731,
+          "cached_input_tokens": 1468308,
+          "output_tokens": 6028,
+          "prompt_length_sum": 74,
+          "prompt_length_avg": 37,
+          "prompt_length_avg_per_session": 37,
+          "prompt_length_median_per_session": 37,
+          "prompt_events": 2,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 2,
+          "sessions": 1,
+          "cost": 0.441145,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.441145
+            }
+          ],
+          "tokens": 1481067
+        },
+        {
+          "name": "watering-automation-system",
+          "seconds": 693.748,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 207012,
+          "cached_input_tokens": 685312,
+          "output_tokens": 2390,
+          "prompt_length_sum": 382,
+          "prompt_length_avg": 127,
+          "prompt_length_avg_per_session": 127,
+          "prompt_length_median_per_session": 127,
+          "prompt_events": 3,
+          "prompts_avg_per_session": 3,
+          "prompts_median_per_session": 3,
+          "sessions": 1,
+          "cost": 0.506455,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 0.0,
+              "cost": 0.506455
+            }
+          ],
+          "tokens": 894714
+        },
+        {
+          "name": "TSMS Logic",
+          "seconds": 638.637,
+          "ai_additions": 11,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 4682,
+          "cached_input_tokens": 3801606,
+          "output_tokens": 1983,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 0.81871,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 11.0,
+              "cost": 0.81871
+            }
+          ],
+          "tokens": 3808271
+        },
+        {
+          "name": "Lotte",
+          "seconds": 586.859,
+          "ai_additions": 15,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 2707530,
+          "cached_input_tokens": 9535445,
+          "output_tokens": 15151,
+          "prompt_length_sum": 713,
+          "prompt_length_avg": 119,
+          "prompt_length_avg_per_session": 153,
+          "prompt_length_median_per_session": 153,
+          "prompt_events": 6,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 0,
+          "sessions": 6,
+          "cost": 12.96367,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 15.0,
+              "cost": 12.917733
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.045937
+            }
+          ],
+          "tokens": 12258126
+        },
+        {
+          "name": "Muahangre",
+          "seconds": 488.496,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 522975,
+          "cached_input_tokens": 4619776,
+          "output_tokens": 6357,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 1.571499,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 0.0,
+              "cost": 1.571499
+            }
+          ],
+          "tokens": 5149108
+        },
+        {
+          "name": "pm-backend",
+          "seconds": 323.828,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 18816,
+          "cached_input_tokens": 2344630,
+          "output_tokens": 5190,
+          "prompt_length_sum": 305,
+          "prompt_length_avg": 76,
+          "prompt_length_avg_per_session": 119,
+          "prompt_length_median_per_session": 119,
+          "prompt_events": 4,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 3,
+          "cost": 0.64799,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.64799
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 2368636
+        },
+        {
+          "name": "purchase-portal-fe",
+          "seconds": 84.846,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 4446,
+          "cached_input_tokens": 2722073,
+          "output_tokens": 1821,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 0.598618,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.598618
+            }
+          ],
+          "tokens": 2728340
+        },
+        {
+          "name": "w",
+          "seconds": 50.255,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 408,
+          "prompt_length_avg": 204,
+          "prompt_length_avg_per_session": 204,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 2,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 2,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.0
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "probe",
+          "seconds": 19.694,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 416,
+          "prompt_length_avg": 208,
+          "prompt_length_avg_per_session": 208,
+          "prompt_length_median_per_session": 208,
+          "prompt_events": 2,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 2,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "seconds": 11864.675
+        },
+        {
+          "name": "Markdown",
+          "seconds": 6848.226
+        },
+        {
+          "name": "Text",
+          "seconds": 1329.037
+        },
+        {
+          "name": "Dart",
+          "seconds": 751.999
+        },
+        {
+          "name": "SQL",
+          "seconds": 579.019
+        },
+        {
+          "name": "HTML",
+          "seconds": 383.725
+        },
+        {
+          "name": "PowerShell",
+          "seconds": 148.732
+        },
+        {
+          "name": "C#",
+          "seconds": 128.271
+        },
+        {
+          "name": "Python",
+          "seconds": 49.377
+        }
+      ],
+      "editors": [
+        {
+          "name": "Claude Code",
+          "seconds": 10687.092
+        },
+        {
+          "name": "Codex Vscode",
+          "seconds": 8308.783
+        },
+        {
+          "name": "Antigravity CLI",
+          "seconds": 2187.214
+        },
+        {
+          "name": "VS Code",
+          "seconds": 899.972
+        }
+      ],
+      "operating_systems": [
+        {
+          "name": "Windows",
+          "seconds": 22083.061
+        }
+      ],
+      "machines": [
+        {
+          "name": "ALEXANDER-II",
+          "seconds": 22083.061
+        }
+      ],
+      "categories": [
+        {
+          "name": "AI Coding",
+          "seconds": 22042.543
+        },
+        {
+          "name": "Coding",
+          "seconds": 40.518
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "PowerMe",
+          "seconds": 128.271
+        },
+        {
+          "name": "glob",
+          "seconds": 49.377
+        },
+        {
+          "name": "PIL",
+          "seconds": 49.377
+        },
+        {
+          "name": "pathlib",
+          "seconds": 49.377
+        },
+        {
+          "name": "MediatR",
+          "seconds": 2.636
+        }
+      ],
+      "ai": {
+        "ai_additions": 385,
+        "ai_deletions": 1,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "input_tokens": 7812384,
+        "cached_input_tokens": 241441485,
+        "output_tokens": 532713,
+        "prompt_length_sum": 24026,
+        "prompt_length_avg": 348,
+        "prompt_length_avg_per_session": 249,
+        "prompt_length_median_per_session": 204,
+        "prompt_events": 69,
+        "prompts_avg_per_session": 2,
+        "prompts_median_per_session": 1,
+        "sessions": 31,
+        "cost": 57.979069,
+        "models": [
+          {
+            "name": "Opus",
+            "lines": 386.0,
+            "cost": 46.061777
+          },
+          {
+            "name": "GPT",
+            "lines": 0.0,
+            "cost": 11.391309
+          },
+          {
+            "name": "Gemini",
+            "lines": 0.0,
+            "cost": 0.445161
+          },
+          {
+            "name": "Sonnet",
+            "lines": 0.0,
+            "cost": 0.062786
+          },
+          {
+            "name": "Haiku",
+            "lines": 0.0,
+            "cost": 0.018036
+          }
+        ]
+      },
+      "timelines": {
+        "project": [
+          {
+            "name": "pm-mobile",
+            "start_minute": 16.917,
+            "duration_seconds": 58.41,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 35.95,
+            "duration_seconds": 48.717,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 36.767,
+            "duration_seconds": 15.617,
+            "ai_additions": 19,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 37.033,
+            "duration_seconds": 404.763,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 43.767,
+            "duration_seconds": 821.583,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 57.467,
+            "duration_seconds": 615.654,
+            "ai_additions": 7,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "probe",
+            "start_minute": 67.733,
+            "duration_seconds": 10.519,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 67.9,
+            "duration_seconds": 1311.333,
+            "ai_additions": 32,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 89.75,
+            "duration_seconds": 27.97,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 90.217,
+            "duration_seconds": 295.178,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "w",
+            "start_minute": 95.15,
+            "duration_seconds": 14.234,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 95.383,
+            "duration_seconds": 2285.324,
+            "ai_additions": 17,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 133.467,
+            "duration_seconds": 5.897,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 133.567,
+            "duration_seconds": 4024.092,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 540.067,
+            "duration_seconds": 488.496,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 564.5,
+            "duration_seconds": 96.763,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 566.117,
+            "duration_seconds": 14.42,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-fe",
+            "start_minute": 566.367,
+            "duration_seconds": 84.846,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 567.767,
+            "duration_seconds": 414.185,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 574.683,
+            "duration_seconds": 9.944,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 574.833,
+            "duration_seconds": 0.844,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 574.85,
+            "duration_seconds": 1.855,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 574.883,
+            "duration_seconds": 19.163,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 575.2,
+            "duration_seconds": 242.448,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 579.25,
+            "duration_seconds": 274.441,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 583.817,
+            "duration_seconds": 60.989,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 584.833,
+            "duration_seconds": 83.838,
+            "ai_additions": 10,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "TSMS Logic",
+            "start_minute": 586.233,
+            "duration_seconds": 574.818,
+            "ai_additions": 6,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 595.817,
+            "duration_seconds": 5.078,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 595.9,
+            "duration_seconds": 6.105,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 596.0,
+            "duration_seconds": 185.643,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 599.1,
+            "duration_seconds": 575.717,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 608.683,
+            "duration_seconds": 362.335,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 614.733,
+            "duration_seconds": 759.349,
+            "ai_additions": 168,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "watering-automation-system",
+            "start_minute": 627.383,
+            "duration_seconds": 693.748,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-backend",
+            "start_minute": 638.95,
+            "duration_seconds": 123.018,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 641.0,
+            "duration_seconds": 5.365,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-backend",
+            "start_minute": 641.083,
+            "duration_seconds": 5.253,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "probe",
+            "start_minute": 641.183,
+            "duration_seconds": 9.175,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 641.333,
+            "duration_seconds": 269.602,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 645.817,
+            "duration_seconds": 25.316,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 646.25,
+            "duration_seconds": 11.033,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 646.433,
+            "duration_seconds": 4.907,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 646.517,
+            "duration_seconds": 36.295,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-frontend",
+            "start_minute": 647.117,
+            "duration_seconds": 833.137,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 661.0,
+            "duration_seconds": 28.937,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 661.483,
+            "duration_seconds": 21.748,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 661.85,
+            "duration_seconds": 6.054,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 661.95,
+            "duration_seconds": 12.127,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 686.033,
+            "duration_seconds": 4.741,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-backend",
+            "start_minute": 686.117,
+            "duration_seconds": 45.047,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-frontend",
+            "start_minute": 686.867,
+            "duration_seconds": 33.149,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-docs",
+            "start_minute": 687.417,
+            "duration_seconds": 325.558,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-backend",
+            "start_minute": 692.85,
+            "duration_seconds": 150.51,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 695.35,
+            "duration_seconds": 344.168,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 830.2,
+            "duration_seconds": 537.385,
+            "ai_additions": 0,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 839.167,
+            "duration_seconds": 68.248,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 840.3,
+            "duration_seconds": 1.706,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 840.317,
+            "duration_seconds": 19.657,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "TSMS Logic",
+            "start_minute": 840.65,
+            "duration_seconds": 63.819,
+            "ai_additions": 5,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 841.717,
+            "duration_seconds": 45.821,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 842.483,
+            "duration_seconds": 21.098,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 842.833,
+            "duration_seconds": 58.249,
+            "ai_additions": 33,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 843.8,
+            "duration_seconds": 23.631,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 844.2,
+            "duration_seconds": 14.725,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 868.767,
+            "duration_seconds": 579.003,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 878.417,
+            "duration_seconds": 149.178,
+            "ai_additions": 21,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 896.2,
+            "duration_seconds": 2007.08,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 929.65,
+            "duration_seconds": 27.455,
+            "ai_additions": 15,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 930.117,
+            "duration_seconds": 205.266,
+            "ai_additions": 1,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 933.533,
+            "duration_seconds": 232.727,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 937.417,
+            "duration_seconds": 14.557,
+            "ai_additions": 8,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 937.667,
+            "duration_seconds": 149.154,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 940.15,
+            "duration_seconds": 141.787,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 942.5,
+            "duration_seconds": 110.867,
+            "ai_additions": 41,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 944.35,
+            "duration_seconds": 42.192,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "w",
+            "start_minute": 945.067,
+            "duration_seconds": 36.021,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 945.667,
+            "duration_seconds": 1.413,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 945.683,
+            "duration_seconds": 33.566,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 946.25,
+            "duration_seconds": 309.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "language": [
+          {
+            "name": "Dart",
+            "start_minute": 16.917,
+            "duration_seconds": 5.135,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 17.0,
+            "duration_seconds": 2.84,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 17.05,
+            "duration_seconds": 32.543,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 17.583,
+            "duration_seconds": 17.892,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 35.95,
+            "duration_seconds": 469.097,
+            "ai_additions": 19,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 43.767,
+            "duration_seconds": 1288.505,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "PowerShell",
+            "start_minute": 65.25,
+            "duration_seconds": 148.732,
+            "ai_additions": 7,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 67.733,
+            "duration_seconds": 10.519,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 67.9,
+            "duration_seconds": 653.757,
+            "ai_additions": 32,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 78.8,
+            "duration_seconds": 1879.548,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 110.117,
+            "duration_seconds": 357.206,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 116.083,
+            "duration_seconds": 362.875,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 122.117,
+            "duration_seconds": 680.653,
+            "ai_additions": 15,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 133.467,
+            "duration_seconds": 5.897,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 133.567,
+            "duration_seconds": 242.278,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 137.6,
+            "duration_seconds": 3781.814,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 540.067,
+            "duration_seconds": 488.496,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 564.5,
+            "duration_seconds": 96.763,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 566.117,
+            "duration_seconds": 99.266,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "SQL",
+            "start_minute": 567.767,
+            "duration_seconds": 414.185,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 574.683,
+            "duration_seconds": 9.944,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "SQL",
+            "start_minute": 574.833,
+            "duration_seconds": 0.844,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 574.85,
+            "duration_seconds": 1.855,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "SQL",
+            "start_minute": 574.883,
+            "duration_seconds": 19.163,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 575.2,
+            "duration_seconds": 242.448,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 579.25,
+            "duration_seconds": 274.441,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "SQL",
+            "start_minute": 583.817,
+            "duration_seconds": 144.827,
+            "ai_additions": 10,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Text",
+            "start_minute": 586.233,
+            "duration_seconds": 574.818,
+            "ai_additions": 6,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 595.817,
+            "duration_seconds": 5.078,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Dart",
+            "start_minute": 595.9,
+            "duration_seconds": 6.105,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 596.0,
+            "duration_seconds": 185.643,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Text",
+            "start_minute": 599.1,
+            "duration_seconds": 575.717,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 608.683,
+            "duration_seconds": 362.335,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "HTML",
+            "start_minute": 614.733,
+            "duration_seconds": 383.725,
+            "ai_additions": 168,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 621.117,
+            "duration_seconds": 1069.372,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "C#",
+            "start_minute": 638.95,
+            "duration_seconds": 123.018,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 641.0,
+            "duration_seconds": 5.365,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "C#",
+            "start_minute": 641.083,
+            "duration_seconds": 5.253,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 641.183,
+            "duration_seconds": 1258.331,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 686.033,
+            "duration_seconds": 903.173,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 830.2,
+            "duration_seconds": 537.385,
+            "ai_additions": 0,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Text",
+            "start_minute": 839.167,
+            "duration_seconds": 69.954,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 840.317,
+            "duration_seconds": 19.657,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Text",
+            "start_minute": 840.65,
+            "duration_seconds": 63.819,
+            "ai_additions": 5,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 841.717,
+            "duration_seconds": 45.821,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Text",
+            "start_minute": 842.483,
+            "duration_seconds": 21.098,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 842.833,
+            "duration_seconds": 8.872,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Python",
+            "start_minute": 842.983,
+            "duration_seconds": 49.377,
+            "ai_additions": 33,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Text",
+            "start_minute": 843.8,
+            "duration_seconds": 23.631,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 844.2,
+            "duration_seconds": 14.725,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 868.767,
+            "duration_seconds": 579.003,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 878.417,
+            "duration_seconds": 149.178,
+            "ai_additions": 21,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 896.2,
+            "duration_seconds": 2888.893,
+            "ai_additions": 65,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 944.35,
+            "duration_seconds": 78.213,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 945.667,
+            "duration_seconds": 1.413,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 945.683,
+            "duration_seconds": 33.566,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 946.25,
+            "duration_seconds": 309.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "category": [
+          {
+            "name": "Coding",
+            "start_minute": 16.917,
+            "duration_seconds": 40.518,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 17.583,
+            "duration_seconds": 17.892,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 35.95,
+            "duration_seconds": 9880.881,
+            "ai_additions": 75,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 540.067,
+            "duration_seconds": 488.496,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 564.5,
+            "duration_seconds": 5858.496,
+            "ai_additions": 184,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 686.033,
+            "duration_seconds": 903.173,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 830.2,
+            "duration_seconds": 854.339,
+            "ai_additions": 40,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 868.767,
+            "duration_seconds": 728.181,
+            "ai_additions": 21,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 896.2,
+            "duration_seconds": 3311.085,
+            "ai_additions": 65,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "editor": [
+          {
+            "name": "VS Code",
+            "start_minute": 16.917,
+            "duration_seconds": 5.135,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 17.0,
+            "duration_seconds": 2.84,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 17.05,
+            "duration_seconds": 32.543,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 17.583,
+            "duration_seconds": 17.892,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 35.95,
+            "duration_seconds": 64.334,
+            "ai_additions": 19,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 37.033,
+            "duration_seconds": 404.763,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 43.767,
+            "duration_seconds": 821.583,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 57.467,
+            "duration_seconds": 358.161,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 63.433,
+            "duration_seconds": 27.512,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 63.9,
+            "duration_seconds": 75.279,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 65.15,
+            "duration_seconds": 45.702,
+            "ai_additions": 7,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 65.917,
+            "duration_seconds": 97.855,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 67.533,
+            "duration_seconds": 11.145,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 67.733,
+            "duration_seconds": 21.046,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 68.083,
+            "duration_seconds": 14.954,
+            "ai_additions": 32,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 68.333,
+            "duration_seconds": 252.469,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 72.533,
+            "duration_seconds": 1006.253,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 89.3,
+            "duration_seconds": 16.278,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 89.583,
+            "duration_seconds": 38.822,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 90.217,
+            "duration_seconds": 89.269,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 91.717,
+            "duration_seconds": 205.909,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 95.15,
+            "duration_seconds": 15.053,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 95.4,
+            "duration_seconds": 188.926,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 98.533,
+            "duration_seconds": 529.126,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 107.367,
+            "duration_seconds": 66.384,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 108.467,
+            "duration_seconds": 94.201,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 110.033,
+            "duration_seconds": 50.937,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 110.883,
+            "duration_seconds": 655.727,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 121.817,
+            "duration_seconds": 18.551,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 122.117,
+            "duration_seconds": 3.295,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 122.183,
+            "duration_seconds": 13.8,
+            "ai_additions": 15,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 122.417,
+            "duration_seconds": 6.052,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 122.517,
+            "duration_seconds": 657.506,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 133.467,
+            "duration_seconds": 5.897,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 133.567,
+            "duration_seconds": 1434.62,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 157.483,
+            "duration_seconds": 0.148,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 157.483,
+            "duration_seconds": 92.095,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 159.017,
+            "duration_seconds": 14.624,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 159.25,
+            "duration_seconds": 2482.605,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 540.067,
+            "duration_seconds": 488.496,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 564.5,
+            "duration_seconds": 642.02,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 575.2,
+            "duration_seconds": 242.448,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 579.25,
+            "duration_seconds": 2888.313,
+            "ai_additions": 184,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 627.383,
+            "duration_seconds": 99.702,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 629.05,
+            "duration_seconds": 594.046,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 638.95,
+            "duration_seconds": 2.636,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 639.0,
+            "duration_seconds": 0.392,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 639.0,
+            "duration_seconds": 102.608,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 640.717,
+            "duration_seconds": 22.747,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 641.083,
+            "duration_seconds": 5.253,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 641.183,
+            "duration_seconds": 242.269,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 645.217,
+            "duration_seconds": 1016.062,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 686.033,
+            "duration_seconds": 903.173,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 830.2,
+            "duration_seconds": 854.339,
+            "ai_additions": 40,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 868.767,
+            "duration_seconds": 728.181,
+            "ai_additions": 21,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 896.2,
+            "duration_seconds": 103.085,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 897.933,
+            "duration_seconds": 490.129,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 906.1,
+            "duration_seconds": 640.871,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 916.783,
+            "duration_seconds": 428.216,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 923.917,
+            "duration_seconds": 267.784,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 928.383,
+            "duration_seconds": 12.763,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 928.583,
+            "duration_seconds": 85.237,
+            "ai_additions": 15,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 930.017,
+            "duration_seconds": 13.859,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 930.233,
+            "duration_seconds": 183.141,
+            "ai_additions": 1,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 933.3,
+            "duration_seconds": 6.598,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 933.4,
+            "duration_seconds": 8.118,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 933.533,
+            "duration_seconds": 1.792,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 933.567,
+            "duration_seconds": 245.492,
+            "ai_additions": 8,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 937.667,
+            "duration_seconds": 151.044,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 940.183,
+            "duration_seconds": 204.956,
+            "ai_additions": 41,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 943.6,
+            "duration_seconds": 42.078,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 944.3,
+            "duration_seconds": 45.922,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 945.067,
+            "duration_seconds": 37.434,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 945.683,
+            "duration_seconds": 33.566,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 946.25,
+            "duration_seconds": 14.178,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 946.483,
+            "duration_seconds": 147.656,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 948.933,
+            "duration_seconds": 147.166,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "os": [
+          {
+            "name": "Windows",
+            "start_minute": 16.917,
+            "duration_seconds": 5.135,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 17.0,
+            "duration_seconds": 2.84,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 17.05,
+            "duration_seconds": 32.543,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 17.583,
+            "duration_seconds": 17.892,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 35.95,
+            "duration_seconds": 9880.881,
+            "ai_additions": 75,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 540.067,
+            "duration_seconds": 488.496,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 564.5,
+            "duration_seconds": 5858.496,
+            "ai_additions": 184,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 686.033,
+            "duration_seconds": 903.173,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 830.2,
+            "duration_seconds": 854.339,
+            "ai_additions": 40,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 868.767,
+            "duration_seconds": 728.181,
+            "ai_additions": 21,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 896.2,
+            "duration_seconds": 3311.085,
+            "ai_additions": 65,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "machine": [
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 16.917,
+            "duration_seconds": 58.41,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 35.95,
+            "duration_seconds": 9880.881,
+            "ai_additions": 75,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 540.067,
+            "duration_seconds": 488.496,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 564.5,
+            "duration_seconds": 5858.496,
+            "ai_additions": 184,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 686.033,
+            "duration_seconds": 903.173,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 830.2,
+            "duration_seconds": 854.339,
+            "ai_additions": 40,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 868.767,
+            "duration_seconds": 728.181,
+            "ai_additions": 21,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 896.2,
+            "duration_seconds": 3311.085,
+            "ai_additions": 65,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
