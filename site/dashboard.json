@@ -1,21 +1,21 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T16:40:23.296633+07:00",
+  "generated_at": "2026-12-12T17:04:48.872559+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "archive": {
     "first_date": "2026-07-30",
-    "last_date": "2026-12-11",
-    "archived_days": 135,
-    "active_days": 117
+    "last_date": "2026-12-12",
+    "archived_days": 136,
+    "active_days": 118
   },
   "overview": {
-    "today_seconds": 22083.061,
-    "week_seconds": 125448.03,
-    "month_seconds": 209753.401,
-    "year_seconds": 2088191.527,
-    "all_archived_seconds": 2088191.527,
-    "daily_average_seconds": 17847.791,
-    "active_days": 117,
+    "today_seconds": 14196.524,
+    "week_seconds": 143424.456,
+    "month_seconds": 227729.827,
+    "year_seconds": 2106167.953,
+    "all_archived_seconds": 2106167.953,
+    "daily_average_seconds": 17848.881,
+    "active_days": 118,
     "best_day": {
       "date": "2026-11-13",
       "seconds": 36109.652
@@ -395137,37 +395137,42 @@
     },
     {
       "date": "2026-12-11",
-      "seconds": 22083.061,
+      "seconds": 25862.963,
       "projects": [
         {
           "name": "pm-mobile",
-          "seconds": 12195.612,
+          "seconds": 13081.721,
           "ai_additions": 259,
           "ai_deletions": 1,
           "human_additions": 0,
           "human_deletions": 0,
-          "input_tokens": 3759070,
-          "cached_input_tokens": 156717062,
-          "output_tokens": 347299,
-          "prompt_length_sum": 3258,
-          "prompt_length_avg": 121,
-          "prompt_length_avg_per_session": 180,
-          "prompt_length_median_per_session": 176,
-          "prompt_events": 27,
+          "input_tokens": 3964352,
+          "cached_input_tokens": 158668757,
+          "output_tokens": 355333,
+          "prompt_length_sum": 4746,
+          "prompt_length_avg": 164,
+          "prompt_length_avg_per_session": 277,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 29,
           "prompts_avg_per_session": 2,
           "prompts_median_per_session": 1,
-          "sessions": 17,
-          "cost": 23.854094,
+          "sessions": 18,
+          "cost": 25.112417,
           "models": [
             {
               "name": "Opus",
               "lines": 260.0,
-              "cost": 14.451526
+              "cost": 15.596026
             },
             {
               "name": "GPT",
               "lines": 0.0,
               "cost": 9.313355
+            },
+            {
+              "name": "Sonnet",
+              "lines": 0.0,
+              "cost": 0.113823
             },
             {
               "name": "Gemini",
@@ -395180,40 +395185,40 @@
               "cost": 0.015774
             }
           ],
-          "tokens": 160823431
+          "tokens": 162988442
         },
         {
           "name": "scratch-2026-12-05-668746",
-          "seconds": 2782.804,
-          "ai_additions": 63,
-          "ai_deletions": 0,
+          "seconds": 4757.788,
+          "ai_additions": 150,
+          "ai_deletions": 1,
           "human_additions": 0,
           "human_deletions": 0,
-          "input_tokens": 308524,
-          "cached_input_tokens": 27210937,
-          "output_tokens": 106792,
-          "prompt_length_sum": 3117,
-          "prompt_length_avg": 260,
-          "prompt_length_avg_per_session": 221,
+          "input_tokens": 1083124,
+          "cached_input_tokens": 55465019,
+          "output_tokens": 209104,
+          "prompt_length_sum": 3864,
+          "prompt_length_avg": 203,
+          "prompt_length_avg_per_session": 190,
           "prompt_length_median_per_session": 204,
-          "prompt_events": 12,
+          "prompt_events": 19,
           "prompts_avg_per_session": 1,
           "prompts_median_per_session": 1,
-          "sessions": 9,
-          "cost": 8.370303,
+          "sessions": 14,
+          "cost": 19.152571,
           "models": [
             {
               "name": "Opus",
-              "lines": 63.0,
-              "cost": 8.05866
+              "lines": 151.0,
+              "cost": 18.582568
             },
             {
               "name": "Gemini",
               "lines": 0.0,
-              "cost": 0.311643
+              "cost": 0.570003
             }
           ],
-          "tokens": 27626253
+          "tokens": 56757247
         },
         {
           "name": "pm-docs",
@@ -395313,6 +395318,34 @@
             }
           ],
           "tokens": 1481067
+        },
+        {
+          "name": "gems-service-tsms",
+          "seconds": 827.572,
+          "ai_additions": 2,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 430743,
+          "cached_input_tokens": 2230912,
+          "output_tokens": 3660,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 1.121178,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 2.0,
+              "cost": 1.121178
+            }
+          ],
+          "tokens": 2665315
         },
         {
           "name": "watering-automation-system",
@@ -395465,6 +395498,34 @@
           "tokens": 2368636
         },
         {
+          "name": "Unknown Project",
+          "seconds": 85.0,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 25,
+          "prompt_length_avg": 25,
+          "prompt_length_avg_per_session": 25,
+          "prompt_length_median_per_session": 25,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
           "name": "purchase-portal-fe",
           "seconds": 84.846,
           "ai_additions": 0,
@@ -395527,7 +395588,7 @@
         },
         {
           "name": "probe",
-          "seconds": 19.694,
+          "seconds": 25.932,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
@@ -395535,14 +395596,14 @@
           "input_tokens": 0,
           "cached_input_tokens": 0,
           "output_tokens": 0,
-          "prompt_length_sum": 416,
+          "prompt_length_sum": 624,
           "prompt_length_avg": 208,
           "prompt_length_avg_per_session": 208,
           "prompt_length_median_per_session": 208,
-          "prompt_events": 2,
+          "prompt_events": 3,
           "prompts_avg_per_session": 1,
           "prompts_median_per_session": 1,
-          "sessions": 2,
+          "sessions": 3,
           "cost": 0.0,
           "models": [
             {
@@ -395557,11 +395618,11 @@
       "languages": [
         {
           "name": "Other",
-          "seconds": 11864.675
+          "seconds": 12842.021
         },
         {
           "name": "Markdown",
-          "seconds": 6848.226
+          "seconds": 9072.57
         },
         {
           "name": "Text",
@@ -395570,6 +395631,10 @@
         {
           "name": "Dart",
           "seconds": 751.999
+        },
+        {
+          "name": "Python",
+          "seconds": 627.588
         },
         {
           "name": "SQL",
@@ -395586,46 +395651,46 @@
         {
           "name": "C#",
           "seconds": 128.271
-        },
-        {
-          "name": "Python",
-          "seconds": 49.377
         }
       ],
       "editors": [
         {
           "name": "Claude Code",
-          "seconds": 10687.092
+          "seconds": 12878.406
         },
         {
           "name": "Codex Vscode",
-          "seconds": 8308.783
+          "seconds": 9136.355
         },
         {
           "name": "Antigravity CLI",
-          "seconds": 2187.214
+          "seconds": 2601.229
         },
         {
           "name": "VS Code",
           "seconds": 899.972
+        },
+        {
+          "name": "Antigravity Desktop",
+          "seconds": 347.0
         }
       ],
       "operating_systems": [
         {
           "name": "Windows",
-          "seconds": 22083.061
+          "seconds": 25862.963
         }
       ],
       "machines": [
         {
           "name": "ALEXANDER-II",
-          "seconds": 22083.061
+          "seconds": 25862.963
         }
       ],
       "categories": [
         {
           "name": "AI Coding",
-          "seconds": 22042.543
+          "seconds": 25822.445
         },
         {
           "name": "Coding",
@@ -395633,6 +395698,14 @@
         }
       ],
       "dependencies": [
+        {
+          "name": "pathlib",
+          "seconds": 627.588
+        },
+        {
+          "name": "re",
+          "seconds": 578.211
+        },
         {
           "name": "PowerMe",
           "seconds": 128.271
@@ -395646,51 +395719,47 @@
           "seconds": 49.377
         },
         {
-          "name": "pathlib",
-          "seconds": 49.377
-        },
-        {
           "name": "MediatR",
           "seconds": 2.636
         }
       ],
       "ai": {
-        "ai_additions": 385,
-        "ai_deletions": 1,
+        "ai_additions": 474,
+        "ai_deletions": 2,
         "human_additions": 0,
         "human_deletions": 0,
-        "input_tokens": 7812384,
-        "cached_input_tokens": 241441485,
-        "output_tokens": 532713,
-        "prompt_length_sum": 24026,
-        "prompt_length_avg": 348,
-        "prompt_length_avg_per_session": 249,
+        "input_tokens": 9223009,
+        "cached_input_tokens": 273878174,
+        "output_tokens": 646719,
+        "prompt_length_sum": 26494,
+        "prompt_length_avg": 331,
+        "prompt_length_avg_per_session": 269,
         "prompt_length_median_per_session": 204,
-        "prompt_events": 69,
+        "prompt_events": 80,
         "prompts_avg_per_session": 2,
         "prompts_median_per_session": 1,
-        "sessions": 31,
-        "cost": 57.979069,
+        "sessions": 38,
+        "cost": 71.140838,
         "models": [
           {
             "name": "Opus",
-            "lines": 386.0,
-            "cost": 46.061777
+            "lines": 474.0,
+            "cost": 57.730185
           },
           {
             "name": "GPT",
-            "lines": 0.0,
-            "cost": 11.391309
+            "lines": 2.0,
+            "cost": 12.512487
           },
           {
             "name": "Gemini",
             "lines": 0.0,
-            "cost": 0.445161
+            "cost": 0.703521
           },
           {
             "name": "Sonnet",
             "lines": 0.0,
-            "cost": 0.062786
+            "cost": 0.176609
           },
           {
             "name": "Haiku",
@@ -396420,6 +396489,87 @@
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "Unknown Project",
+            "start_minute": 982.733,
+            "duration_seconds": 85.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 1000.083,
+            "duration_seconds": 886.109,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 1014.85,
+            "duration_seconds": 373.874,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "gems-service-tsms",
+            "start_minute": 1021.083,
+            "duration_seconds": 827.572,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 1034.867,
+            "duration_seconds": 715.286,
+            "ai_additions": 46,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "probe",
+            "start_minute": 1046.8,
+            "duration_seconds": 0.898,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 1046.8,
+            "duration_seconds": 18.102,
+            "ai_additions": 18,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "probe",
+            "start_minute": 1047.117,
+            "duration_seconds": 5.339,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "scratch-2026-12-05-668746",
+            "start_minute": 1047.2,
+            "duration_seconds": 867.722,
+            "ai_additions": 23,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
           }
         ],
         "language": [
@@ -396935,6 +397085,105 @@
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 982.733,
+            "duration_seconds": 85.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 1000.083,
+            "duration_seconds": 886.109,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1014.85,
+            "duration_seconds": 1608.732,
+            "ai_additions": 48,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Python",
+            "start_minute": 1041.667,
+            "duration_seconds": 308.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 1046.8,
+            "duration_seconds": 0.898,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Python",
+            "start_minute": 1046.8,
+            "duration_seconds": 13.661,
+            "ai_additions": 18,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1047.033,
+            "duration_seconds": 4.441,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 1047.117,
+            "duration_seconds": 5.339,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1047.2,
+            "duration_seconds": 45.726,
+            "ai_additions": 0,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Python",
+            "start_minute": 1047.967,
+            "duration_seconds": 256.55,
+            "ai_additions": 23,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 1052.233,
+            "duration_seconds": 565.446,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
           }
         ],
         "category": [
@@ -397016,6 +397265,24 @@
             "duration_seconds": 3311.085,
             "ai_additions": 65,
             "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 982.733,
+            "duration_seconds": 85.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 1000.083,
+            "duration_seconds": 3694.902,
+            "ai_additions": 89,
+            "ai_deletions": 1,
             "human_additions": 0,
             "human_deletions": 0
           }
@@ -397713,6 +397980,132 @@
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "Antigravity Desktop",
+            "start_minute": 982.733,
+            "duration_seconds": 85.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1000.083,
+            "duration_seconds": 1259.983,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 1021.083,
+            "duration_seconds": 827.572,
+            "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1034.867,
+            "duration_seconds": 106.286,
+            "ai_additions": 46,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 1036.65,
+            "duration_seconds": 301.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity Desktop",
+            "start_minute": 1041.667,
+            "duration_seconds": 262.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 1046.033,
+            "duration_seconds": 46.898,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1046.8,
+            "duration_seconds": 18.102,
+            "ai_additions": 18,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 1047.117,
+            "duration_seconds": 20.561,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1047.45,
+            "duration_seconds": 87.439,
+            "ai_additions": 23,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 1048.917,
+            "duration_seconds": 3.392,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1048.967,
+            "duration_seconds": 35.09,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 1049.55,
+            "duration_seconds": 42.165,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 1050.25,
+            "duration_seconds": 684.414,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
           }
         ],
         "os": [
@@ -397814,6 +398207,24 @@
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 982.733,
+            "duration_seconds": 85.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1000.083,
+            "duration_seconds": 3694.902,
+            "ai_additions": 89,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
           }
         ],
         "machine": [
@@ -397885,6 +398296,1696 @@
             "start_minute": 896.2,
             "duration_seconds": 3311.085,
             "ai_additions": 65,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 982.733,
+            "duration_seconds": 85.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 1000.083,
+            "duration_seconds": 3694.902,
+            "ai_additions": 89,
+            "ai_deletions": 1,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "seconds": 14196.524,
+      "projects": [
+        {
+          "name": "pm-mobile",
+          "seconds": 13535.521,
+          "ai_additions": 50,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 2059449,
+          "cached_input_tokens": 250773888,
+          "output_tokens": 335912,
+          "prompt_length_sum": 2323,
+          "prompt_length_avg": 581,
+          "prompt_length_avg_per_session": 455,
+          "prompt_length_median_per_session": 455,
+          "prompt_events": 4,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 0,
+          "sessions": 4,
+          "cost": 16.447861,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 50.0,
+              "cost": 16.447861
+            },
+            {
+              "name": "Codex-Vscode",
+              "lines": 0.0,
+              "cost": 0.0
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 253169249
+        },
+        {
+          "name": "Muahangre",
+          "seconds": 487.452,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 422983,
+          "cached_input_tokens": 7630080,
+          "output_tokens": 8401,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 1.692988,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 0.0,
+              "cost": 1.692988
+            }
+          ],
+          "tokens": 8061464
+        },
+        {
+          "name": "Lotte",
+          "seconds": 165.806,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 90635,
+          "cached_input_tokens": 0,
+          "output_tokens": 34763,
+          "prompt_length_sum": 2406,
+          "prompt_length_avg": 219,
+          "prompt_length_avg_per_session": 219,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 11,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 14,
+          "cost": 1.039016,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 1.031614
+            },
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.004932
+            },
+            {
+              "name": "Sonnet",
+              "lines": 0.0,
+              "cost": 0.00247
+            }
+          ],
+          "tokens": 125398
+        },
+        {
+          "name": "work",
+          "seconds": 6.143,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 258,
+          "prompt_length_avg": 258,
+          "prompt_length_avg_per_session": 258,
+          "prompt_length_median_per_session": 258,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Sonnet",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "tmpjro22v.tmp.work",
+          "seconds": 1.602,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 223,
+          "prompt_length_avg": 223,
+          "prompt_length_avg_per_session": 223,
+          "prompt_length_median_per_session": 223,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "seconds": 12234.014
+        },
+        {
+          "name": "Markdown",
+          "seconds": 1962.51
+        }
+      ],
+      "editors": [
+        {
+          "name": "Codex Vscode",
+          "seconds": 14010.461
+        },
+        {
+          "name": "Antigravity CLI",
+          "seconds": 184.871
+        },
+        {
+          "name": "VS Code",
+          "seconds": 1.192
+        }
+      ],
+      "operating_systems": [
+        {
+          "name": "Windows",
+          "seconds": 14196.524
+        }
+      ],
+      "machines": [
+        {
+          "name": "ALEXANDER-II",
+          "seconds": 14196.524
+        }
+      ],
+      "categories": [
+        {
+          "name": "AI Coding",
+          "seconds": 14196.524
+        }
+      ],
+      "dependencies": [],
+      "ai": {
+        "ai_additions": 50,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "input_tokens": 2573067,
+        "cached_input_tokens": 258403968,
+        "output_tokens": 379076,
+        "prompt_length_sum": 5210,
+        "prompt_length_avg": 306,
+        "prompt_length_avg_per_session": 253,
+        "prompt_length_median_per_session": 204,
+        "prompt_events": 17,
+        "prompts_avg_per_session": 1,
+        "prompts_median_per_session": 1,
+        "sessions": 18,
+        "cost": 19.179865,
+        "models": [
+          {
+            "name": "GPT",
+            "lines": 50.0,
+            "cost": 18.140849
+          },
+          {
+            "name": "Gemini",
+            "lines": 0.0,
+            "cost": 1.031614
+          },
+          {
+            "name": "Opus",
+            "lines": 0.0,
+            "cost": 0.004932
+          },
+          {
+            "name": "Sonnet",
+            "lines": 0.0,
+            "cost": 0.00247
+          },
+          {
+            "name": "Codex-Vscode",
+            "lines": 0.0,
+            "cost": 0.0
+          }
+        ]
+      },
+      "timelines": {
+        "project": [
+          {
+            "name": "pm-mobile",
+            "start_minute": 14.1,
+            "duration_seconds": 9421.299,
+            "ai_additions": 50,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 536.85,
+            "duration_seconds": 446.762,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 634.917,
+            "duration_seconds": 13.941,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 635.15,
+            "duration_seconds": 7.067,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 635.267,
+            "duration_seconds": 0.971,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 635.283,
+            "duration_seconds": 8.722,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 635.433,
+            "duration_seconds": 0.083,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 635.433,
+            "duration_seconds": 13.704,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 635.65,
+            "duration_seconds": 3.698,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 635.717,
+            "duration_seconds": 1.529,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 635.75,
+            "duration_seconds": 6.131,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 635.85,
+            "duration_seconds": 1.248,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 635.867,
+            "duration_seconds": 8.915,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 636.017,
+            "duration_seconds": 8.009,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 636.15,
+            "duration_seconds": 6.427,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 636.25,
+            "duration_seconds": 11.143,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 636.45,
+            "duration_seconds": 0.524,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 636.45,
+            "duration_seconds": 178.474,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 639.433,
+            "duration_seconds": 3.986,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 639.483,
+            "duration_seconds": 96.315,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 641.1,
+            "duration_seconds": 1.854,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 641.133,
+            "duration_seconds": 27.845,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 641.6,
+            "duration_seconds": 1.476,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 641.617,
+            "duration_seconds": 93.524,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 643.183,
+            "duration_seconds": 0.286,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 643.183,
+            "duration_seconds": 5.251,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 643.267,
+            "duration_seconds": 3.116,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 643.317,
+            "duration_seconds": 151.635,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 645.85,
+            "duration_seconds": 3.923,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 645.917,
+            "duration_seconds": 230.789,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 649.767,
+            "duration_seconds": 19.003,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 650.083,
+            "duration_seconds": 81.57,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 651.433,
+            "duration_seconds": 18.332,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 651.733,
+            "duration_seconds": 550.095,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "tmpjro22v.tmp.work",
+            "start_minute": 660.917,
+            "duration_seconds": 1.321,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 660.933,
+            "duration_seconds": 4.679,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "tmpjro22v.tmp.work",
+            "start_minute": 661.017,
+            "duration_seconds": 0.281,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 661.017,
+            "duration_seconds": 7.022,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 661.133,
+            "duration_seconds": 0.185,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 661.133,
+            "duration_seconds": 45.512,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 661.9,
+            "duration_seconds": 1.822,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 661.917,
+            "duration_seconds": 5.178,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 662.017,
+            "duration_seconds": 0.743,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.017,
+            "duration_seconds": 4.016,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 662.083,
+            "duration_seconds": 7.501,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.217,
+            "duration_seconds": 0.74,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 662.233,
+            "duration_seconds": 3.135,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.283,
+            "duration_seconds": 0.115,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 662.283,
+            "duration_seconds": 3.685,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.333,
+            "duration_seconds": 5.065,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 662.433,
+            "duration_seconds": 2.508,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.467,
+            "duration_seconds": 0.408,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 662.467,
+            "duration_seconds": 2.084,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "work",
+            "start_minute": 662.517,
+            "duration_seconds": 5.245,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.6,
+            "duration_seconds": 1.755,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "work",
+            "start_minute": 662.633,
+            "duration_seconds": 0.898,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.633,
+            "duration_seconds": 1.389,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 662.667,
+            "duration_seconds": 2.111,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 662.7,
+            "duration_seconds": 347.602,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 668.5,
+            "duration_seconds": 24.196,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 668.9,
+            "duration_seconds": 33.955,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 669.467,
+            "duration_seconds": 14.573,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 669.7,
+            "duration_seconds": 119.276,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 671.7,
+            "duration_seconds": 3.258,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 671.75,
+            "duration_seconds": 97.647,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 673.367,
+            "duration_seconds": 0.26,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 673.383,
+            "duration_seconds": 152.835,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 675.933,
+            "duration_seconds": 17.997,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 676.217,
+            "duration_seconds": 82.856,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 677.6,
+            "duration_seconds": 4.308,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 677.683,
+            "duration_seconds": 103.839,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 679.417,
+            "duration_seconds": 3.957,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 679.467,
+            "duration_seconds": 96.108,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 681.083,
+            "duration_seconds": 17.123,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 681.367,
+            "duration_seconds": 369.571,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 687.517,
+            "duration_seconds": 4.383,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 687.6,
+            "duration_seconds": 1167.735,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "language": [
+          {
+            "name": "Other",
+            "start_minute": 14.1,
+            "duration_seconds": 1773.051,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 43.65,
+            "duration_seconds": 1962.51,
+            "ai_additions": 50,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 76.367,
+            "duration_seconds": 5685.738,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 536.85,
+            "duration_seconds": 446.762,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 634.917,
+            "duration_seconds": 4328.463,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "category": [
+          {
+            "name": "AI Coding",
+            "start_minute": 14.1,
+            "duration_seconds": 9421.299,
+            "ai_additions": 50,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 536.85,
+            "duration_seconds": 446.762,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 634.917,
+            "duration_seconds": 4328.463,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "editor": [
+          {
+            "name": "Codex Vscode",
+            "start_minute": 14.1,
+            "duration_seconds": 9421.299,
+            "ai_additions": 50,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 536.85,
+            "duration_seconds": 446.762,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 634.917,
+            "duration_seconds": 177.202,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "VS Code",
+            "start_minute": 637.867,
+            "duration_seconds": 1.192,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 637.883,
+            "duration_seconds": 92.192,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 639.433,
+            "duration_seconds": 3.986,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 639.483,
+            "duration_seconds": 96.315,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 641.1,
+            "duration_seconds": 1.854,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 641.133,
+            "duration_seconds": 27.845,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 641.6,
+            "duration_seconds": 1.476,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 641.617,
+            "duration_seconds": 93.524,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 643.183,
+            "duration_seconds": 0.286,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 643.183,
+            "duration_seconds": 5.251,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 643.267,
+            "duration_seconds": 3.116,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 643.317,
+            "duration_seconds": 151.635,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 645.85,
+            "duration_seconds": 3.923,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 645.917,
+            "duration_seconds": 230.789,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 649.767,
+            "duration_seconds": 19.003,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 650.083,
+            "duration_seconds": 81.57,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 651.433,
+            "duration_seconds": 18.332,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 651.733,
+            "duration_seconds": 550.095,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 660.917,
+            "duration_seconds": 1.321,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 660.933,
+            "duration_seconds": 4.679,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 661.017,
+            "duration_seconds": 0.281,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 661.017,
+            "duration_seconds": 7.022,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 661.133,
+            "duration_seconds": 0.185,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 661.133,
+            "duration_seconds": 45.512,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 661.9,
+            "duration_seconds": 1.822,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 661.917,
+            "duration_seconds": 5.178,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.017,
+            "duration_seconds": 0.743,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.017,
+            "duration_seconds": 4.016,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.083,
+            "duration_seconds": 7.501,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.217,
+            "duration_seconds": 0.74,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.233,
+            "duration_seconds": 3.135,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.283,
+            "duration_seconds": 0.115,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.283,
+            "duration_seconds": 3.685,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.333,
+            "duration_seconds": 5.065,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.433,
+            "duration_seconds": 2.508,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.467,
+            "duration_seconds": 0.408,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.467,
+            "duration_seconds": 7.329,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.6,
+            "duration_seconds": 1.755,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.633,
+            "duration_seconds": 0.898,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.633,
+            "duration_seconds": 1.389,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 662.667,
+            "duration_seconds": 2.111,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 662.7,
+            "duration_seconds": 347.602,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 668.5,
+            "duration_seconds": 24.196,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 668.9,
+            "duration_seconds": 33.955,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 669.467,
+            "duration_seconds": 14.573,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 669.7,
+            "duration_seconds": 119.276,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 671.7,
+            "duration_seconds": 3.258,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 671.75,
+            "duration_seconds": 97.647,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 673.367,
+            "duration_seconds": 0.26,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 673.383,
+            "duration_seconds": 152.835,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 675.933,
+            "duration_seconds": 17.997,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 676.217,
+            "duration_seconds": 82.856,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 677.6,
+            "duration_seconds": 4.308,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 677.683,
+            "duration_seconds": 103.839,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 679.417,
+            "duration_seconds": 3.957,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 679.467,
+            "duration_seconds": 96.108,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 681.083,
+            "duration_seconds": 17.123,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 681.367,
+            "duration_seconds": 268.812,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 685.85,
+            "duration_seconds": 11.32,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 686.033,
+            "duration_seconds": 89.439,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 687.517,
+            "duration_seconds": 4.383,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 687.6,
+            "duration_seconds": 1167.735,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "os": [
+          {
+            "name": "Windows",
+            "start_minute": 14.1,
+            "duration_seconds": 9421.299,
+            "ai_additions": 50,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 536.85,
+            "duration_seconds": 446.762,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 634.917,
+            "duration_seconds": 4328.463,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "machine": [
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 14.1,
+            "duration_seconds": 9421.299,
+            "ai_additions": 50,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 536.85,
+            "duration_seconds": 446.762,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 634.917,
+            "duration_seconds": 4328.463,
+            "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0

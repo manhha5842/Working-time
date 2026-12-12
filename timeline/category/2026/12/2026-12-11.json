@@ -376,6 +376,104 @@
       "ai_prompt_events_median_per_session": 1,
       "ai_prompt_length_avg_per_session": 614,
       "ai_prompt_length_median_per_session": 204
+    },
+    {
+      "time": 1796980964.0,
+      "project": "Unknown Project",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "category": "AI Coding",
+      "duration": 85.0,
+      "ai_model_breakdown": [
+        {
+          "name": "Gemini",
+          "lines": 0,
+          "cost": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 25,
+      "ai_prompt_events_total": 1,
+      "ai_prompt_length_avg": 25,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 25,
+      "ai_prompt_length_median_per_session": 25
+    },
+    {
+      "time": 1796982005.159,
+      "project": "pm-mobile",
+      "ai_input_tokens": 1410625,
+      "ai_cached_input_tokens": 32436689,
+      "ai_output_tokens": 114006,
+      "category": "AI Coding",
+      "duration": 3694.902,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 88,
+          "cost": 11.668408,
+          "input_tokens": 953364,
+          "output_tokens": 97946,
+          "cached_input_tokens": 29480166
+        },
+        {
+          "name": "GPT",
+          "lines": 2,
+          "cost": 1.121178,
+          "input_tokens": 430743,
+          "output_tokens": 3660,
+          "cached_input_tokens": 2230912
+        },
+        {
+          "name": "Gemini",
+          "lines": 0,
+          "cost": 0.25836,
+          "input_tokens": 25182,
+          "output_tokens": 8541,
+          "cached_input_tokens": 0
+        },
+        {
+          "name": "Sonnet",
+          "lines": 0,
+          "cost": 0.113823,
+          "input_tokens": 1336,
+          "output_tokens": 3859,
+          "cached_input_tokens": 725611
+        }
+      ],
+      "ai_additions": 89,
+      "ai_model_line_changes": {
+        "GPT": 2,
+        "Opus": 88
+      },
+      "ai_deletions": 1,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 11.668408,
+        "Sonnet": 0.113823,
+        "GPT": 1.121178,
+        "Gemini": 0.25836
+      },
+      "ai_sessions": 9,
+      "ai_prompt_length_sum": 2443,
+      "ai_prompt_events_total": 10,
+      "ai_prompt_length_avg": 244,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 295,
+      "ai_prompt_length_median_per_session": 204
     }
   ],
   "start": "2026-12-10T17:00:00Z",
