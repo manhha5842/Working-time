@@ -2,43 +2,43 @@
 
 Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
-> Last updated: **2026-12-13 14:56 ICT**
+> Last updated: **2026-12-14 15:33 ICT**
 
 ## Overview
 
 | Metric | Coding time |
 |---|---:|
-| Today | **1h 48m** |
-| This week | **43h 37m** |
-| This month | **67h 2m** |
-| This year | **588h 49m** |
-| All archived time | **588h 49m** |
-| Daily average (active days) | **4h 57m** |
-| Active days | **119** |
+| Today | **6h 31m** |
+| This week | **6h 31m** |
+| This month | **73h 40m** |
+| This year | **595h 27m** |
+| All archived time | **595h 27m** |
+| Daily average (active days) | **4h 58m** |
+| Active days | **120** |
 | Best day | **2026-11-13 (10h 2m)** |
 
 ## Last 7 Days
 
 | Day | Date | Coding time |
 |---|---|---:|
-| Mon | 2026-12-07 | 6h 14m |
 | Tue | 2026-12-08 | 8h 4m |
 | Wed | 2026-12-09 | 8h 22m |
 | Thu | 2026-12-10 | 6h 3m |
-| Fri | 2026-12-11 | 7h 11m |
+| Fri | 2026-12-11 | 7h 18m |
 | Sat | 2026-12-12 | 5h 55m |
 | Sun | 2026-12-13 | 1h 48m |
+| Mon | 2026-12-14 | 6h 31m |
 
 ## Top Languages
 
 | Language | Time | Share |
 |---|---:|---:|
-| Markdown | 172h 14m | 29.3% |
-| Other | 105h 53m | 18.0% |
-| Dart | 71h 27m | 12.1% |
-| TypeScript | 70h 26m | 12.0% |
-| Java | 55h | 9.3% |
-| Python | 19h 46m | 3.4% |
+| Markdown | 174h 27m | 29.3% |
+| Other | 108h 49m | 18.3% |
+| Dart | 72h 28m | 12.2% |
+| TypeScript | 70h 28m | 11.8% |
+| Java | 55h | 9.2% |
+| Python | 19h 46m | 3.3% |
 | SQL | 19h 25m | 3.3% |
 | Java Properties | 13h 2m | 2.2% |
 
@@ -46,27 +46,27 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 137h 20m | 23.3% |
-| gems-service-tsms | 99h 19m | 16.9% |
-| purchase-portal-be | 72h 28m | 12.3% |
-| purchase-portal-fe | 56h 15m | 9.6% |
-| hsafe-mobile | 44h 36m | 7.6% |
-| timesheet-claim | 35h 5m | 6.0% |
-| Lotte | 27h 31m | 4.7% |
-| Muahangre | 22h 18m | 3.8% |
+| pm-mobile | 142h 44m | 24.0% |
+| gems-service-tsms | 99h 19m | 16.7% |
+| purchase-portal-be | 72h 28m | 12.2% |
+| purchase-portal-fe | 56h 37m | 9.5% |
+| hsafe-mobile | 44h 36m | 7.5% |
+| timesheet-claim | 35h 5m | 5.9% |
+| Lotte | 28h 10m | 4.7% |
+| Muahangre | 22h 31m | 3.8% |
 
 ## All Projects
 
 | Project | Time | Share |
 |---|---:|---:|
-| pm-mobile | 137h 20m | 23.3% |
-| gems-service-tsms | 99h 19m | 16.9% |
-| purchase-portal-be | 72h 28m | 12.3% |
-| purchase-portal-fe | 56h 15m | 9.6% |
-| hsafe-mobile | 44h 36m | 7.6% |
-| timesheet-claim | 35h 5m | 6.0% |
-| Lotte | 27h 31m | 4.7% |
-| Muahangre | 22h 18m | 3.8% |
+| pm-mobile | 142h 44m | 24.0% |
+| gems-service-tsms | 99h 19m | 16.7% |
+| purchase-portal-be | 72h 28m | 12.2% |
+| purchase-portal-fe | 56h 37m | 9.5% |
+| hsafe-mobile | 44h 36m | 7.5% |
+| timesheet-claim | 35h 5m | 5.9% |
+| Lotte | 28h 10m | 4.7% |
+| Muahangre | 22h 31m | 3.8% |
 | ria-fe-tsms | 16h 35m | 2.8% |
 | system-service-tsms-v2 | 14h 37m | 2.5% |
 | Zerun-pro-max | 11h 16m | 1.9% |
@@ -147,6 +147,7 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 | agy1 | 0m | 0.0% |
 | agyperm | 0m | 0.0% |
 | call_3laNqny9PAa4V1HhuZsTDlfz__vscode-1788538586664 | 0m | 0.0% |
+| scratch-2026-12-14-b20650 | 0m | 0.0% |
 | r | 0m | 0.0% |
 | repos | 0m | 0.0% |
 | hydrogenW | 0m | 0.0% |
@@ -161,11 +162,11 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | Editor | Time | Share |
 |---|---:|---:|
-| Codex Vscode | 295h 34m | 50.2% |
-| VS Code | 157h 30m | 26.7% |
-| Claude Code | 118h 21m | 20.1% |
+| Codex Vscode | 298h 12m | 50.1% |
+| VS Code | 158h 23m | 26.6% |
+| Claude Code | 121h 21m | 20.4% |
 | Opencode Cli | 9h 22m | 1.6% |
-| Antigravity CLI | 4h 22m | 0.7% |
+| Antigravity CLI | 4h 28m | 0.8% |
 | Android Studio | 58m | 0.2% |
 | OpenCode | 56m | 0.2% |
 | Copilot CLI | 36m | 0.1% |
@@ -174,7 +175,7 @@ Personal coding-time archive powered by **WakaTime + GitHub Actions**.
 
 | OS | Time | Share |
 |---|---:|---:|
-| Windows | 588h 49m | 100.0% |
+| Windows | 595h 27m | 100.0% |
 
 ## How it works
 
