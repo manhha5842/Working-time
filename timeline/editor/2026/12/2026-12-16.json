@@ -235,18 +235,85 @@
     {
       "time": 1797386859.15,
       "project": "purchase-portal-fe",
-      "ai_input_tokens": 34336,
-      "ai_cached_input_tokens": 5679403,
-      "ai_output_tokens": 13919,
-      "duration": 605.072,
+      "ai_input_tokens": 19505,
+      "ai_cached_input_tokens": 3128592,
+      "ai_output_tokens": 7329,
+      "duration": 157.703,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 0,
+          "cost": 0.850318,
+          "input_tokens": 19505,
+          "output_tokens": 7329,
+          "cached_input_tokens": 3128592
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.850318
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 70,
+      "ai_prompt_events_total": 2,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 157.703,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 35,
+      "ai_prompt_events_avg_per_session": 2,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 35,
+      "ai_prompt_length_median_per_session": 35
+    },
+    {
+      "time": 1797387016.853,
+      "project": "purchase-portal-fe",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "duration": 0.29,
+      "ai_model_breakdown": [],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 0,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": false,
+      "_is_manual_coding": true,
+      "ai_coding_seconds": 0.0,
+      "manual_coding_seconds": 0.29,
+      "editor": "VS Code",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797387017.143,
+      "project": "purchase-portal-fe",
+      "ai_input_tokens": 14831,
+      "ai_cached_input_tokens": 2550811,
+      "ai_output_tokens": 6590,
+      "duration": 447.079,
       "ai_model_breakdown": [
         {
           "name": "Opus",
           "lines": 195,
-          "cost": 1.551604,
-          "input_tokens": 34336,
-          "output_tokens": 13919,
-          "cached_input_tokens": 5679403
+          "cost": 0.701286,
+          "input_tokens": 14831,
+          "output_tokens": 6590,
+          "cached_input_tokens": 2550811
         }
       ],
       "ai_additions": 52,
@@ -257,21 +324,21 @@
       "human_additions": 0,
       "human_deletions": 0,
       "ai_model_costs": {
-        "Opus": 1.551604
+        "Opus": 0.701286
       },
       "ai_sessions": 1,
-      "ai_prompt_length_sum": 374,
-      "ai_prompt_events_total": 4,
+      "ai_prompt_length_sum": 304,
+      "ai_prompt_events_total": 2,
       "_is_ai_coding": true,
       "_is_manual_coding": false,
-      "ai_coding_seconds": 605.072,
+      "ai_coding_seconds": 447.079,
       "manual_coding_seconds": 0.0,
       "editor": "Claude Code",
-      "ai_prompt_length_avg": 94,
-      "ai_prompt_events_avg_per_session": 4,
-      "ai_prompt_events_median_per_session": 4,
-      "ai_prompt_length_avg_per_session": 94,
-      "ai_prompt_length_median_per_session": 94
+      "ai_prompt_length_avg": 152,
+      "ai_prompt_events_avg_per_session": 2,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 152,
+      "ai_prompt_length_median_per_session": 152
     },
     {
       "time": 1797389901.078,
@@ -395,6 +462,654 @@
       "ai_prompt_events_median_per_session": 1,
       "ai_prompt_length_avg_per_session": 11,
       "ai_prompt_length_median_per_session": 11
+    },
+    {
+      "time": 1797408707.61,
+      "project": "purchase-portal-be",
+      "ai_input_tokens": 574514,
+      "ai_cached_input_tokens": 16861152,
+      "ai_output_tokens": 41759,
+      "duration": 2023.01,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 623,
+          "cost": 6.505465,
+          "input_tokens": 574514,
+          "output_tokens": 41759,
+          "cached_input_tokens": 16861152
+        }
+      ],
+      "ai_additions": 419,
+      "ai_model_line_changes": {
+        "Opus": 623
+      },
+      "ai_deletions": 204,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 6.505465
+      },
+      "ai_sessions": 3,
+      "ai_prompt_length_sum": 169,
+      "ai_prompt_events_total": 6,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 2023.01,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 28,
+      "ai_prompt_events_avg_per_session": 2,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 26,
+      "ai_prompt_length_median_per_session": 22
+    },
+    {
+      "time": 1797415196.892,
+      "project": "gems-service-tsms",
+      "ai_input_tokens": 92479,
+      "ai_cached_input_tokens": 316518,
+      "ai_output_tokens": 1060,
+      "duration": 49.129,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.22721,
+          "input_tokens": 92479,
+          "output_tokens": 1060,
+          "cached_input_tokens": 316518
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.22721
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 49.129,
+      "manual_coding_seconds": 0.0,
+      "editor": "Codex Vscode",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797419643.224,
+      "project": "pm-mobile",
+      "ai_input_tokens": 460476,
+      "ai_cached_input_tokens": 7711988,
+      "ai_output_tokens": 11732,
+      "duration": 299.64,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 1,
+          "cost": 3.618943,
+          "input_tokens": 460476,
+          "output_tokens": 11732,
+          "cached_input_tokens": 7711988
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {
+        "Opus": 1
+      },
+      "ai_deletions": 1,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 3.618943
+      },
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 159,
+      "ai_prompt_events_total": 2,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 299.64,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 80,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 80,
+      "ai_prompt_length_median_per_session": 80
+    },
+    {
+      "time": 1797429219.372,
+      "project": "purchase-portal-be",
+      "ai_input_tokens": 302665,
+      "ai_cached_input_tokens": 1200849,
+      "ai_output_tokens": 1348,
+      "duration": 711.684,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 0,
+          "cost": 1.47779,
+          "input_tokens": 302665,
+          "output_tokens": 1348,
+          "cached_input_tokens": 1200849
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 1.47779
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 13,
+      "ai_prompt_events_total": 1,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 711.684,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 13,
+      "ai_prompt_events_avg_per_session": 1,
+      "ai_prompt_events_median_per_session": 1,
+      "ai_prompt_length_avg_per_session": 13,
+      "ai_prompt_length_median_per_session": 13
+    },
+    {
+      "time": 1797429931.056,
+      "project": "Muahangre",
+      "ai_input_tokens": 233182,
+      "ai_cached_input_tokens": 2180797,
+      "ai_output_tokens": 2388,
+      "duration": 511.978,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.708324,
+          "input_tokens": 233182,
+          "output_tokens": 2388,
+          "cached_input_tokens": 2180797
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.708324
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 511.978,
+      "manual_coding_seconds": 0.0,
+      "editor": "Codex Vscode",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797430443.034,
+      "project": "purchase-portal-be",
+      "ai_input_tokens": 202397,
+      "ai_cached_input_tokens": 4282956,
+      "ai_output_tokens": 7664,
+      "duration": 797.678,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 0,
+          "cost": 0.831441,
+          "input_tokens": 12721,
+          "output_tokens": 5342,
+          "cached_input_tokens": 3368582
+        },
+        {
+          "name": "Sonnet",
+          "lines": 0,
+          "cost": 0.494009,
+          "input_tokens": 189676,
+          "output_tokens": 2322,
+          "cached_input_tokens": 914374
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.831441,
+        "Sonnet": 0.494009
+      },
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 163,
+      "ai_prompt_events_total": 3,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 797.678,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 54,
+      "ai_prompt_events_avg_per_session": 2,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 74,
+      "ai_prompt_length_median_per_session": 74
+    },
+    {
+      "time": 1797438919.177,
+      "project": "pm-mobile",
+      "ai_input_tokens": 513054,
+      "ai_cached_input_tokens": 6162750,
+      "ai_output_tokens": 21561,
+      "duration": 1227.994,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 194,
+          "cost": 3.642067,
+          "input_tokens": 511773,
+          "output_tokens": 20009,
+          "cached_input_tokens": 5973972
+        },
+        {
+          "name": "Sonnet",
+          "lines": 0,
+          "cost": 0.03696,
+          "input_tokens": 1281,
+          "output_tokens": 1552,
+          "cached_input_tokens": 188778
+        }
+      ],
+      "ai_additions": 190,
+      "ai_model_line_changes": {
+        "Opus": 194
+      },
+      "ai_deletions": 4,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 3.642067,
+        "Sonnet": 0.03696
+      },
+      "ai_sessions": 3,
+      "ai_prompt_length_sum": 18834,
+      "ai_prompt_events_total": 5,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 1227.994,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 3767,
+      "ai_prompt_events_avg_per_session": 2,
+      "ai_prompt_events_median_per_session": 2,
+      "ai_prompt_length_avg_per_session": 6252,
+      "ai_prompt_length_median_per_session": 41
+    },
+    {
+      "time": 1797440147.171,
+      "project": "pm-mobile",
+      "ai_input_tokens": 190475,
+      "ai_cached_input_tokens": 412258,
+      "ai_output_tokens": 874,
+      "duration": 47.193,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.215457,
+          "input_tokens": 190475,
+          "output_tokens": 874,
+          "cached_input_tokens": 412258
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.215457
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 47.193,
+      "manual_coding_seconds": 0.0,
+      "editor": "Codex Vscode",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797440194.364,
+      "project": "pm-mobile",
+      "ai_input_tokens": 0,
+      "ai_cached_input_tokens": 0,
+      "ai_output_tokens": 0,
+      "duration": 7.318,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 546,
+          "cost": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cached_input_tokens": 0
+        }
+      ],
+      "ai_additions": 546,
+      "ai_model_line_changes": {
+        "Opus": 546
+      },
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {},
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 7.318,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797440201.682,
+      "project": "pm-mobile",
+      "ai_input_tokens": 2137,
+      "ai_cached_input_tokens": 609060,
+      "ai_output_tokens": 960,
+      "duration": 21.701,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.03739,
+          "input_tokens": 2137,
+          "output_tokens": 960,
+          "cached_input_tokens": 609060
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.03739
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 21.701,
+      "manual_coding_seconds": 0.0,
+      "editor": "Codex Vscode",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797440223.383,
+      "project": "pm-mobile",
+      "ai_input_tokens": 10502,
+      "ai_cached_input_tokens": 987681,
+      "ai_output_tokens": 6038,
+      "duration": 5.657,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "input_tokens": 10502,
+          "output_tokens": 6038,
+          "cached_input_tokens": 987681
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.360304
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 5.657,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797440229.04,
+      "project": "pm-mobile",
+      "ai_input_tokens": 2663,
+      "ai_cached_input_tokens": 822317,
+      "ai_output_tokens": 932,
+      "duration": 55.982,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.048439,
+          "input_tokens": 2663,
+          "output_tokens": 932,
+          "cached_input_tokens": 822317
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.048439
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 55.982,
+      "manual_coding_seconds": 0.0,
+      "editor": "Codex Vscode",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797440285.022,
+      "project": "purchase-portal-be",
+      "ai_input_tokens": 7179,
+      "ai_cached_input_tokens": 1129949,
+      "ai_output_tokens": 4530,
+      "duration": 5.519,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 0,
+          "cost": 0.345305,
+          "input_tokens": 7179,
+          "output_tokens": 4530,
+          "cached_input_tokens": 1129949
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.345305
+      },
+      "ai_sessions": 2,
+      "ai_prompt_length_sum": 86,
+      "ai_prompt_events_total": 1,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 5.519,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 86,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 86,
+      "ai_prompt_length_median_per_session": 86
+    },
+    {
+      "time": 1797440290.541,
+      "project": "pm-mobile",
+      "ai_input_tokens": 9857,
+      "ai_cached_input_tokens": 632220,
+      "ai_output_tokens": 2411,
+      "duration": 56.21,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.053523,
+          "input_tokens": 9857,
+          "output_tokens": 2411,
+          "cached_input_tokens": 632220
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.053523
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 56.21,
+      "manual_coding_seconds": 0.0,
+      "editor": "Codex Vscode",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797440346.751,
+      "project": "purchase-portal-be",
+      "ai_input_tokens": 3231,
+      "ai_cached_input_tokens": 437959,
+      "ai_output_tokens": 1237,
+      "duration": 19.237,
+      "ai_model_breakdown": [
+        {
+          "name": "Opus",
+          "lines": 1,
+          "cost": 0.125256,
+          "input_tokens": 3231,
+          "output_tokens": 1237,
+          "cached_input_tokens": 437959
+        }
+      ],
+      "ai_additions": 1,
+      "ai_model_line_changes": {
+        "Opus": 1
+      },
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "Opus": 0.125256
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 19.237,
+      "manual_coding_seconds": 0.0,
+      "editor": "Claude Code",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
+    },
+    {
+      "time": 1797440365.988,
+      "project": "pm-mobile",
+      "ai_input_tokens": 2228,
+      "ai_cached_input_tokens": 655907,
+      "ai_output_tokens": 2252,
+      "duration": 33.012,
+      "ai_model_breakdown": [
+        {
+          "name": "GPT",
+          "lines": 0,
+          "cost": 0.046283,
+          "input_tokens": 2228,
+          "output_tokens": 2252,
+          "cached_input_tokens": 655907
+        }
+      ],
+      "ai_additions": 0,
+      "ai_model_line_changes": {},
+      "ai_deletions": 0,
+      "human_additions": 0,
+      "human_deletions": 0,
+      "ai_model_costs": {
+        "GPT": 0.046283
+      },
+      "ai_sessions": 1,
+      "ai_prompt_length_sum": 0,
+      "ai_prompt_events_total": 0,
+      "_is_ai_coding": true,
+      "_is_manual_coding": false,
+      "ai_coding_seconds": 33.012,
+      "manual_coding_seconds": 0.0,
+      "editor": "Codex Vscode",
+      "ai_prompt_length_avg": 0,
+      "ai_prompt_events_avg_per_session": 0,
+      "ai_prompt_events_median_per_session": 0,
+      "ai_prompt_length_avg_per_session": 0,
+      "ai_prompt_length_median_per_session": 0
     }
   ],
   "start": "2026-12-15T17:00:00Z",
