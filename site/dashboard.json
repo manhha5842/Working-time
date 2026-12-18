@@ -1,21 +1,21 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-18T05:44:14.647913+07:00",
+  "generated_at": "2026-12-19T05:42:00.481991+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "archive": {
     "first_date": "2026-07-30",
-    "last_date": "2026-12-18",
-    "archived_days": 142,
-    "active_days": 123
+    "last_date": "2026-12-19",
+    "archived_days": 143,
+    "active_days": 124
   },
   "overview": {
     "today_seconds": 0.0,
-    "week_seconds": 78339.965,
-    "month_seconds": 320044.482,
-    "year_seconds": 2198482.608,
-    "all_archived_seconds": 2198482.608,
-    "daily_average_seconds": 17873.842,
-    "active_days": 123,
+    "week_seconds": 83278.525,
+    "month_seconds": 324983.042,
+    "year_seconds": 2203421.168,
+    "all_archived_seconds": 2203421.168,
+    "daily_average_seconds": 17769.526,
+    "active_days": 124,
     "best_day": {
       "date": "2026-11-13",
       "seconds": 36109.652
@@ -410428,11 +410428,11 @@
       ],
       "dependencies": [
         {
-          "name": "junit.jupiter",
+          "name": "assertj.core",
           "seconds": 1218.524
         },
         {
-          "name": "assertj.core",
+          "name": "junit.jupiter",
           "seconds": 1218.524
         },
         {
@@ -410448,19 +410448,19 @@
           "seconds": 897.286
         },
         {
-          "name": "mockito.Mock",
-          "seconds": 897.286
-        },
-        {
           "name": "mockito.junit",
           "seconds": 897.286
         },
         {
-          "name": "mockito.ArgumentMatchers",
+          "name": "mockito.ArgumentCaptor",
           "seconds": 897.286
         },
         {
-          "name": "mockito.ArgumentCaptor",
+          "name": "mockito.Mock",
+          "seconds": 897.286
+        },
+        {
+          "name": "mockito.ArgumentMatchers",
           "seconds": 897.286
         },
         {
@@ -410488,11 +410488,11 @@
           "seconds": 254.663
         },
         {
-          "name": "ko_KR",
+          "name": "node-forge",
           "seconds": 228.681
         },
         {
-          "name": "node-forge",
+          "name": "ko_KR",
           "seconds": 228.681
         },
         {
@@ -410516,11 +410516,11 @@
           "seconds": 186.961
         },
         {
-          "name": "purAuthorizationStore",
+          "name": "purPermissions",
           "seconds": 151.735
         },
         {
-          "name": "purPermissions",
+          "name": "purAuthorizationStore",
           "seconds": 151.735
         },
         {
@@ -410540,15 +410540,7 @@
           "seconds": 123.67
         },
         {
-          "name": "WarehouseTable",
-          "seconds": 123.67
-        },
-        {
-          "name": "order-actions",
-          "seconds": 123.67
-        },
-        {
-          "name": "OrderUnsavedChangesDialog",
+          "name": "WarehouseFilters",
           "seconds": 123.67
         },
         {
@@ -410556,7 +410548,11 @@
           "seconds": 123.67
         },
         {
-          "name": "success-toast",
+          "name": "warehouseApi",
+          "seconds": 123.67
+        },
+        {
+          "name": "order-actions",
           "seconds": 123.67
         },
         {
@@ -410564,7 +410560,15 @@
           "seconds": 123.67
         },
         {
-          "name": "WarehouseFilters",
+          "name": "success-toast",
+          "seconds": 123.67
+        },
+        {
+          "name": "OrderUnsavedChangesDialog",
+          "seconds": 123.67
+        },
+        {
+          "name": "WarehouseActions",
           "seconds": 123.67
         },
         {
@@ -410572,7 +410576,7 @@
           "seconds": 123.67
         },
         {
-          "name": "warehouseApi",
+          "name": "WarehouseTable",
           "seconds": 123.67
         },
         {
@@ -410584,143 +410588,7 @@
           "seconds": 123.67
         },
         {
-          "name": "WarehouseActions",
-          "seconds": 123.67
-        },
-        {
           "name": "i18next",
-          "seconds": 67.412
-        },
-        {
-          "name": "jwt-decode",
-          "seconds": 67.412
-        },
-        {
-          "name": "eslint",
-          "seconds": 67.412
-        },
-        {
-          "name": "@types/react-dom",
-          "seconds": 67.412
-        },
-        {
-          "name": "@tanstack/react-router",
-          "seconds": 67.412
-        },
-        {
-          "name": "vite",
-          "seconds": 67.412
-        },
-        {
-          "name": "i18next-browser-languagedetector",
-          "seconds": 67.412
-        },
-        {
-          "name": "@eslint/js",
-          "seconds": 67.412
-        },
-        {
-          "name": "eslint-plugin-react-hooks",
-          "seconds": 67.412
-        },
-        {
-          "name": "@tanstack/react-query",
-          "seconds": 67.412
-        },
-        {
-          "name": "@ant-design/icons",
-          "seconds": 67.412
-        },
-        {
-          "name": "@types/node",
-          "seconds": 67.412
-        },
-        {
-          "name": "prettier",
-          "seconds": 67.412
-        },
-        {
-          "name": "@gems/evd-client",
-          "seconds": 67.412
-        },
-        {
-          "name": "@gems/ui",
-          "seconds": 67.412
-        },
-        {
-          "name": "@gems/user-core",
-          "seconds": 67.412
-        },
-        {
-          "name": "typescript",
-          "seconds": 67.412
-        },
-        {
-          "name": "typescript-eslint",
-          "seconds": 67.412
-        },
-        {
-          "name": "@tailwindcss/vite",
-          "seconds": 67.412
-        },
-        {
-          "name": "@gems/auth-core",
-          "seconds": 67.412
-        },
-        {
-          "name": "@fontsource/roboto",
-          "seconds": 67.412
-        },
-        {
-          "name": "@vitejs/plugin-react",
-          "seconds": 67.412
-        },
-        {
-          "name": "@types/react",
-          "seconds": 67.412
-        },
-        {
-          "name": "eslint-plugin-react-refresh",
-          "seconds": 67.412
-        },
-        {
-          "name": "antd",
-          "seconds": 67.412
-        },
-        {
-          "name": "clsx",
-          "seconds": 67.412
-        },
-        {
-          "name": "npm",
-          "seconds": 67.412
-        },
-        {
-          "name": "eslint-plugin-react",
-          "seconds": 67.412
-        },
-        {
-          "name": "tailwindcss",
-          "seconds": 67.412
-        },
-        {
-          "name": "eslint-plugin-perfectionist",
-          "seconds": 67.412
-        },
-        {
-          "name": "@react-pdf/renderer",
-          "seconds": 67.412
-        },
-        {
-          "name": "axios",
-          "seconds": 67.412
-        },
-        {
-          "name": "globals",
-          "seconds": 67.412
-        },
-        {
-          "name": "zustand",
           "seconds": 67.412
         },
         {
@@ -410728,19 +410596,151 @@
           "seconds": 67.412
         },
         {
-          "name": "springframework.stereotype",
-          "seconds": 52.262
+          "name": "@fontsource/roboto",
+          "seconds": 67.412
+        },
+        {
+          "name": "clsx",
+          "seconds": 67.412
+        },
+        {
+          "name": "@tanstack/react-router",
+          "seconds": 67.412
+        },
+        {
+          "name": "@tailwindcss/vite",
+          "seconds": 67.412
+        },
+        {
+          "name": "@tanstack/react-query",
+          "seconds": 67.412
+        },
+        {
+          "name": "eslint-plugin-perfectionist",
+          "seconds": 67.412
+        },
+        {
+          "name": "tailwindcss",
+          "seconds": 67.412
+        },
+        {
+          "name": "eslint-plugin-react-hooks",
+          "seconds": 67.412
+        },
+        {
+          "name": "@types/react-dom",
+          "seconds": 67.412
+        },
+        {
+          "name": "eslint-plugin-react",
+          "seconds": 67.412
+        },
+        {
+          "name": "typescript",
+          "seconds": 67.412
+        },
+        {
+          "name": "globals",
+          "seconds": 67.412
+        },
+        {
+          "name": "@react-pdf/renderer",
+          "seconds": 67.412
+        },
+        {
+          "name": "npm",
+          "seconds": 67.412
+        },
+        {
+          "name": "@ant-design/icons",
+          "seconds": 67.412
+        },
+        {
+          "name": "eslint",
+          "seconds": 67.412
+        },
+        {
+          "name": "@gems/user-core",
+          "seconds": 67.412
+        },
+        {
+          "name": "zustand",
+          "seconds": 67.412
+        },
+        {
+          "name": "@eslint/js",
+          "seconds": 67.412
+        },
+        {
+          "name": "@gems/auth-core",
+          "seconds": 67.412
+        },
+        {
+          "name": "@types/react",
+          "seconds": 67.412
+        },
+        {
+          "name": "typescript-eslint",
+          "seconds": 67.412
+        },
+        {
+          "name": "@types/node",
+          "seconds": 67.412
+        },
+        {
+          "name": "jwt-decode",
+          "seconds": 67.412
+        },
+        {
+          "name": "@gems/ui",
+          "seconds": 67.412
+        },
+        {
+          "name": "@vitejs/plugin-react",
+          "seconds": 67.412
+        },
+        {
+          "name": "antd",
+          "seconds": 67.412
+        },
+        {
+          "name": "@gems/evd-client",
+          "seconds": 67.412
+        },
+        {
+          "name": "eslint-plugin-react-refresh",
+          "seconds": 67.412
+        },
+        {
+          "name": "prettier",
+          "seconds": 67.412
+        },
+        {
+          "name": "axios",
+          "seconds": 67.412
+        },
+        {
+          "name": "i18next-browser-languagedetector",
+          "seconds": 67.412
+        },
+        {
+          "name": "vite",
+          "seconds": 67.412
         },
         {
           "name": "springframework.util",
           "seconds": 52.262
         },
         {
-          "name": "springframework.transaction",
+          "name": "lombok.RequiredArgsConstructor",
           "seconds": 52.262
         },
         {
-          "name": "lombok.RequiredArgsConstructor",
+          "name": "springframework.stereotype",
+          "seconds": 52.262
+        },
+        {
+          "name": "springframework.transaction",
           "seconds": 52.262
         },
         {
@@ -410764,15 +410764,11 @@
           "seconds": 19.237
         },
         {
-          "name": "node_modules/@eslint/core",
-          "seconds": 17.175
-        },
-        {
           "name": "node_modules/@jridgewell/resolve-uri",
           "seconds": 17.175
         },
         {
-          "name": "node_modules/@tanstack/query-core",
+          "name": "node_modules/@eslint/core",
           "seconds": 17.175
         },
         {
@@ -410780,23 +410776,11 @@
           "seconds": 17.175
         },
         {
-          "name": "node_modules/es-errors",
-          "seconds": 15.762
+          "name": "node_modules/@tanstack/query-core",
+          "seconds": 17.175
         },
         {
-          "name": "node_modules/@types/estree",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/chalk",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/@esbuild/linux-s390x",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/internal-slot",
+          "name": "node_modules/object.entries",
           "seconds": 15.762
         },
         {
@@ -410804,67 +410788,19 @@
           "seconds": 15.762
         },
         {
-          "name": "node_modules/is-url",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/eslint",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/@eslint-community/eslint-utils",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/@babel/helper-globals",
-          "seconds": 15.762
-        },
-        {
           "name": "node_modules/object.assign",
           "seconds": 15.762
         },
         {
-          "name": "node_modules/@eslint-community/regexpp",
+          "name": "node_modules/es-errors",
           "seconds": 15.762
         },
         {
-          "name": "node_modules/@typescript-eslint/visitor-keys/node_modules/eslint-visitor-keys",
+          "name": "node_modules/@isaacs/fs-minipass",
           "seconds": 15.762
         },
         {
-          "name": "node_modules/tar/node_modules/yallist",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/@tailwindcss/oxide-win32-arm64-msvc",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/@babel/helper-validator-option",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/@ant-design/react-slick",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/node-forge",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/which-boxed-primitive",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/array.prototype.flat",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/ms",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/object.entries",
+          "name": "node_modules/@esbuild/linux-s390x",
           "seconds": 15.762
         },
         {
@@ -410872,15 +410808,31 @@
           "seconds": 15.762
         },
         {
+          "name": "node_modules/wrappy",
+          "seconds": 15.762
+        },
+        {
+          "name": "node_modules/@typescript-eslint/visitor-keys/node_modules/eslint-visitor-keys",
+          "seconds": 15.762
+        },
+        {
           "name": "node_modules/@rollup/rollup-linux-arm-gnueabihf",
           "seconds": 15.762
         },
         {
-          "name": "node_modules/@rc-component/notification",
+          "name": "node_modules/@eslint-community/regexpp",
           "seconds": 15.762
         },
         {
-          "name": "node_modules/is-weakref",
+          "name": "node_modules/@types/estree",
+          "seconds": 15.762
+        },
+        {
+          "name": "node_modules/eslint",
+          "seconds": 15.762
+        },
+        {
+          "name": "node_modules/@babel/helper-validator-option",
           "seconds": 15.762
         },
         {
@@ -410892,31 +410844,11 @@
           "seconds": 15.762
         },
         {
-          "name": "node_modules/stackblur-canvas",
+          "name": "node_modules/@tailwindcss/oxide-win32-arm64-msvc",
           "seconds": 15.762
         },
         {
-          "name": "node_modules/svg-pathdata",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/wrappy",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/@isaacs/fs-minipass",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/typed-array-byte-length",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/levn",
-          "seconds": 15.762
-        },
-        {
-          "name": "node_modules/raf",
+          "name": "node_modules/node-forge",
           "seconds": 15.762
         },
         {
@@ -410924,104 +410856,72 @@
           "seconds": 15.762
         },
         {
-          "name": "node_modules/fstream",
-          "seconds": 1.413
+          "name": "node_modules/stackblur-canvas",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/jszip/node_modules/string_decoder",
-          "seconds": 1.413
+          "name": "node_modules/@eslint-community/eslint-utils",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/zod",
-          "seconds": 1.413
+          "name": "node_modules/which-boxed-primitive",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/qrcode.react",
-          "seconds": 1.413
+          "name": "node_modules/@ant-design/react-slick",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/es-define-property",
-          "seconds": 1.413
+          "name": "node_modules/tar/node_modules/yallist",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/@rollup/rollup-android-arm-eabi",
-          "seconds": 1.413
+          "name": "node_modules/raf",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/lightningcss-win32-arm64-msvc",
-          "seconds": 1.413
+          "name": "node_modules/svg-pathdata",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/@humanfs/core",
-          "seconds": 1.413
+          "name": "node_modules/ms",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/lodash.isplainobject",
-          "seconds": 1.413
+          "name": "node_modules/levn",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/lightningcss-darwin-x64",
-          "seconds": 1.413
+          "name": "node_modules/@rc-component/notification",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/@typescript-eslint/type-utils",
-          "seconds": 1.413
+          "name": "node_modules/internal-slot",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/gopd",
-          "seconds": 1.413
+          "name": "node_modules/typed-array-byte-length",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/duplexer2/node_modules/isarray",
-          "seconds": 1.413
+          "name": "node_modules/array.prototype.flat",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/flat-cache",
-          "seconds": 1.413
+          "name": "node_modules/is-weakref",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/@react-pdf/image",
-          "seconds": 1.413
+          "name": "node_modules/@babel/helper-globals",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/@fast-csv/format",
-          "seconds": 1.413
+          "name": "node_modules/is-url",
+          "seconds": 15.762
         },
         {
-          "name": "node_modules/@babel/template",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/@babel/helper-module-transforms",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/binary",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/pptx-preview/node_modules/uuid",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/@rc-component/tooltip",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/globalthis",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/is-weakmap",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/define-properties",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/safe-regex-test",
-          "seconds": 1.413
+          "name": "node_modules/chalk",
+          "seconds": 15.762
         },
         {
           "name": "node_modules/lightningcss-win32-x64-msvc",
@@ -411032,27 +410932,15 @@
           "seconds": 1.413
         },
         {
-          "name": "node_modules/hermes-estree",
+          "name": "node_modules/define-properties",
           "seconds": 1.413
         },
         {
-          "name": "node_modules/escalade",
+          "name": "node_modules/is-weakmap",
           "seconds": 1.413
         },
         {
-          "name": "node_modules/side-channel-list",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/lightningcss-freebsd-x64",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/available-typed-arrays",
-          "seconds": 1.413
-        },
-        {
-          "name": "node_modules/@types/babel__generator",
+          "name": "node_modules/es-define-property",
           "seconds": 1.413
         },
         {
@@ -411060,7 +410948,119 @@
           "seconds": 1.413
         },
         {
+          "name": "node_modules/safe-regex-test",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/duplexer2/node_modules/isarray",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/gopd",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/hermes-estree",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/fstream",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/zod",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@rollup/rollup-android-arm-eabi",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/available-typed-arrays",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@humanfs/core",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/jszip/node_modules/string_decoder",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@types/babel__generator",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@react-pdf/image",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/pptx-preview/node_modules/uuid",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/lodash.isplainobject",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/escalade",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@typescript-eslint/type-utils",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@rc-component/tooltip",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/lightningcss-darwin-x64",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@babel/helper-module-transforms",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/qrcode.react",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@babel/template",
+          "seconds": 1.413
+        },
+        {
           "name": "node_modules/async",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/@fast-csv/format",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/side-channel-list",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/lightningcss-win32-arm64-msvc",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/binary",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/lightningcss-freebsd-x64",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/globalthis",
+          "seconds": 1.413
+        },
+        {
+          "name": "node_modules/flat-cache",
           "seconds": 1.413
         },
         {
@@ -411068,11 +411068,11 @@
           "seconds": 1.413
         },
         {
-          "name": "evd-client",
+          "name": "utc",
           "seconds": 0.29
         },
         {
-          "name": "utc",
+          "name": "evd-client",
           "seconds": 0.29
         }
       ],
@@ -412469,11 +412469,11 @@
     },
     {
       "date": "2026-12-17",
-      "seconds": 19766.2,
+      "seconds": 20013.24,
       "projects": [
         {
           "name": "pm-mobile",
-          "seconds": 12561.314,
+          "seconds": 12563.528,
           "ai_additions": 311,
           "ai_deletions": 63,
           "human_additions": 0,
@@ -412481,11 +412481,11 @@
           "input_tokens": 2637594,
           "cached_input_tokens": 209726028,
           "output_tokens": 533987,
-          "prompt_length_sum": 65537,
-          "prompt_length_avg": 1986,
-          "prompt_length_avg_per_session": 1431,
-          "prompt_length_median_per_session": 1339,
-          "prompt_events": 33,
+          "prompt_length_sum": 77391,
+          "prompt_length_avg": 2276,
+          "prompt_length_avg_per_session": 1548,
+          "prompt_length_median_per_session": 1574,
+          "prompt_events": 34,
           "prompts_avg_per_session": 4,
           "prompts_median_per_session": 0,
           "sessions": 8,
@@ -412539,7 +412539,7 @@
         },
         {
           "name": "gems-service-tsms",
-          "seconds": 1162.24,
+          "seconds": 1160.026,
           "ai_additions": 2,
           "ai_deletions": 0,
           "human_additions": 0,
@@ -412627,6 +412627,34 @@
           "tokens": 1210947
         },
         {
+          "name": "Muahangre",
+          "seconds": 745.925,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 781643,
+          "cached_input_tokens": 13092509,
+          "output_tokens": 9998,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 2.972515,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 0.0,
+              "cost": 2.972515
+            }
+          ],
+          "tokens": 13884150
+        },
+        {
           "name": "pm-backend",
           "seconds": 656.425,
           "ai_additions": 105,
@@ -412681,34 +412709,6 @@
             }
           ],
           "tokens": 6808357
-        },
-        {
-          "name": "Muahangre",
-          "seconds": 498.885,
-          "ai_additions": 0,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "input_tokens": 763019,
-          "cached_input_tokens": 6649514,
-          "output_tokens": 5180,
-          "prompt_length_sum": 0,
-          "prompt_length_avg": 0,
-          "prompt_length_avg_per_session": 0,
-          "prompt_length_median_per_session": 0,
-          "prompt_events": 0,
-          "prompts_avg_per_session": 0,
-          "prompts_median_per_session": 0,
-          "sessions": 1,
-          "cost": 2.242788,
-          "models": [
-            {
-              "name": "GPT",
-              "lines": 0.0,
-              "cost": 2.242788
-            }
-          ],
-          "tokens": 7417713
         },
         {
           "name": "purchase-portal-fe",
@@ -412854,7 +412854,7 @@
       "languages": [
         {
           "name": "Other",
-          "seconds": 8532.861
+          "seconds": 8779.901
         },
         {
           "name": "Markdown",
@@ -412884,11 +412884,11 @@
       "editors": [
         {
           "name": "Claude Code",
-          "seconds": 11286.684
+          "seconds": 11288.898
         },
         {
           "name": "Codex Vscode",
-          "seconds": 7026.976
+          "seconds": 7271.802
         },
         {
           "name": "Antigravity CLI",
@@ -412898,28 +412898,28 @@
       "operating_systems": [
         {
           "name": "Windows",
-          "seconds": 19766.2
+          "seconds": 20013.24
         }
       ],
       "machines": [
         {
           "name": "ALEXANDER-II",
-          "seconds": 19766.2
+          "seconds": 20013.24
         }
       ],
       "categories": [
         {
           "name": "AI Coding",
-          "seconds": 19766.2
+          "seconds": 20013.24
         }
       ],
       "dependencies": [
         {
-          "name": "apache.pdfbox",
+          "name": "lotte.chamomile",
           "seconds": 79.114
         },
         {
-          "name": "lotte.chamomile",
+          "name": "apache.pdfbox",
           "seconds": 79.114
         },
         {
@@ -412931,11 +412931,11 @@
           "seconds": 69.263
         },
         {
-          "name": "lombok.extern",
+          "name": "springframework.stereotype",
           "seconds": 9.851
         },
         {
-          "name": "springframework.stereotype",
+          "name": "lombok.extern",
           "seconds": 9.851
         },
         {
@@ -412948,18 +412948,18 @@
         "ai_deletions": 65,
         "human_additions": 0,
         "human_deletions": 0,
-        "input_tokens": 4778423,
-        "cached_input_tokens": 274570187,
-        "output_tokens": 715264,
-        "prompt_length_sum": 109009,
-        "prompt_length_avg": 1580,
-        "prompt_length_avg_per_session": 1428,
+        "input_tokens": 4797047,
+        "cached_input_tokens": 281013182,
+        "output_tokens": 720082,
+        "prompt_length_sum": 120863,
+        "prompt_length_avg": 1727,
+        "prompt_length_avg_per_session": 1472,
         "prompt_length_median_per_session": 241,
-        "prompt_events": 69,
+        "prompt_events": 70,
         "prompts_avg_per_session": 5,
         "prompts_median_per_session": 4,
         "sessions": 14,
-        "cost": 61.985375,
+        "cost": 62.715102,
         "models": [
           {
             "name": "Opus",
@@ -412969,7 +412969,7 @@
           {
             "name": "GPT",
             "lines": 43.0,
-            "cost": 12.108423
+            "cost": 12.83815
           },
           {
             "name": "Gemini",
@@ -413865,7 +413865,25 @@
           {
             "name": "gems-service-tsms",
             "start_minute": 932.117,
-            "duration_seconds": 574.308,
+            "duration_seconds": 117.688,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 934.067,
+            "duration_seconds": 2.214,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "gems-service-tsms",
+            "start_minute": 934.117,
+            "duration_seconds": 454.406,
             "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
@@ -413975,6 +413993,15 @@
             "start_minute": 1024.9,
             "duration_seconds": 76.494,
             "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 1270.483,
+            "duration_seconds": 247.04,
+            "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
@@ -414826,6 +414853,15 @@
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 1270.483,
+            "duration_seconds": 247.04,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
           }
         ],
         "category": [
@@ -414915,6 +414951,15 @@
             "start_minute": 1024.9,
             "duration_seconds": 76.494,
             "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 1270.483,
+            "duration_seconds": 247.04,
+            "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
@@ -415563,7 +415608,25 @@
           {
             "name": "Codex Vscode",
             "start_minute": 932.117,
-            "duration_seconds": 574.308,
+            "duration_seconds": 117.688,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 934.067,
+            "duration_seconds": 2.214,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 934.117,
+            "duration_seconds": 454.406,
             "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
@@ -415667,6 +415730,15 @@
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 1270.483,
+            "duration_seconds": 247.04,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
           }
         ],
         "os": [
@@ -415756,6 +415828,15 @@
             "start_minute": 1024.9,
             "duration_seconds": 76.494,
             "ai_additions": 2,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1270.483,
+            "duration_seconds": 247.04,
+            "ai_additions": 0,
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
@@ -415851,12 +415932,1075 @@
             "ai_deletions": 0,
             "human_additions": 0,
             "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 1270.483,
+            "duration_seconds": 247.04,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
           }
         ]
       }
     },
     {
       "date": "2026-12-18",
+      "seconds": 4691.52,
+      "projects": [
+        {
+          "name": "Lotte",
+          "seconds": 1518.299,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 130796,
+          "cached_input_tokens": 4880590,
+          "output_tokens": 39461,
+          "prompt_length_sum": 773,
+          "prompt_length_avg": 86,
+          "prompt_length_avg_per_session": 153,
+          "prompt_length_median_per_session": 204,
+          "prompt_events": 9,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 1,
+          "sessions": 4,
+          "cost": 2.288522,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 1.824942
+            },
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.46358
+            }
+          ],
+          "tokens": 5050847
+        },
+        {
+          "name": "tms-customer-app-flutter",
+          "seconds": 1067.924,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 2633,
+          "cached_input_tokens": 642472,
+          "output_tokens": 2659,
+          "prompt_length_sum": 73,
+          "prompt_length_avg": 36,
+          "prompt_length_avg_per_session": 36,
+          "prompt_length_median_per_session": 36,
+          "prompt_events": 2,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 2,
+          "sessions": 1,
+          "cost": 0.192207,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.192207
+            }
+          ],
+          "tokens": 647764
+        },
+        {
+          "name": "AllShip",
+          "seconds": 752.486,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 323322,
+          "cached_input_tokens": 962590,
+          "output_tokens": 5079,
+          "prompt_length_sum": 290,
+          "prompt_length_avg": 58,
+          "prompt_length_avg_per_session": 56,
+          "prompt_length_median_per_session": 56,
+          "prompt_events": 5,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 2,
+          "sessions": 2,
+          "cost": 1.587386,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 1.587386
+            }
+          ],
+          "tokens": 1290991
+        },
+        {
+          "name": "Muahangre",
+          "seconds": 548.71,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 927489,
+          "cached_input_tokens": 7690207,
+          "output_tokens": 5054,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 2.674537,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 0.0,
+              "cost": 2.674537
+            }
+          ],
+          "tokens": 8622750
+        },
+        {
+          "name": "pm-mobile",
+          "seconds": 497.02,
+          "ai_additions": 25,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 494266,
+          "cached_input_tokens": 3688810,
+          "output_tokens": 8068,
+          "prompt_length_sum": 9,
+          "prompt_length_avg": 9,
+          "prompt_length_avg_per_session": 9,
+          "prompt_length_median_per_session": 9,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 2,
+          "cost": 1.410099,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 25.0,
+              "cost": 0.488695
+            },
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.921404
+            }
+          ],
+          "tokens": 4191144
+        },
+        {
+          "name": "purchase-portal-fe",
+          "seconds": 180.876,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 3890,
+          "cached_input_tokens": 506822,
+          "output_tokens": 967,
+          "prompt_length_sum": 0,
+          "prompt_length_avg": 0,
+          "prompt_length_avg_per_session": 0,
+          "prompt_length_median_per_session": 0,
+          "prompt_events": 0,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 1,
+          "cost": 0.136264,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.136264
+            }
+          ],
+          "tokens": 511679
+        },
+        {
+          "name": "gems-service-tsms",
+          "seconds": 71.445,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 179473,
+          "cached_input_tokens": 671320,
+          "output_tokens": 1445,
+          "prompt_length_sum": 303,
+          "prompt_length_avg": 303,
+          "prompt_length_avg_per_session": 303,
+          "prompt_length_median_per_session": 303,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 0,
+          "prompts_median_per_session": 0,
+          "sessions": 2,
+          "cost": 0.862266,
+          "models": [
+            {
+              "name": "GPT",
+              "lines": 0.0,
+              "cost": 0.862266
+            }
+          ],
+          "tokens": 852238
+        },
+        {
+          "name": "pm-backend",
+          "seconds": 32.143,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 9638,
+          "cached_input_tokens": 602359,
+          "output_tokens": 2507,
+          "prompt_length_sum": 35,
+          "prompt_length_avg": 35,
+          "prompt_length_avg_per_session": 35,
+          "prompt_length_median_per_session": 35,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.209164,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.209164
+            }
+          ],
+          "tokens": 614504
+        },
+        {
+          "name": "probe",
+          "seconds": 17.92,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "prompt_length_sum": 208,
+          "prompt_length_avg": 208,
+          "prompt_length_avg_per_session": 208,
+          "prompt_length_median_per_session": 208,
+          "prompt_events": 1,
+          "prompts_avg_per_session": 1,
+          "prompts_median_per_session": 1,
+          "sessions": 1,
+          "cost": 0.0,
+          "models": [
+            {
+              "name": "Gemini",
+              "lines": 0.0,
+              "cost": 0.0
+            }
+          ],
+          "tokens": 0
+        },
+        {
+          "name": "purchase-portal-be",
+          "seconds": 4.697,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "input_tokens": 167390,
+          "cached_input_tokens": 164355,
+          "output_tokens": 1146,
+          "prompt_length_sum": 293,
+          "prompt_length_avg": 146,
+          "prompt_length_avg_per_session": 146,
+          "prompt_length_median_per_session": 146,
+          "prompt_events": 2,
+          "prompts_avg_per_session": 2,
+          "prompts_median_per_session": 2,
+          "sessions": 1,
+          "cost": 0.725351,
+          "models": [
+            {
+              "name": "Opus",
+              "lines": 0.0,
+              "cost": 0.725351
+            }
+          ],
+          "tokens": 332891
+        }
+      ],
+      "languages": [
+        {
+          "name": "Other",
+          "seconds": 3421.29
+        },
+        {
+          "name": "Markdown",
+          "seconds": 1270.23
+        }
+      ],
+      "editors": [
+        {
+          "name": "Claude Code",
+          "seconds": 2612.607
+        },
+        {
+          "name": "Antigravity CLI",
+          "seconds": 1039.572
+        },
+        {
+          "name": "Codex Vscode",
+          "seconds": 1039.341
+        }
+      ],
+      "operating_systems": [
+        {
+          "name": "Windows",
+          "seconds": 4691.52
+        }
+      ],
+      "machines": [
+        {
+          "name": "ALEXANDER-II",
+          "seconds": 4691.52
+        }
+      ],
+      "categories": [
+        {
+          "name": "AI Coding",
+          "seconds": 4691.52
+        }
+      ],
+      "dependencies": [],
+      "ai": {
+        "ai_additions": 25,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "input_tokens": 2238897,
+        "cached_input_tokens": 19809525,
+        "output_tokens": 66386,
+        "prompt_length_sum": 1984,
+        "prompt_length_avg": 90,
+        "prompt_length_avg_per_session": 139,
+        "prompt_length_median_per_session": 146,
+        "prompt_events": 22,
+        "prompts_avg_per_session": 2,
+        "prompts_median_per_session": 2,
+        "sessions": 12,
+        "cost": 10.085796,
+        "models": [
+          {
+            "name": "GPT",
+            "lines": 25.0,
+            "cost": 4.025498
+          },
+          {
+            "name": "Opus",
+            "lines": 0.0,
+            "cost": 5.596718
+          },
+          {
+            "name": "Gemini",
+            "lines": 0.0,
+            "cost": 0.46358
+          }
+        ]
+      },
+      "timelines": {
+        "project": [
+          {
+            "name": "pm-mobile",
+            "start_minute": 56.067,
+            "duration_seconds": 419.186,
+            "ai_additions": 25,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 63.05,
+            "duration_seconds": 167.345,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 539.117,
+            "duration_seconds": 296.355,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "gems-service-tsms",
+            "start_minute": 578.767,
+            "duration_seconds": 21.78,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-be",
+            "start_minute": 579.117,
+            "duration_seconds": 4.697,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "gems-service-tsms",
+            "start_minute": 579.2,
+            "duration_seconds": 2.905,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-fe",
+            "start_minute": 579.25,
+            "duration_seconds": 1.365,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "gems-service-tsms",
+            "start_minute": 579.267,
+            "duration_seconds": 2.848,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "purchase-portal-fe",
+            "start_minute": 579.317,
+            "duration_seconds": 179.511,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AllShip",
+            "start_minute": 582.317,
+            "duration_seconds": 35.595,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "tms-customer-app-flutter",
+            "start_minute": 582.9,
+            "duration_seconds": 1067.924,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AllShip",
+            "start_minute": 600.7,
+            "duration_seconds": 65.585,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AllShip",
+            "start_minute": 619.6,
+            "duration_seconds": 651.306,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 630.45,
+            "duration_seconds": 14.871,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 630.7,
+            "duration_seconds": 48.018,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 631.5,
+            "duration_seconds": 7.155,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Muahangre",
+            "start_minute": 631.633,
+            "duration_seconds": 36.992,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 632.25,
+            "duration_seconds": 679.6,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 643.567,
+            "duration_seconds": 8.4,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-backend",
+            "start_minute": 643.717,
+            "duration_seconds": 21.0,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 644.067,
+            "duration_seconds": 124.265,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-backend",
+            "start_minute": 646.133,
+            "duration_seconds": 11.143,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "pm-mobile",
+            "start_minute": 646.317,
+            "duration_seconds": 54.563,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 647.217,
+            "duration_seconds": 547.029,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "probe",
+            "start_minute": 656.35,
+            "duration_seconds": 17.92,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Lotte",
+            "start_minute": 656.633,
+            "duration_seconds": 160.25,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "gems-service-tsms",
+            "start_minute": 1016.217,
+            "duration_seconds": 43.912,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "language": [
+          {
+            "name": "Markdown",
+            "start_minute": 56.067,
+            "duration_seconds": 419.186,
+            "ai_additions": 25,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 63.05,
+            "duration_seconds": 167.345,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 539.117,
+            "duration_seconds": 296.355,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 578.767,
+            "duration_seconds": 1382.21,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 619.6,
+            "duration_seconds": 714.195,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 631.5,
+            "duration_seconds": 7.155,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 631.633,
+            "duration_seconds": 36.992,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 632.25,
+            "duration_seconds": 679.6,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 643.567,
+            "duration_seconds": 225.062,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Markdown",
+            "start_minute": 647.317,
+            "duration_seconds": 164.289,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 650.05,
+            "duration_seconds": 555.219,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Other",
+            "start_minute": 1016.217,
+            "duration_seconds": 43.912,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "category": [
+          {
+            "name": "AI Coding",
+            "start_minute": 56.067,
+            "duration_seconds": 586.531,
+            "ai_additions": 25,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 539.117,
+            "duration_seconds": 296.355,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 578.767,
+            "duration_seconds": 1382.21,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 619.6,
+            "duration_seconds": 2382.512,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "AI Coding",
+            "start_minute": 1016.217,
+            "duration_seconds": 43.912,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "editor": [
+          {
+            "name": "Codex Vscode",
+            "start_minute": 56.067,
+            "duration_seconds": 586.531,
+            "ai_additions": 25,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 539.117,
+            "duration_seconds": 296.355,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 578.767,
+            "duration_seconds": 21.78,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 579.117,
+            "duration_seconds": 4.697,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 579.2,
+            "duration_seconds": 2.905,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 579.25,
+            "duration_seconds": 1.365,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 579.267,
+            "duration_seconds": 2.848,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 579.317,
+            "duration_seconds": 1348.615,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 619.6,
+            "duration_seconds": 666.177,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 630.7,
+            "duration_seconds": 48.018,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 631.5,
+            "duration_seconds": 7.155,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 631.633,
+            "duration_seconds": 36.992,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 632.25,
+            "duration_seconds": 679.6,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 643.567,
+            "duration_seconds": 29.4,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 644.067,
+            "duration_seconds": 74.7,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 645.3,
+            "duration_seconds": 405.3,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 652.067,
+            "duration_seconds": 107.102,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Claude Code",
+            "start_minute": 653.85,
+            "duration_seconds": 149.898,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Antigravity CLI",
+            "start_minute": 656.35,
+            "duration_seconds": 178.17,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Codex Vscode",
+            "start_minute": 1016.217,
+            "duration_seconds": 43.912,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "os": [
+          {
+            "name": "Windows",
+            "start_minute": 56.067,
+            "duration_seconds": 586.531,
+            "ai_additions": 25,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 539.117,
+            "duration_seconds": 296.355,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 578.767,
+            "duration_seconds": 1382.21,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 619.6,
+            "duration_seconds": 2382.512,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "Windows",
+            "start_minute": 1016.217,
+            "duration_seconds": 43.912,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ],
+        "machine": [
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 56.067,
+            "duration_seconds": 586.531,
+            "ai_additions": 25,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 539.117,
+            "duration_seconds": 296.355,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 578.767,
+            "duration_seconds": 1382.21,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 619.6,
+            "duration_seconds": 2382.512,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          },
+          {
+            "name": "ALEXANDER-II",
+            "start_minute": 1016.217,
+            "duration_seconds": 43.912,
+            "ai_additions": 0,
+            "ai_deletions": 0,
+            "human_additions": 0,
+            "human_deletions": 0
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
       "seconds": 0.0,
       "projects": [],
       "languages": [],

@@ -1,64 +1,710 @@
 {
   "data": [
     {
+      "languages": [
+        {
+          "name": "Other",
+          "total_seconds": 3421.29,
+          "digital": "0:57:01",
+          "decimal": "0.95",
+          "text": "57 mins",
+          "hours": 0,
+          "minutes": 57,
+          "seconds": 1,
+          "percent": 72.92
+        },
+        {
+          "name": "Markdown",
+          "total_seconds": 1270.23,
+          "digital": "0:21:10",
+          "decimal": "0.35",
+          "text": "21 mins",
+          "hours": 0,
+          "minutes": 21,
+          "seconds": 10,
+          "percent": 27.08
+        }
+      ],
       "grand_total": {
-        "hours": 0,
-        "minutes": 0,
-        "total_seconds": 0.0,
-        "digital": "0:00",
-        "decimal": "0.00",
-        "text": "0 secs",
-        "ai_additions": 0,
+        "hours": 1,
+        "minutes": 18,
+        "total_seconds": 4691.52,
+        "digital": "1:18",
+        "decimal": "1.30",
+        "text": "1 hr 18 mins",
+        "ai_additions": 25,
         "ai_deletions": 0,
         "human_additions": 0,
         "human_deletions": 0,
-        "ai_model_line_changes": {},
-        "ai_input_tokens": 0,
-        "ai_cached_input_tokens": 0,
-        "ai_output_tokens": 0,
-        "ai_prompt_length_sum": 0,
-        "ai_prompt_events_total": 0,
-        "ai_sessions": 0,
-        "ai_model_costs": {},
-        "ai_model_breakdown": [],
-        "ai_model_total_cost": 0,
-        "ai_prompt_length_avg": 0,
-        "ai_prompt_events_avg_per_session": 0,
-        "ai_prompt_events_median_per_session": 0,
-        "ai_prompt_length_avg_per_session": 0,
-        "ai_prompt_length_median_per_session": 0
+        "ai_model_line_changes": {
+          "GPT": 25
+        },
+        "ai_input_tokens": 2238897,
+        "ai_cached_input_tokens": 19809525,
+        "ai_output_tokens": 66386,
+        "ai_prompt_length_sum": 1984,
+        "ai_prompt_events_total": 22,
+        "ai_sessions": 12,
+        "ai_model_costs": {
+          "GPT": 4.025498,
+          "Opus": 5.596718,
+          "Gemini": 0.46358
+        },
+        "ai_model_breakdown": [
+          {
+            "name": "GPT",
+            "lines": 25,
+            "cost": 4.025498,
+            "input_tokens": 1471347,
+            "output_tokens": 10167,
+            "cached_input_tokens": 10480933
+          },
+          {
+            "name": "Opus",
+            "lines": 0,
+            "cost": 5.596718,
+            "input_tokens": 754055,
+            "output_tokens": 35739,
+            "cached_input_tokens": 9328592
+          },
+          {
+            "name": "Gemini",
+            "lines": 0,
+            "cost": 0.46358,
+            "input_tokens": 13495,
+            "output_tokens": 20480,
+            "cached_input_tokens": 0
+          }
+        ],
+        "ai_model_total_cost": 10.085796,
+        "ai_prompt_length_avg": 90,
+        "ai_prompt_events_avg_per_session": 2,
+        "ai_prompt_events_median_per_session": 2,
+        "ai_prompt_length_avg_per_session": 139,
+        "ai_prompt_length_median_per_session": 146
       },
+      "editors": [
+        {
+          "name": "Claude Code",
+          "total_seconds": 2612.607,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 754055,
+          "ai_cached_input_tokens": 9328592,
+          "ai_output_tokens": 35739,
+          "ai_prompt_length_sum": 1065,
+          "ai_prompt_events_total": 18,
+          "ai_model_costs": {
+            "Opus": 5.596718
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 5.596718,
+              "input_tokens": 754055,
+              "output_tokens": 35739,
+              "cached_input_tokens": 9328592
+            }
+          ],
+          "ai_model_total_cost": 5.596718,
+          "ai_prompt_length_avg": 59,
+          "ai_prompt_length_avg_per_session": 66,
+          "ai_prompt_length_median_per_session": 52,
+          "ai_prompt_events_avg_per_session": 4,
+          "ai_prompt_events_median_per_session": 3,
+          "ai_sessions": 5,
+          "digital": "0:43:32",
+          "decimal": "0.72",
+          "text": "43 mins",
+          "hours": 0,
+          "minutes": 43,
+          "seconds": 32,
+          "percent": 55.69
+        },
+        {
+          "name": "Antigravity CLI",
+          "total_seconds": 1039.572,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 13495,
+          "ai_cached_input_tokens": 0,
+          "ai_output_tokens": 20480,
+          "ai_prompt_length_sum": 616,
+          "ai_prompt_events_total": 3,
+          "ai_model_costs": {
+            "Gemini": 0.46358
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Gemini",
+              "lines": 0,
+              "cost": 0.46358,
+              "input_tokens": 13495,
+              "output_tokens": 20480,
+              "cached_input_tokens": 0
+            }
+          ],
+          "ai_model_total_cost": 0.46358,
+          "ai_prompt_length_avg": 205,
+          "ai_prompt_length_avg_per_session": 205,
+          "ai_prompt_length_median_per_session": 204,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 1,
+          "ai_sessions": 3,
+          "digital": "0:17:19",
+          "decimal": "0.28",
+          "text": "17 mins",
+          "hours": 0,
+          "minutes": 17,
+          "seconds": 19,
+          "percent": 22.16
+        },
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 1039.341,
+          "ai_additions": 25,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "GPT": 25
+          },
+          "ai_input_tokens": 1471347,
+          "ai_cached_input_tokens": 10480933,
+          "ai_output_tokens": 10167,
+          "ai_prompt_length_sum": 303,
+          "ai_prompt_events_total": 1,
+          "ai_model_costs": {
+            "GPT": 4.025498
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 25,
+              "cost": 4.025498,
+              "input_tokens": 1471347,
+              "output_tokens": 10167,
+              "cached_input_tokens": 10480933
+            }
+          ],
+          "ai_model_total_cost": 4.025498,
+          "ai_prompt_length_avg": 303,
+          "ai_prompt_length_avg_per_session": 303,
+          "ai_prompt_length_median_per_session": 303,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 4,
+          "digital": "0:17:19",
+          "decimal": "0.28",
+          "text": "17 mins",
+          "hours": 0,
+          "minutes": 17,
+          "seconds": 19,
+          "percent": 22.15
+        }
+      ],
+      "operating_systems": [
+        {
+          "name": "Windows",
+          "total_seconds": 4691.52,
+          "digital": "1:18:11",
+          "decimal": "1.30",
+          "text": "1 hr 18 mins",
+          "hours": 1,
+          "minutes": 18,
+          "seconds": 11,
+          "percent": 100.0
+        }
+      ],
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 4691.52,
+          "digital": "1:18:11",
+          "decimal": "1.30",
+          "text": "1 hr 18 mins",
+          "hours": 1,
+          "minutes": 18,
+          "seconds": 11,
+          "percent": 100.0
+        }
+      ],
+      "dependencies": [],
+      "machines": [
+        {
+          "name": "ALEXANDER-II",
+          "total_seconds": 4691.52,
+          "machine_name_id": "e26bd9d4-4dbe-438e-8bb3-b611007cacfa",
+          "digital": "1:18:11",
+          "decimal": "1.30",
+          "text": "1 hr 18 mins",
+          "hours": 1,
+          "minutes": 18,
+          "seconds": 11,
+          "percent": 100.0
+        }
+      ],
+      "projects": [
+        {
+          "name": "Lotte",
+          "total_seconds": 1518.299352,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 130796,
+          "ai_cached_input_tokens": 4880590,
+          "ai_output_tokens": 39461,
+          "ai_prompt_length_sum": 773,
+          "ai_prompt_events_total": 9,
+          "ai_model_costs": {
+            "Opus": 1.824942,
+            "Gemini": 0.46358
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 1.824942,
+              "input_tokens": 117301,
+              "output_tokens": 18981,
+              "cached_input_tokens": 4880590
+            },
+            {
+              "name": "Gemini",
+              "lines": 0,
+              "cost": 0.46358,
+              "input_tokens": 13495,
+              "output_tokens": 20480,
+              "cached_input_tokens": 0
+            }
+          ],
+          "ai_model_total_cost": 2.288522,
+          "ai_prompt_length_avg": 86,
+          "ai_prompt_length_avg_per_session": 153,
+          "ai_prompt_length_median_per_session": 204,
+          "ai_prompt_events_avg_per_session": 2,
+          "ai_prompt_events_median_per_session": 1,
+          "ai_sessions": 4,
+          "digital": "0:25:18",
+          "decimal": "0.42",
+          "text": "25 mins",
+          "hours": 0,
+          "minutes": 25,
+          "seconds": 18,
+          "percent": 32.36
+        },
+        {
+          "name": "tms-customer-app-flutter",
+          "total_seconds": 1067.924,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 2633,
+          "ai_cached_input_tokens": 642472,
+          "ai_output_tokens": 2659,
+          "ai_prompt_length_sum": 73,
+          "ai_prompt_events_total": 2,
+          "ai_model_costs": {
+            "Opus": 0.192207
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.192207,
+              "input_tokens": 2633,
+              "output_tokens": 2659,
+              "cached_input_tokens": 642472
+            }
+          ],
+          "ai_model_total_cost": 0.192207,
+          "ai_prompt_length_avg": 36,
+          "ai_prompt_length_avg_per_session": 36,
+          "ai_prompt_length_median_per_session": 36,
+          "ai_prompt_events_avg_per_session": 2,
+          "ai_prompt_events_median_per_session": 2,
+          "ai_sessions": 1,
+          "digital": "0:17:47",
+          "decimal": "0.28",
+          "text": "17 mins",
+          "hours": 0,
+          "minutes": 17,
+          "seconds": 47,
+          "percent": 22.76
+        },
+        {
+          "name": "AllShip",
+          "total_seconds": 752.486,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 323322,
+          "ai_cached_input_tokens": 962590,
+          "ai_output_tokens": 5079,
+          "ai_prompt_length_sum": 290,
+          "ai_prompt_events_total": 5,
+          "ai_model_costs": {
+            "Opus": 1.587386
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 1.587386,
+              "input_tokens": 323322,
+              "output_tokens": 5079,
+              "cached_input_tokens": 962590
+            }
+          ],
+          "ai_model_total_cost": 1.587386,
+          "ai_prompt_length_avg": 58,
+          "ai_prompt_length_avg_per_session": 56,
+          "ai_prompt_length_median_per_session": 56,
+          "ai_prompt_events_avg_per_session": 2,
+          "ai_prompt_events_median_per_session": 2,
+          "ai_sessions": 2,
+          "digital": "0:12:32",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 32,
+          "percent": 16.04
+        },
+        {
+          "name": "Muahangre",
+          "total_seconds": 548.71,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 927489,
+          "ai_cached_input_tokens": 7690207,
+          "ai_output_tokens": 5054,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "ai_model_costs": {
+            "GPT": 2.674537
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 0,
+              "cost": 2.674537,
+              "input_tokens": 927489,
+              "output_tokens": 5054,
+              "cached_input_tokens": 7690207
+            }
+          ],
+          "ai_model_total_cost": 2.674537,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 1,
+          "digital": "0:09:08",
+          "decimal": "0.15",
+          "text": "9 mins",
+          "hours": 0,
+          "minutes": 9,
+          "seconds": 8,
+          "percent": 11.7
+        },
+        {
+          "name": "pm-mobile",
+          "total_seconds": 497.02,
+          "ai_additions": 25,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "GPT": 25
+          },
+          "ai_input_tokens": 494266,
+          "ai_cached_input_tokens": 3688810,
+          "ai_output_tokens": 8068,
+          "ai_prompt_length_sum": 9,
+          "ai_prompt_events_total": 1,
+          "ai_model_costs": {
+            "GPT": 0.488695,
+            "Opus": 0.921404
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 25,
+              "cost": 0.488695,
+              "input_tokens": 364385,
+              "output_tokens": 3668,
+              "cached_input_tokens": 2119406
+            },
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.921404,
+              "input_tokens": 129881,
+              "output_tokens": 4400,
+              "cached_input_tokens": 1569404
+            }
+          ],
+          "ai_model_total_cost": 1.410099,
+          "ai_prompt_length_avg": 9,
+          "ai_prompt_length_avg_per_session": 9,
+          "ai_prompt_length_median_per_session": 9,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 2,
+          "digital": "0:08:17",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 17,
+          "percent": 10.59
+        },
+        {
+          "name": "purchase-portal-fe",
+          "total_seconds": 180.876,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 3890,
+          "ai_cached_input_tokens": 506822,
+          "ai_output_tokens": 967,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "ai_model_costs": {
+            "Opus": 0.136264
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.136264,
+              "input_tokens": 3890,
+              "output_tokens": 967,
+              "cached_input_tokens": 506822
+            }
+          ],
+          "ai_model_total_cost": 0.136264,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 1,
+          "digital": "0:03:00",
+          "decimal": "0.05",
+          "text": "3 mins",
+          "hours": 0,
+          "minutes": 3,
+          "seconds": 0,
+          "percent": 3.86
+        },
+        {
+          "name": "gems-service-tsms",
+          "total_seconds": 71.445,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 179473,
+          "ai_cached_input_tokens": 671320,
+          "ai_output_tokens": 1445,
+          "ai_prompt_length_sum": 303,
+          "ai_prompt_events_total": 1,
+          "ai_model_costs": {
+            "GPT": 0.862266
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 0,
+              "cost": 0.862266,
+              "input_tokens": 179473,
+              "output_tokens": 1445,
+              "cached_input_tokens": 671320
+            }
+          ],
+          "ai_model_total_cost": 0.862266,
+          "ai_prompt_length_avg": 303,
+          "ai_prompt_length_avg_per_session": 303,
+          "ai_prompt_length_median_per_session": 303,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 2,
+          "digital": "0:01:11",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 11,
+          "percent": 1.52
+        },
+        {
+          "name": "pm-backend",
+          "total_seconds": 32.143,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 9638,
+          "ai_cached_input_tokens": 602359,
+          "ai_output_tokens": 2507,
+          "ai_prompt_length_sum": 35,
+          "ai_prompt_events_total": 1,
+          "ai_model_costs": {
+            "Opus": 0.209164
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.209164,
+              "input_tokens": 9638,
+              "output_tokens": 2507,
+              "cached_input_tokens": 602359
+            }
+          ],
+          "ai_model_total_cost": 0.209164,
+          "ai_prompt_length_avg": 35,
+          "ai_prompt_length_avg_per_session": 35,
+          "ai_prompt_length_median_per_session": 35,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 1,
+          "ai_sessions": 1,
+          "digital": "0:00:32",
+          "decimal": "0.00",
+          "text": "32 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 32,
+          "percent": 0.69
+        },
+        {
+          "name": "probe",
+          "total_seconds": 17.919648,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 0,
+          "ai_cached_input_tokens": 0,
+          "ai_output_tokens": 0,
+          "ai_prompt_length_sum": 208,
+          "ai_prompt_events_total": 1,
+          "ai_model_costs": {},
+          "ai_model_breakdown": [
+            {
+              "name": "Gemini",
+              "lines": 0,
+              "cost": 0.0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cached_input_tokens": 0
+            }
+          ],
+          "ai_model_total_cost": 0.0,
+          "ai_prompt_length_avg": 208,
+          "ai_prompt_length_avg_per_session": 208,
+          "ai_prompt_length_median_per_session": 208,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 1,
+          "ai_sessions": 1,
+          "digital": "0:00:17",
+          "decimal": "0.00",
+          "text": "17 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 17,
+          "percent": 0.38
+        },
+        {
+          "name": "purchase-portal-be",
+          "total_seconds": 4.697,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 167390,
+          "ai_cached_input_tokens": 164355,
+          "ai_output_tokens": 1146,
+          "ai_prompt_length_sum": 293,
+          "ai_prompt_events_total": 2,
+          "ai_model_costs": {
+            "Opus": 0.725351
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.725351,
+              "input_tokens": 167390,
+              "output_tokens": 1146,
+              "cached_input_tokens": 164355
+            }
+          ],
+          "ai_model_total_cost": 0.725351,
+          "ai_prompt_length_avg": 146,
+          "ai_prompt_length_avg_per_session": 146,
+          "ai_prompt_length_median_per_session": 146,
+          "ai_prompt_events_avg_per_session": 2,
+          "ai_prompt_events_median_per_session": 2,
+          "ai_sessions": 1,
+          "digital": "0:00:04",
+          "decimal": "0.00",
+          "text": "4 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 4,
+          "percent": 0.1
+        }
+      ],
       "range": {
         "start": "2026-12-17T17:00:00Z",
         "end": "2026-12-18T16:59:59Z",
         "date": "2026-12-18",
         "text": "Fri Dec 18th 2026",
         "timezone": "Asia/Ho_Chi_Minh"
-      },
-      "projects": [],
-      "languages": [],
-      "dependencies": [],
-      "machines": [],
-      "editors": [],
-      "operating_systems": [],
-      "categories": []
+      }
     }
   ],
   "start": "2026-12-17T17:00:00Z",
   "end": "2026-12-18T16:59:59Z",
   "cumulative_total": {
-    "seconds": 0.0,
-    "text": "0 secs",
-    "digital": "0:00",
-    "decimal": "0.00"
+    "seconds": 4691.52,
+    "text": "1 hr 18 mins",
+    "digital": "1:18",
+    "decimal": "1.30"
   },
   "daily_average": {
-    "holidays": 1,
-    "days_minus_holidays": 0,
+    "holidays": 0,
+    "days_minus_holidays": 1,
     "days_including_holidays": 1,
-    "seconds": 0,
-    "seconds_including_other_language": 0,
-    "text": "0 secs",
-    "text_including_other_language": "0 secs"
+    "seconds": 1270,
+    "seconds_including_other_language": 4692,
+    "text": "21 mins",
+    "text_including_other_language": "1 hr 18 mins"
   }
 }
